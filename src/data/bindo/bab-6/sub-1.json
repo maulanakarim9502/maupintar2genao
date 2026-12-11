@@ -1,0 +1,530 @@
+{
+  "id": "bindo-6-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 6,
+  "babJudul": "Bijak Memakai Uang",
+  "subBabNo": 1,
+  "subBabJudul": "Kebutuhan, Keinginan, Menabung, dan Pantun",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Membaca, Berbicara & Menulis Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Membedakan antara kebutuhan pokok yang mendesak dan keinginan semata.",
+    "Mengenal mata uang Rupiah (uang logam & uang kertas) serta cara menabung yang bijak.",
+    "Mengidentifikasi berbagai jenis pekerjaan (profesi) masyarakat untuk mencari nafkah.",
+    "Mengenal ciri-ciri pantun anak 4 baris (sampiran, isi, rima/sajak a-b-a-b)."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Keluargaku Unik untuk SD Kelas II",
+      "penulis": "Widjati Hartiningtyas & Eni Priyanti",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 6 (Hal. 127–150)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kebutuhan",
+      "arti": "Barang atau hal penting yang wajib dipenuhi agar hidup sehat dan belajar lancar.",
+      "contohKalimat": "Buku tulis, makanan sehat, dan seragam sekolah adalah kebutuhan pelajar."
+    },
+    {
+      "istilah": "Keinginan",
+      "arti": "Sesuatu yang ingin dimiliki karena suka, tetapi tidak mendesak untuk dipenuhi sekarang.",
+      "contohKalimat": "Membeli mainan baru padahal mainan di rumah masih banyak termasuk keinginan."
+    },
+    {
+      "istilah": "Menabung",
+      "arti": "Menyisihkan sebagian uang saku untuk disimpan di celengan atau bank untuk masa depan.",
+      "contohKalimat": "Siti menabung sisa uang jajannya setiap hari di celengan ayam."
+    },
+    {
+      "istilah": "Profesi (Pekerjaan)",
+      "arti": "Kegiatan yang dilakukan orang dewasa untuk menghasilkan barang/jasa dan memperoleh penghasilan.",
+      "contohKalimat": "Petani tambak bandeng dan pedagang kerupuk udang adalah profesi di Sidoarjo."
+    },
+    {
+      "istilah": "Pantun",
+      "arti": "Puisi lama empat baris bersajak a-b-a-b; baris 1–2 disebut sampiran, baris 3–4 disebut isi.",
+      "contohKalimat": "Pantun menabung mengajak anak-anak hemat memakai uang sejak kecil."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika uang sakumu Rp5.000,00 lalu pensilmu habis sedangkan kamu juga melihat stiker lucu, mana yang lebih dahulu dibeli?",
+    "Pernahkah kamu menyisihkan uang jajan untuk dimasukkan ke celengan?"
+  ],
+  "pengertian": "Bijak memakai uang berarti mendahulukan kebutuhan (barang penting seperti makanan sehat dan alat sekolah) sebelum keinginan (jajan berlebihan atau mainan tambahan), serta rajin menabung. Di bab ini kita juga mengenal jenis pekerjaan dan membaca pantun anak bersajak a-b-a-b.",
+  "contohNyata": [
+    "Budi lebih memilih membeli pensil baru yang patah (kebutuhan) daripada membeli mainan mobil-mobilan lagi (keinginan).",
+    "Rani menuliskan nilai uang kertas Rp2.000,00 dan uang logam Rp500,00 dengan rapi saat berbelanja di koperasi.",
+    "Setiap hari Jumat, siswa kelas 2 mengumpulkan tabungan kelas bersama wali kelas.",
+    "Ayah bekerja sebagai nelayan dan pembudidaya ikan bandeng di pesisir Sidoarjo untuk mencukupi kebutuhan keluarga."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Membedakan Kebutuhan dan Keinginan"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Uang adalah alat tukar resmi yang sah. Mata uang negara Indonesia adalah Rupiah (Rp), terdiri atas uang logam (koin) dan uang kertas. Sebelum membelanjakan uang, kita harus membedakan mana kebutuhan yang harus segera dibeli dan mana keinginan yang boleh ditunda."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Perbandingan Kebutuhan vs Keinginan Siswa Kelas 2",
+      "header": [
+        "Kebutuhan (Harus Didahulukan)",
+        "Keinginan (Boleh Ditunda)"
+      ],
+      "rows": [
+        [
+          "Makanan bergizi & air minum bersih",
+          "Jajan permen atau minuman manis berlebihan"
+        ],
+        [
+          "Buku pelajaran, pensil, dan seragam sekolah",
+          "Mainan mahal padahal mainan lama masih bagus"
+        ],
+        [
+          "Obat saat sedang sakit",
+          "Tas bermerek baru padahal tas lama masih kuat"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Cermat Mengelola Uang & Jenis Profesi"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Bijak Memakai Uang Saku:",
+      "items": [
+        "Sisihkan sebagian uang di awal untuk ditabung di celengan atau bank (menabung lebih dulu sebelum jajan).",
+        "Bawalah bekal makan dan air minum dari rumah agar uang saku dapat dihemat.",
+        "Hargai semua pekerjaan halal orang tua kita: guru, petani, dokter, penjahit, nelayan, sopir, hingga pedagang."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengenal Ciri-Ciri Pantun Anak"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Contoh Pantun Hemat Menabung",
+      "isi": "Ke Pasar Porong membeli jambu (a) / Jangan lupa membawa keranjang (b) / Rajin menabung sejak dahulu (a) / Kelak dewasa hidupmu tenang (b). Ingat: 1 bait pantun terdiri dari 4 baris; baris 1–2 adalah sampiran, baris 3–4 adalah isi/pesan pantun, dengan bunyi akhir bersajak a-b-a-b."
+    }
+  ],
+  "hafalkan": [
+    "Mata uang resmi Indonesia adalah Rupiah (Rp), berupa uang logam dan uang kertas.",
+    "Kebutuhan adalah hal wajib agar hidup sehat dan belajar lancar; keinginan hanya pelengkap yang boleh ditunda.",
+    "Cara bijak memakai uang: dahulukan kebutuhan, bawa bekal dari rumah, dan rajin menabung di celengan atau bank.",
+    "Setiap pekerjaan halal (guru, petani, nelayan, dokter, pedagang, penjahit) menghasilkan uang yang patut dihargai.",
+    "Pantun terdiri dari 4 baris bersajak a-b-a-b: baris 1–2 disebut sampiran, baris 3–4 disebut isi."
+  ],
+  "tahukahKamu": "Pada uang kertas Rupiah di Indonesia tertera gambar pahlawan nasional, tarian daerah, dan pemandangan indah Nusantara. Kita harus merawat uang dengan tidak melipat terlalu keras atau mencoret-coretnya!",
+  "rangkuman": [
+    "Anak hemat selalu mendahulukan kebutuhan penting daripada keinginan sesaat.",
+    "Menabung sedikit demi sedikit di celengan atau bank melatih kemandirian masa depan.",
+    "Pantun adalah puisi rakyat 4 baris yang bagian isinya berada pada baris ketiga dan keempat."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bindo_hemat_lingkungan_1796984352362.jpg",
+      "caption": "Anak kelas 2 membiasakan bijak menabung uang serta menghemat air bersih dan memilah sampah.",
+      "alt": "Ilustrasi vektor anak Indonesia menabung di celengan, hemat air, dan memilah sampah",
+      "prompt": "Clean flat vector educational textbook illustration on pure white background showing children saving coins and conserving water",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bindo-6-1-pg-1",
+      "indikator": "Menentukan nama mata uang resmi Indonesia",
+      "soal": "Mata uang resmi yang sah digunakan di Indonesia adalah ....",
+      "pilihan": {
+        "A": "Rupiah (Rp)",
+        "B": "Ringgit",
+        "C": "Dolar",
+        "D": "Yen"
+      },
+      "kunci": "A",
+      "pembahasan": "Mata uang negara Republik Indonesia adalah Rupiah yang disingkat Rp.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-2",
+      "indikator": "Mengidentifikasi contoh kebutuhan pelajar",
+      "soal": "Berikut ini yang termasuk kebutuhan pokok bagi seorang pelajar kelas 2 adalah ....",
+      "pilihan": {
+        "A": "balon warna-warni",
+        "B": "buku tulis, pensil, dan makanan sehat",
+        "C": "stiker kartun sepuluh lembar",
+        "D": "mobil mainan kendali jarak jauh"
+      },
+      "kunci": "B",
+      "pembahasan": "Alat tulis dan makanan sehat adalah kebutuhan penting agar siswa bisa belajar dan tumbuh sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-3",
+      "indikator": "Mengidentifikasi contoh keinginan",
+      "soal": "Siti sudah memiliki tempat pensil yang bagus, tetapi ia ingin membeli lagi yang bergambar baru. Hal itu termasuk ....",
+      "pilihan": {
+        "A": "kebutuhan mendesak",
+        "B": "kewajiban utama",
+        "C": "keinginan yang boleh ditunda",
+        "D": "pekerjaan rumah"
+      },
+      "kunci": "C",
+      "pembahasan": "Barang yang sebenarnya belum diperlukan karena sudah punya yang bagus termasuk keinginan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-4",
+      "indikator": "Menyebutkan tempat aman menabung",
+      "soal": "Selain menyimpan uang tabungan di celengan rumah, tempat paling aman untuk menabung uang yang sudah banyak adalah ....",
+      "pilihan": {
+        "A": "di bawah keset pintu",
+        "B": "di dalam saku celana kotor",
+        "C": "di atas meja luar rumah",
+        "D": "di bank atau tabungan resmi sekolah"
+      },
+      "kunci": "D",
+      "pembahasan": "Bank dan tabungan sekolah menyimpan uang tabungan dengan aman serta tercatat rapi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-5",
+      "indikator": "Menyebutkan jenis pekerjaan menghasilkan beras",
+      "soal": "Pekerjaan mulia yang menghasilkan bahan makanan pokok berupa padi dan beras adalah ....",
+      "pilihan": {
+        "A": "petani",
+        "B": "pilot",
+        "C": "masinis",
+        "D": "montir"
+      },
+      "kunci": "A",
+      "pembahasan": "Petani mengolah sawah untuk menghasilkan padi menjadi beras.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-6",
+      "indikator": "Menyebutkan jumlah baris dalam 1 bait pantun",
+      "soal": "Satu bait pantun yang lengkap terdiri atas ....",
+      "pilihan": {
+        "A": "2 baris",
+        "B": "4 baris",
+        "C": "6 baris",
+        "D": "8 baris"
+      },
+      "kunci": "B",
+      "pembahasan": "Ciri khas pantun adalah terdiri dari 4 baris dalam satu baitnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-7",
+      "indikator": "Menentukan nama baris 1 dan 2 pantun",
+      "soal": "Baris pertama dan kedua pada sebuah pantun disebut bagian ....",
+      "pilihan": {
+        "A": "judul",
+        "B": "penutup",
+        "C": "sampiran",
+        "D": "isi pantun"
+      },
+      "kunci": "C",
+      "pembahasan": "Dalam pantun 4 baris, baris 1–2 adalah sampiran dan baris 3–4 adalah isi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-8",
+      "indikator": "Menentukan cara merawat uang kertas",
+      "soal": "Agar uang kertas Rupiah tidak mudah sobek dan tetap rapi, kita sebaiknya ....",
+      "pilihan": {
+        "A": "meremasnya di kantong celana",
+        "B": "menggambar wajah di atas uang",
+        "C": "mencelupkannya ke air panas",
+        "D": "menyimpannya rapi di dalam dompet tanpa dilipat paksa"
+      },
+      "kunci": "D",
+      "pembahasan": "Uang harus dirawat dengan tidak mencoret, meremas, atau membasahinya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-6-1-pg-9",
+      "indikator": "Menyebutkan letak baris isi pantun",
+      "soal": "Pesan atau amanat utama dari sebuah pantun terdapat pada ....",
+      "pilihan": {
+        "A": "baris ketiga dan keempat (isi)",
+        "B": "baris pertama dan kedua",
+        "C": "baris pertama saja",
+        "D": "judul di bagian paling bawah"
+      },
+      "kunci": "A",
+      "pembahasan": "Bagian isi pantun yang memuat pesan berada di baris ke-3 dan ke-4.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-10",
+      "indikator": "Menentukan pola rima pantun",
+      "soal": "Bunyi akhir pada setiap baris pantun yang baik memiliki pola sajak (rima) ....",
+      "pilihan": {
+        "A": "a-a-b-b",
+        "B": "a-b-a-b",
+        "C": "a-b-c-d",
+        "D": "a-b-b-a"
+      },
+      "kunci": "B",
+      "pembahasan": "Pantun bersajak silang a-b-a-b (akhir baris 1 sama dengan 3, baris 2 sama dengan 4).",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-11",
+      "indikator": "Mengidentifikasi profesi di bidang kesehatan",
+      "soal": "Profesi yang bertugas memeriksa pasien sakit dan memberi resep obat di puskesmas adalah ....",
+      "pilihan": {
+        "A": "nahkoda",
+        "B": "arsitek",
+        "C": "dokter",
+        "D": "penjahit"
+      },
+      "kunci": "C",
+      "pembahasan": "Dokter memeriksa orang sakit dan bekerja sama dengan perawat serta apoteker.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-12",
+      "indikator": "Menghubungkan cara menghemat uang jajan",
+      "soal": "Salah satu kebiasaan paling baik agar siswa bisa rajin menabung uang sakunya setiap hari adalah ....",
+      "pilihan": {
+        "A": "meminjam uang teman di kelas",
+        "B": "menghabiskan semua uang di menit pertama istirahat",
+        "C": "tidak mau sarapan pagi di rumah",
+        "D": "membawa bekal makanan dan air minum sendiri dari rumah"
+      },
+      "kunci": "D",
+      "pembahasan": "Membawa bekal sehat dari rumah membuat anak tidak boros jajan sehingga uang bisa ditabung.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-13",
+      "indikator": "Menentukan jenis uang logam dan kertas",
+      "soal": "Dalam mata uang Rupiah, pecahan yang biasa berbentuk uang kertas di antaranya adalah ....",
+      "pilihan": {
+        "A": "Rp2.000,00, Rp5.000,00, dan Rp10.000,00",
+        "B": "Rp50,00 dan Rp75,00 saja",
+        "C": "Rp100,00 logam saja",
+        "D": "Rp500,00 logam saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Pecahan Rp2.000,00, Rp5.000,00, Rp10.000,00, Rp20.000,00, Rp50.000,00, dan Rp100.000,00 berbentuk uang kertas.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-14",
+      "indikator": "Mengetahui arti kata hemat vs boros",
+      "soal": "Orang yang selalu membelanjakan uang untuk hal-hal tidak penting hingga uangnya habis disebut bersikap ....",
+      "pilihan": {
+        "A": "hemat",
+        "B": "boros",
+        "C": "cermat",
+        "D": "tekun"
+      },
+      "kunci": "B",
+      "pembahasan": "Boros adalah kebalikan dari hemat, yaitu memakai uang secara berlebihan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-15",
+      "indikator": "Menyebutkan peran pekerjaan nelayan",
+      "soal": "Di dekat pesisir pantai Sidoarjo banyak warga bekerja menangkap ikan di laut. Pekerjaan tersebut disebut ....",
+      "pilihan": {
+        "A": "masinis",
+        "B": "koki",
+        "C": "nelayan",
+        "D": "pramugara"
+      },
+      "kunci": "C",
+      "pembahasan": "Nelayan adalah orang yang bermata pencaharian menangkap ikan di laut.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-16",
+      "indikator": "Menyimpulkan isi pantun anak",
+      "soal": "\"Jalan-jalan ke Kota Baru / Membeli buah manis rasanya / Janganlah lupa membantu ibu / Kelak dirimu disayang semua.\" Pesan pantun ini adalah ....",
+      "pilihan": {
+        "A": "rajin pergi ke kota baru setiap hari",
+        "B": "membeli buah sebanyak-banyaknya",
+        "C": "tidur siang hingga sore hari",
+        "D": "rajin membantu ibu agar disayang semua orang"
+      },
+      "kunci": "D",
+      "pembahasan": "Isi pantun ada pada baris 3 dan 4, yaitu rajin membantu ibu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-6-1-pg-17",
+      "indikator": "Mengambil keputusan bijak memilih kebutuhan",
+      "soal": "Dika mendapat uang saku Rp10.000,00. Buku tulis matematikanya sudah penuh habis, tetapi di kantin ada jualan gasing plastik keren seharga Rp10.000,00. Pilihan bijak Dika adalah ....",
+      "pilihan": {
+        "A": "membeli buku tulis dulu di koperasi karena dibutuhkan untuk belajar besok",
+        "B": "membeli gasing plastik lalu menyobek kertas bekas untuk buku tulis",
+        "C": "meminta uang tambahan paksa kepada temannya",
+        "D": "tidak masuk sekolah agar tidak perlu buku tulis"
+      },
+      "kunci": "A",
+      "pembahasan": "Anak bijak mendahulukan kebutuhan pokok belajar (buku tulis) daripada keinginan mainan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-6-1-pg-18",
+      "indikator": "Melengkapi baris isi pantun sesuai rima",
+      "soal": "Perhatikan pantun berikut: \"Pergi ke sawah membawa galah (a) / Melihat burung hinggap di dahan (b) / Kalau menabung jangan pernah lelah (a) / ...\" Baris keempat yang cocok dengan sajak (b) adalah ....",
+      "pilihan": {
+        "A": "Supaya cepat membeli mainan mahal",
+        "B": "Agar berguna di masa depan",
+        "C": "Lalu bermain sepanjang malam",
+        "D": "Jangan lupa membeli ikan bandeng"
+      },
+      "kunci": "B",
+      "pembahasan": "Baris kedua berakhiran bunyi \"-an\" (dahan), maka baris keempat juga harus berakhiran \"-an\" dan nyambung maknanya (\"masa depan\").",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-6-1-pg-19",
+      "indikator": "Menghargai semua jenis pekerjaan orang tua",
+      "soal": "Ayah Siti bekerja sebagai petugas kebersihan jalan, sedangkan ayah Budi seorang guru. Sikap anak kelas 2 yang tepat terhadap perbedaan profesi orang tua adalah ....",
+      "pilihan": {
+        "A": "membanggakan diri dan merendahkan pekerjaan orang lain",
+        "B": "malu mengakui pekerjaan ayah di depan teman",
+        "C": "menghormati semua pekerjaan yang halal dan berterima kasih atas jerih payah orang tua",
+        "D": "meminta teman memilih pekerjaan yang sama"
+      },
+      "kunci": "C",
+      "pembahasan": "Semua profesi halal sangat berjasa bagi masyarakat dan patut dihormati dengan tulus.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-6-1-pg-20",
+      "indikator": "Menghitung manfaat menabung rutin",
+      "soal": "Rani menyisihkan Rp2.000,00 dari uang jajannya setiap hari selama 5 hari sekolah. Sikap Rani tersebut menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "menabung hanya bisa dilakukan orang kaya saja",
+        "B": "uang Rp2.000,00 tidak berharga sama sekali",
+        "C": "lebih baik jajan sampai uang habis nol rupiah",
+        "D": "uang kecil yang ditabung rutin lama-kelamaan akan terkumpul menjadi banyak (Rp10.000,00)"
+      },
+      "kunci": "D",
+      "pembahasan": "Sedikit demi sedikit menabung secara rutin membuat simpanan menjadi cukup untuk membeli kebutuhan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-6-1-ur-1",
+      "indikator": "Menulis kembali perbedaan kebutuhan dan keinginan",
+      "soal": "Tuliskan kembali perbedaan antara kebutuhan dan keinginan beserta masing-masing satu contohnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Kebutuhan adalah barang penting yang harus didahulukan (contoh: makanan sehat, buku tulis). Keinginan adalah hal pelengkap yang boleh ditunda (contoh: mainan baru).",
+      "pedoman": "Kebutuhan + contoh (5), Keinginan + contoh (5)."
+    },
+    {
+      "id": "bindo-6-1-ur-2",
+      "indikator": "Menuliskan cara bijak mengelola uang saku",
+      "soal": "Tuliskan tiga cara bijak mengatur uang saku sekolah agar tidak boros!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Menyisihkan sebagian uang untuk ditabung di awal, 2) Membawa bekal makanan dan minum dari rumah, 3) Mendahulukan membeli kebutuhan belajar daripada mainan.",
+      "pedoman": "Tiga cara bijak tepat = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-3",
+      "indikator": "Menyebutkan jenis mata uang Indonesia",
+      "soal": "Apa nama mata uang resmi Indonesia dan sebutkan dua contoh nilai pecahannya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mata uang Indonesia adalah Rupiah (Rp), contoh pecahannya uang logam Rp500,00 dan uang kertas Rp5.000,00.",
+      "pedoman": "Rupiah (5) + dua pecahan valid (5)."
+    },
+    {
+      "id": "bindo-6-1-ur-4",
+      "indikator": "Menuliskan kembali ciri-ciri pantun",
+      "soal": "Tuliskan kembali tiga ciri utama dari sebuah pantun anak!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Satu bait terdiri dari 4 baris, 2) Baris 1 dan 2 disebut sampiran sedangkan baris 3 dan 4 disebut isi, 3) Bersajak silang a-b-a-b.",
+      "pedoman": "Tiga ciri pantun benar = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-5",
+      "indikator": "Menyebutkan 4 jenis profesi dan tugasnya",
+      "soal": "Tuliskan empat jenis pekerjaan (profesi) di lingkungan sekitarmu beserta jasa atau barang yang dihasilkannya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Petani menanam padi, 2) Guru mengajar siswa, 3) Dokter mengobati pasien, 4) Nelayan menangkap ikan.",
+      "pedoman": "Empat profesi dan tugas benar = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-6",
+      "indikator": "Membuat contoh pantun bertema menabung/rajin",
+      "soal": "Tuliskan kembali satu bait pantun anak 4 baris tentang ajakan rajin menabung atau rajin belajar!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Ke Pasar Porong membeli jambu / Jangan lupa membawa keranjang / Rajin menabung sejak dahulu / Kelak dewasa hidupmu tenang.",
+      "pedoman": "4 baris + pola a-b-a-b + pesan sesuai = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-7",
+      "indikator": "Menentukan mana kebutuhan mana keinginan",
+      "soal": "Kelompokkan ke dalam kebutuhan atau keinginan: (a) Sepatu sekolah yang sudah jebol, (b) Balon karakter lucu, (c) Sayur bayam makan siang!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) Sepatu baru menggantikan yang jebol = Kebutuhan; (b) Balon karakter = Keinginan; (c) Sayur bayam = Kebutuhan.",
+      "pedoman": "Ketiga pengelompokan benar = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-8",
+      "indikator": "Menuliskan manfaat menabung sejak kelas 2",
+      "soal": "Sebutkan dua manfaat membiasakan diri menabung sejak kelas 2 SD!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Melatih sifat hemat tidak boros, serta memiliki tabungan untuk keperluan mendesak atau membeli perlengkapan sekolah.",
+      "pedoman": "Dua manfaat logis = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-9",
+      "indikator": "Menjelaskan sikap terhadap uang kertas",
+      "soal": "Bagaimana cara merawat uang kertas Rupiah agar tidak cepat rusak?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tidak mencoret-coret uang, tidak meremasnya, dan menyimpannya rapi di dalam dompet atau celengan kering.",
+      "pedoman": "Menyebutkan tidak mencoret/meremas & simpan rapi = skor 10."
+    },
+    {
+      "id": "bindo-6-1-ur-10",
+      "indikator": "Menjelaskan bagian sampiran dan isi pantun",
+      "soal": "Pada pantun 4 baris, manakah baris yang disebut sampiran dan manakah baris yang berisi pesan pantun?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Baris 1 dan 2 disebut sampiran, sedangkan baris 3 dan 4 disebut isi (pesan pantun).",
+      "pedoman": "Sampiran baris 1–2 (5) + isi baris 3–4 (5)."
+    }
+  ]
+}

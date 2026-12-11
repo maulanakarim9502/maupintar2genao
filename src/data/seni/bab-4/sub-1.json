@@ -1,0 +1,524 @@
+{
+  "id": "seni-4-1",
+  "mapelId": "seni",
+  "mapel": "Seni dan Budaya (Rupa & Musik)",
+  "babNo": 4,
+  "babJudul": "Menggambar Pemandangan dan Potret",
+  "subBabNo": 1,
+  "subBabJudul": "Garis Pijak, Pemandangan, Potret & Warna",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Mengalami & Menciptakan Seni Rupa Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Membedakan arah kertas lanskap (mendatar) untuk pemandangan dan potret (tegak) untuk wajah atau bangunan tinggi.",
+    "Menggunakan garis pijak (baseline) sebagai pijakan tanah tempat benda dan makhluk berada agar tidak tampak melayang.",
+    "Membedakan tiga warna primer (merah, kuning, biru) dan hasil campurannya menjadi warna sekunder (oranye, hijau, ungu)."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas II",
+      "penulis": "Rizki Raindriati & Della Naradika",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 4 (Hal. 79–106)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Garis Pijak (Baseline)",
+      "arti": "Garis horisontal di bagian bawah kertas gambar tempat rumah, pohon, orang, dan kendaraan menapak agar tidak melayang.",
+      "contohKalimat": "Sebelum menggambar rumah dan pohon mangga, Santi membuat garis pijak terlebih dahulu."
+    },
+    {
+      "istilah": "Lanskap (Horizontal)",
+      "arti": "Posisi kertas gambar memanjang ke samping (mendatar), cocok untuk menggambar pemandangan alam luas.",
+      "contohKalimat": "Posisi lanskap memudahkan menggambar sawah, sungai Porong, dan deretan gunung."
+    },
+    {
+      "istilah": "Potret (Vertikal)",
+      "arti": "Posisi kertas gambar berdiri tegak ke atas, cocok untuk menggambar wajah/tubuh seseorang atau menara tinggi.",
+      "contohKalimat": "Budi memutar kertas menjadi posisi potret saat menggambar potret wajah ibunya."
+    },
+    {
+      "istilah": "Warna Primer",
+      "arti": "Tiga warna pokok murni yang tidak dihasilkan dari campuran warna lain: Merah, Kuning, dan Biru.",
+      "contohKalimat": "Merah, kuning, dan biru adalah tiga warna primer."
+    },
+    {
+      "istilah": "Warna Sekunder",
+      "arti": "Warna baru hasil pencampuran dua warna primer: Oranye (merah+kuning), Hijau (kuning+biru), dan Ungu (merah+biru).",
+      "contohKalimat": "Mencampur cat kuning dan biru menghasilkan warna sekunder hijau untuk daun."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa gambar rumah dan pohon pada karya anak kelas 2 kadang terlihat seperti melayang di udara?",
+    "Warna apakah yang muncul jika cat air warna kuning dicampur dengan warna biru?"
+  ],
+  "pengertian": "Dalam menggambar pemandangan maupun potret, perupa cilik kelas 2 memperhatikan arah kertas (lanskap mendatar vs potret tegak), garis pijak (baseline) agar objek menapak nyata, serta memadukan warna primer (merah, kuning, biru) menjadi warna sekunder (oranye, hijau, ungu).",
+  "contohNyata": [
+    "Siti meletakkan buku gambar secara lanskap (mendatar) saat menggambar pemandangan tambak bandeng dan matahari terbit di Sidoarjo.",
+    "Rafi menggambar potret wajah ayah memakai posisi kertas potret (berdiri tegak).",
+    "Saat menggambar halaman sekolah, Budi membuat garis pijak di bawah sehingga tiang bendera dan pohon tidak tampak melayang.",
+    "Ketika cat hijau di palet habis, anak-anak mencampur cat kuning dan biru sehingga muncul warna hijau segar."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Memilih Posisi Kertas: Lanskap vs Potret"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Memilih arah kertas sangat penting sebelum mulai menggambar. Posisi LANSKAP (tidur/mendatar) dipilih untuk pemandangan alam yang luas seperti laut, sawah, pasar, atau jalan raya. Posisi POTRET (berdiri/tegak) dipilih saat menggambar wajah/tubuh manusia (potret diri), pohon kelapa tinggi, atau tugu tinggi."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Fungsi Penting Garis Pijak (Baseline)"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengapa Gambar Butuh Garis Pijak?",
+      "isi": "Garis pijak (baseline) adalah garis batas antara tanah dan langit/latar. Tanpa garis pijak, rumah, mobil, atau orang terlihat seperti melayang di awan. Pada gambar potret atau pemandangan, garis pijak memberi kesan kedalaman dan kerapian ruang."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Warna Primer dan Pencampuran Warna Sekunder"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tabel Rahasia Warna SIBER (Primer -> Sekunder)",
+      "header": [
+        "Campuran 2 Warna Primer",
+        "Hasil Warna Sekunder",
+        "Contoh Objek pada Gambar"
+      ],
+      "rows": [
+        [
+          "Merah + Kuning",
+          "Oranye (Jingga)",
+          "Buah jeruk, cahaya matahari senja, atap genteng"
+        ],
+        [
+          "Kuning + Biru",
+          "Hijau",
+          "Daun pepohonan, rumput lapangan, sawah"
+        ],
+        [
+          "Merah + Biru",
+          "Ungu",
+          "Bunga teratai, buah anggur, terung"
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Posisi kertas LANSKAP (mendatar/lebar) cocok untuk menggambar pemandangan alam luas.",
+    "Posisi kertas POTRET (tegak/tinggi) cocok untuk menggambar wajah/potret manusia atau objek tinggi.",
+    "Garis pijak (baseline) adalah garis tempat benda dan orang menapak agar tidak tampak melayang.",
+    "Tiga warna PRIMER (pokok): Merah, Kuning, dan Biru.",
+    "Tiga warna SEKUNDER (campuran): Merah+Kuning = Oranye; Kuning+Biru = Hijau; Merah+Biru = Ungu."
+  ],
+  "tahukahKamu": "Selain warna primer dan sekunder, ada juga warna netral yaitu Hitam dan Putih! Menambah warna putih membuat warna menjadi lebih muda/pastel, sedangkan menambah sedikit hitam membuat warna menjadi lebih tua/gelap.",
+  "rangkuman": [
+    "Menentukan orientasi lanskap atau potret disesuaikan dengan bentuk benda yang digambar.",
+    "Garis pijak membuat susunan objek di gambar tampak alami menapak di tanah.",
+    "Dari tiga warna primer saja, kita dapat menciptakan banyak warna sekunder dengan cara mencampurnya."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_cetak_dan_musik_1796563866568.jpg",
+      "caption": "Siswa kelas 2 berkarya menggambar pemandangan, pola motif batik, dan berkreasi seni.",
+      "alt": "Ilustrasi anak SD Indonesia berkarya seni rupa dan warna",
+      "prompt": "Clean flat educational vector illustration on white background showing Indonesian elementary school children drawing scenery and geometric patterns",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-4-1-pg-1",
+      "indikator": "Menentukan posisi kertas lanskap",
+      "soal": "Jika ingin menggambar pemandangan sawah yang luas, sungai, dan deretan gunung, posisi kertas gambar yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "lanskap (mendatar ke samping)",
+        "B": "potret (berdiri tegak)",
+        "C": "dilipat bulat kecil",
+        "D": "digulung memanjang"
+      },
+      "kunci": "A",
+      "pembahasan": "Lanskap (horisontal/mendatar) memberi ruang lebar untuk pemandangan alam.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-2",
+      "indikator": "Menentukan posisi kertas potret",
+      "soal": "Posisi buku gambar berdiri tegak ke atas untuk menggambar wajah seseorang atau menara disebut posisi ....",
+      "pilihan": {
+        "A": "lanskap",
+        "B": "potret (vertikal)",
+        "C": "diagonal miring",
+        "D": "lingkaran"
+      },
+      "kunci": "B",
+      "pembahasan": "Posisi kertas vertikal (tegak) disebut potret, sesuai untuk objek tinggi atau gambar wajah/diri.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-3",
+      "indikator": "Mengetahui fungsi garis pijak",
+      "soal": "Garis batas tanah tempat gambar rumah, pohon, dan orang berpijak agar tidak terlihat melayang disebut ....",
+      "pilihan": {
+        "A": "garis lengkung awan",
+        "B": "garis putus-putus",
+        "C": "garis pijak (baseline)",
+        "D": "garis tepi penggaris"
+      },
+      "kunci": "C",
+      "pembahasan": "Garis pijak menjadi pijakan dasar objek dalam gambar pemandangan anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-4",
+      "indikator": "Menyebutkan tiga warna primer",
+      "soal": "Ketiga warna pokok murni yang disebut warna primer adalah ....",
+      "pilihan": {
+        "A": "hijau, ungu, dan oranye",
+        "B": "hitam, putih, dan abu-abu",
+        "C": "cokelat, merah muda, dan krem",
+        "D": "merah, kuning, dan biru"
+      },
+      "kunci": "D",
+      "pembahasan": "Tiga warna primer (pokok) dalam seni rupa adalah merah, kuning, dan biru.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-5",
+      "indikator": "Menentukan campuran merah + kuning",
+      "soal": "Jika cat warna merah dicampur merata dengan cat warna kuning, akan menghasilkan warna sekunder ....",
+      "pilihan": {
+        "A": "oranye (jingga)",
+        "B": "hijau",
+        "C": "ungu",
+        "D": "hitam"
+      },
+      "kunci": "A",
+      "pembahasan": "Merah + Kuning = Oranye.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-6",
+      "indikator": "Menentukan campuran kuning + biru",
+      "soal": "Rani kehabisan krayon hijau saat mewarnai daun pohon. Dengan cat air, warna hijau dapat dibuat dari campuran warna ....",
+      "pilihan": {
+        "A": "merah dan biru",
+        "B": "kuning dan biru",
+        "C": "merah dan kuning",
+        "D": "hitam dan kuning"
+      },
+      "kunci": "B",
+      "pembahasan": "Kuning + Biru menghasilkan warna sekunder Hijau.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-7",
+      "indikator": "Menentukan campuran merah + biru",
+      "soal": "Untuk menghasilkan warna ungu pada gambar buah terung atau anggur, dua warna primer yang dicampur adalah ....",
+      "pilihan": {
+        "A": "kuning dan biru",
+        "B": "merah dan kuning",
+        "C": "merah dan biru",
+        "D": "putih dan kuning"
+      },
+      "kunci": "C",
+      "pembahasan": "Merah + Biru menghasilkan warna sekunder Ungu.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-8",
+      "indikator": "Menentukan pengertian gambar potret wajah",
+      "soal": "Gambar wajah ibu, ayah, atau diri sendiri mulai dari kepala sampai bahu dalam seni rupa disebut gambar ....",
+      "pilihan": {
+        "A": "denah jalan",
+        "B": "kartu undangan",
+        "C": "pola batik",
+        "D": "potret"
+      },
+      "kunci": "D",
+      "pembahasan": "Karya gambar atau lukisan rupa wajah seseorang disebut potret.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-4-1-pg-9",
+      "indikator": "Mengidentifikasi tiga warna sekunder",
+      "soal": "Kelompok warna yang semuanya termasuk warna SEKUNDER adalah ....",
+      "pilihan": {
+        "A": "oranye, hijau, dan ungu",
+        "B": "merah, kuning, dan biru",
+        "C": "merah, hijau, dan biru",
+        "D": "putih, kuning, dan hitam"
+      },
+      "kunci": "A",
+      "pembahasan": "Oranye, hijau, dan ungu adalah 3 warna sekunder hasil campuran 2 warna primer.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-10",
+      "indikator": "Menentukan objek yang biasa ada di langit pemandangan",
+      "soal": "Pada gambar pemandangan desa di bagian atas garis horizon/langit, objek yang wajar digambar adalah ....",
+      "pilihan": {
+        "A": "ikan paus dan karang laut",
+        "B": "matahari, awan putih, dan burung terbang",
+        "C": "meja makan dan kursi kelas",
+        "D": "kereta api dan jembatan sungai"
+      },
+      "kunci": "B",
+      "pembahasan": "Bagian langit pada pemandangan lazim diisi awan, matahari, atau burung terbang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-11",
+      "indikator": "Memahami efek warna gelap dan terang dalam mewarnai",
+      "soal": "Jika ingin membuat warna biru tua langit tampak menjadi biru muda cerah memakai cat air, warna yang dicampurkan sedikit adalah ....",
+      "pilihan": {
+        "A": "cat hitam",
+        "B": "cat cokelat tua",
+        "C": "cat putih",
+        "D": "cat ungu"
+      },
+      "kunci": "C",
+      "pembahasan": "Menambahkan cat putih melembutkan warna menjadi lebih muda/terang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-12",
+      "indikator": "Menentukan alat menggambar kering vs basah",
+      "soal": "Krayon, pensil warna, dan spidol termasuk bahan mewarnai teknik kering, sedangkan contoh alat mewarnai teknik basah adalah ....",
+      "pilihan": {
+        "A": "penghapus karet",
+        "B": "pensil 2B",
+        "C": "penggaris besi",
+        "D": "cat air beserta kuas dan palet"
+      },
+      "kunci": "D",
+      "pembahasan": "Cat air memerlukan air pengencer, kuas, dan palet sehingga disebut teknik basah.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-13",
+      "indikator": "Menghubungkan jarak jauh-dekat dengan ukuran gambar",
+      "soal": "Pada gambar pemandangan jalan desa, pohon kelapa yang letaknya DEKAT di tepi jalan sebaiknya digambar ... daripada gunung yang jauh di belakang.",
+      "pilihan": {
+        "A": "lebih besar dan jelas",
+        "B": "lebih kecil daripada titik",
+        "C": "berwarna hitam seluruhnya",
+        "D": "di luar kertas gambar"
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam perspektif sederhana, benda yang dekat tampak lebih besar daripada benda yang jauh.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-14",
+      "indikator": "Menyebutkan bagian wajah pada gambar potret",
+      "soal": "Agar gambar potret wajah seorang anak tampak gembira dan alami, bagian wajah yang paling menonjol digambar adalah ....",
+      "pilihan": {
+        "A": "sepatu dan kaus kaki",
+        "B": "mata yang berbinar, hidung, alis, serta bibir tersenyum",
+        "C": "mobil dan jalan raya",
+        "D": "tulang ikan"
+      },
+      "kunci": "B",
+      "pembahasan": "Ekspresi mata, alis, dan lengkung bibir tersenyum menampilkan kegembiraan pada gambar potret.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-15",
+      "indikator": "Menentukan fungsi sketsa tipis sebelum mewarnai",
+      "soal": "Sebelum menebalkan gambar dengan spidol atau mewarnai memakai krayon, langkah pertama yang baik adalah membuat ....",
+      "pilihan": {
+        "A": "lubang pada kertas",
+        "B": "lipatan origami delapan kali",
+        "C": "sketsa awal memakai pensil secara tipis agar mudah dihapus bila keliru",
+        "D": "coretan tinta pekat tanpa rencana"
+      },
+      "kunci": "C",
+      "pembahasan": "Sketsa pensil tipis membantu menata ukuran dan garis pijak dengan rapi sebelum diwarnai.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-16",
+      "indikator": "Menentukan warna hangat vs dingin",
+      "soal": "Saat menggambar suasana matahari pagi yang cerah dan hangat, kombinasi warna yang paling cocok dipakai adalah ....",
+      "pilihan": {
+        "A": "abu-abu, hitam, dan biru gelap",
+        "B": "ungu pekat dan hitam saja",
+        "C": "putih polos tanpa warna",
+        "D": "kuning, oranye, dan merah cerah (warna hangat)"
+      },
+      "kunci": "D",
+      "pembahasan": "Merah, kuning, dan oranye memberi kesan hangat dan cerah seperti sinar matahari.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-4-1-pg-17",
+      "indikator": "Menganalisis gambar tanpa garis pijak",
+      "soal": "Edo menggambar sebuah rumah dan dua anak bermain bola di tengah-tengah kertas putih tanpa garis tanah atau jalan, sehingga tampak mengambang di udara. Perbaikan terbaik yang disarankan guru adalah ....",
+      "pilihan": {
+        "A": "menambahkan garis pijak tanah atau halaman berumput tepat di bawah kaki anak dan pondasi rumah",
+        "B": "menghapus gambar rumah lalu membuang kertasnya",
+        "C": "menggambar awan di bawah telapak kaki anak",
+        "D": "mewarnai seluruh rumah menjadi hitam pekat"
+      },
+      "kunci": "A",
+      "pembahasan": "Garis pijak tanah tepat di bawah rumah dan kaki membuat keduanya tampak menapak wajar di bumi.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-4-1-pg-18",
+      "indikator": "Menyelesaikan masalah ketiadaan cat sekunder saat melukis",
+      "soal": "Di meja kelompok melukis hanya tersedia tiga botol cat: merah, kuning, dan biru. Siti ingin menggambar bunga ungu, rumput hijau, dan matahari jingga. Bagaimana caranya?",
+      "pilihan": {
+        "A": "Hanya boleh menggambar bunga merah dan kuning saja",
+        "B": "Mencampur merah+biru jadi ungu, kuning+biru jadi hijau, dan merah+kuning jadi jingga di palet",
+        "C": "Menunggu toko buka esok hari",
+        "D": "Mencampur ketiga warna sekaligus dalam satu gelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Dari 3 warna primer (merah, kuning, biru), ketiganya cukup dicampur berpasangan untuk menghasilkan ungu, hijau, dan oranye.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-4-1-pg-19",
+      "indikator": "Memilih orientasi kertas tepat untuk dua tugas berbeda",
+      "soal": "Tugas 1: Menggambar barisan panjang tiga gedung sekolah bersampingan. Tugas 2: Menggambar satu pohon palem raja yang sangat tinggi menjulang. Posisi kertas yang benar berturut-turut adalah ....",
+      "pilihan": {
+        "A": "Tugas 1 potret; Tugas 2 lanskap",
+        "B": "Keduanya wajib posisi miring diagonal",
+        "C": "Tugas 1 lanskap (mendatar); Tugas 2 potret (tegak)",
+        "D": "Keduanya harus dipotong berbentuk lingkaran"
+      },
+      "kunci": "C",
+      "pembahasan": "Deretan bangunan memanjang ke samping memakai lanskap; satu objek sangat tinggi menjulang memakai potret.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-4-1-pg-20",
+      "indikator": "Menjelaskan urutan mewarnai agar hasil gambar bersih",
+      "soal": "Mengapa saat mewarnai gambar pemandangan menggunakan krayon, warna gelap (seperti hitam atau biru tua) sebaiknya digoreskan setelah warna terang?",
+      "pilihan": {
+        "A": "Karena warna hitam mudah hilang terkena angin",
+        "B": "Supaya tangan terasa lebih cepat pegal",
+        "C": "Agar kertas menjadi lebih tipis",
+        "D": "Agar kotoran warna gelap tidak mengotori warna terang seperti kuning atau putih awan"
+      },
+      "kunci": "D",
+      "pembahasan": "Warna terang mudah tercemar noda krayon gelap; mewarnai bagian terang dahulu menjaga gradasi tetap bersih.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-4-1-ur-1",
+      "indikator": "Menulis kembali perbedaan posisi kertas lanskap dan potret",
+      "soal": "Tuliskan kembali perbedaan posisi kertas lanskap dan posisi kertas potret beserta masing-masing contoh gambarnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Lanskap adalah posisi kertas mendatar (lebar ke samping), cocok untuk menggambar pemandangan alam. Potret adalah posisi kertas tegak ke atas, cocok untuk menggambar wajah/potret seseorang atau pohon tinggi.",
+      "pedoman": "Lanskap + contoh (5), Potret + contoh (5)."
+    },
+    {
+      "id": "seni-4-1-ur-2",
+      "indikator": "Menulis kembali pengertian dan fungsi garis pijak",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan garis pijak (baseline) dan apa fungsinya pada gambar!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Garis pijak adalah garis batas tanah di bagian bawah gambar. Fungsinya agar objek seperti rumah, pohon, dan manusia tampak menapak nyata dan tidak melayang.",
+      "pedoman": "Pengertian (5) + fungsi agar tidak melayang (5)."
+    },
+    {
+      "id": "seni-4-1-ur-3",
+      "indikator": "Menyebutkan 3 warna primer",
+      "soal": "Tuliskan kembali tiga warna pokok yang termasuk warna primer!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Merah, Kuning, dan Biru.",
+      "pedoman": "Ketiga warna benar = skor 10."
+    },
+    {
+      "id": "seni-4-1-ur-4",
+      "indikator": "Menuliskan rumus campuran 3 warna sekunder",
+      "soal": "Tuliskan kembali hasil warna sekunder dari campuran berikut: (a) Merah + Kuning, (b) Kuning + Biru, (c) Merah + Biru!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) Oranye/Jingga, (b) Hijau, (c) Ungu.",
+      "pedoman": "Oranye (3), Hijau (3), Ungu (4)."
+    },
+    {
+      "id": "seni-4-1-ur-5",
+      "indikator": "Menjelaskan kegunaan sketsa pensil tipis",
+      "soal": "Tuliskan kembali mengapa sebelum mewarnai kita sebaiknya membuat sketsa menggunakan pensil secara tipis terlebih dahulu!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar mudah dihapus dan diperbaiki jika bentuk gambar kurang tepat sebelum ditebalkan atau diwarnai.",
+      "pedoman": "Mudah dihapus dan dirapikan = skor 10."
+    },
+    {
+      "id": "seni-4-1-ur-6",
+      "indikator": "Menjelaskan cara mewarnai agar jauh dan dekat terlihat jelas",
+      "soal": "Jika menggambar pemandangan jalan desa dengan pohon dekat dan gunung di kejauhan, mana yang ukurannya digambar lebih besar?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Pohon yang letaknya dekat digambar lebih besar dan jelas, sedangkan gunung di kejauhan digambar lebih kecil di belakang.",
+      "pedoman": "Dekat lebih besar (5) + jauh lebih kecil (5)."
+    },
+    {
+      "id": "seni-4-1-ur-7",
+      "indikator": "Menyebutkan bagian utama pada gambar potret wajah",
+      "soal": "Sebutkan empat bagian wajah yang perlu digambar rapi saat membuat karya potret wajah teman atau keluarga!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mata, alis, hidung, mulut/bibir, telinga, dan bentuk rambut.",
+      "pedoman": "Empat bagian wajah relevan = skor 10."
+    },
+    {
+      "id": "seni-4-1-ur-8",
+      "indikator": "Menyebutkan cara mencerahkan warna cat air",
+      "soal": "Jika warna merah cat air terlalu tua dan ingin dibuat menjadi merah muda (pink), warna netral apakah yang harus dicampurkan?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mencampurkan cat warna putih sedikit demi sedikit ke dalam cat merah.",
+      "pedoman": "Cat putih = skor 10."
+    },
+    {
+      "id": "seni-4-1-ur-9",
+      "indikator": "Menyebutkan 3 alat menggambar teknik kering dan basah",
+      "soal": "Berikan dua contoh alat mewarnai teknik kering dan satu contoh alat mewarnai teknik basah!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Teknik kering: krayon dan pensil warna/spidol. Teknik basah: cat air (dengan kuas dan air).",
+      "pedoman": "2 kering (6) + 1 basah (4)."
+    },
+    {
+      "id": "seni-4-1-ur-10",
+      "indikator": "Menilai kebersihan dan kerapian hasil mewarnai",
+      "soal": "Bagaimana cara menjaga hasil gambar pemandanganmu agar bersih dan warnanya rata tidak keluar garis?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mewarnai pelan-pelan searah, membersihkan remahan krayon secara rutin, dan mendahulukan warna terang sebelum warna gelap.",
+      "pedoman": "Mewarnai rapi searah / tidak keluar garis = skor 10."
+    }
+  ]
+}

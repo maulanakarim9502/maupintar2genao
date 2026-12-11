@@ -1,0 +1,529 @@
+{
+  "id": "bindo-7-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 7,
+  "babJudul": "Sayang Lingkungan",
+  "subBabNo": 1,
+  "subBabJudul": "Hemat Air dan Pengelolaan Sampah",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Membaca & Menulis Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan pentingnya air bersih dan cara menghemat air dalam kegiatan harian.",
+    "Membedakan pengelolaan sampah organik (kompos) dan sampah anorganik (daur ulang / ecobrick / tempat pensil).",
+    "Menulis dan menggunakan kalimat imbauan/ajakan (\"Ayo...\", \"Mari...\") dengan tanda seru (!) yang tepat."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Keluargaku Unik untuk SD Kelas II",
+      "penulis": "Widjati Hartiningtyas & Eni Priyanti",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 7 (Hal. 151–174)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Hemat Air",
+      "arti": "Menggunakan air bersih secukupnya tanpa membuang-buang air secara percuma.",
+      "contohKalimat": "Matikan keran saat menyabuni tangan untuk menghemat air bersih."
+    },
+    {
+      "istilah": "Daur Ulang (Recycle)",
+      "arti": "Mengolah kembali barang bekas yang sudah tidak terpakai menjadi benda baru yang bermanfaat.",
+      "contohKalimat": "Botol plastik bekas air mineral dapat didaur ulang menjadi pot bunga cantik."
+    },
+    {
+      "istilah": "Kompos",
+      "arti": "Pupuk alami yang dibuat dari pembusukan sampah organik seperti daun kering dan kulit buah.",
+      "contohKalimat": "Anak-anak memasukkan daun gugur ke lubang biopori untuk membuat kompos."
+    },
+    {
+      "istilah": "Kalimat Imbauan / Ajakan",
+      "arti": "Kalimat untuk mengajak orang melakukan kebaikan, biasanya diawali \"Ayo\" atau \"Mari\" dan diakhiri tanda seru (!).",
+      "contohKalimat": "\"Mari kita matikan keran air setelah berwudu!\" adalah kalimat ajakan."
+    },
+    {
+      "istilah": "Membawa Tumbler",
+      "arti": "Menggunakan botol minum yang bisa dicuci dan dipakai ulang untuk mengurangi sampah plastik sekali pakai.",
+      "contohKalimat": "Siswa kelas 2 membawa tumbler sendiri dari rumah ke sekolah."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa yang akan terjadi jika sumur di rumah kita kering di musim kemarau?",
+    "Bisakah botol plastik bekas air mineral disulap menjadi benda berguna di meja belajarmu?"
+  ],
+  "pengertian": "Sayang lingkungan artinya menjaga bumi tetap bersih dan lestari dengan menghemat pemakaian air bersih, mengurangi plastik sekali pakai, memilah sampah organik dan anorganik (membuat kompos atau daur ulang), serta mengajak teman melalui kalimat imbauan yang santun.",
+  "contohNyata": [
+    "Rafi memakai air secukupnya saat berwudu di musala sekolah dan menutup rapat kerannya setelah selesai.",
+    "Siswa kelas 2 SDN di Porong membawa tempat makan dan botol minum (tumbler) sendiri dari rumah.",
+    "Daun kering di taman sekolah dikumpulkan ke bak kompos, sedangkan botol plastik dibuat tempat pensil hias.",
+    "Di dinding kamar mandi sekolah dipasang poster bertuliskan kalimat ajakan: \"Ayo hemat air, tutup keran setelah digunakan!\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengapa Kita Harus Menghemat Air?"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Air bersih sangat penting untuk minum, memasak, mandi, berwudu, dan menyiram tanaman. Meskipun bumi memiliki banyak laut, air laut terasa asin sehingga jumlah air tawar bersih terbatas. Ketika musim kemarau tiba, banyak daerah mengalami kekeringan jika air tidak dihemat sejak sekarang."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Cara Anak Kelas 2 Menghemat Air:",
+      "items": [
+        "Tutup keran air ketika sedang menggosok gigi atau menyabuni tangan.",
+        "Gunakan gayung atau gelas saat berkumur agar air tidak terbuang sia-sia.",
+        "Segera beri tahu ayah atau guru jika melihat keran air atau pipa yang bocor menetes.",
+        "Air bekas cucian beras atau sayuran dapat digunakan ibu untuk menyiram tanaman."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Memilah Sampah & Prinsip 3R (Reduce, Reuse, Recycle)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Pengelolaan Sampah Organik dan Anorganik",
+      "header": [
+        "Jenis Sampah",
+        "Contoh Barang",
+        "Cara Mengolah yang Benar"
+      ],
+      "rows": [
+        [
+          "Organik (Hijau)",
+          "Daun kering, sisa sayur, kulit buah",
+          "Diolah menjadi pupuk kompos atau dimasukkan ke lubang biopori"
+        ],
+        [
+          "Anorganik (Kuning)",
+          "Botol plastik, sedotan, kaleng, kardus",
+          "Dicuci bersih lalu didaur ulang menjadi pot bunga, tempat pensil, atau dijual ke bank sampah"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Menulis Kalimat Imbauan dan Ajakan yang Efektif"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Ciri Kalimat Imbauan / Ajakan pada Poster",
+      "isi": "Kalimat imbauan mengajak pembaca melakukan perbuatan baik dengan bahasa sopan dan singkat. Gunakan kata ajakan \"Ayo\" atau \"Mari\", huruf kapital di awal kalimat, dan akhiri dengan tanda seru (!). Contoh: \"Ayo buang sampah sesuai jenisnya!\" atau \"Mari kurangi sampah plastik dengan membawa botol minum sendiri!\""
+    }
+  ],
+  "hafalkan": [
+    "Air tawar bersih jumlahnya terbatas sehingga wajib dihemat setiap hari.",
+    "Contoh hemat air: menutup keran saat menggosok gigi/menyabuni tangan dan melapor jika ada keran bocor.",
+    "Sampah organik (daun, sisa buah) diolah menjadi pupuk kompos; sampah anorganik (plastik, kaleng) didaur ulang.",
+    "Membawa kotak makan dan botol minum (tumbler) sendiri membantu mengurangi sampah plastik.",
+    "Kalimat imbauan/ajakan memakai kata \"Ayo\" atau \"Mari\" dan diakhiri tanda seru (!)."
+  ],
+  "tahukahKamu": "Tahukah kamu bahwa satu botol plastik bekas minuman baru bisa hancur terurai di dalam tanah setelah ratusan tahun? Karena itu, mendaur ulang botol plastik menyelamatkan tanah dan sungai kita!",
+  "rangkuman": [
+    "Menghemat air bersih menjaga persediaan air tetap cukup saat musim kemarau tiba.",
+    "Memilah sampah organik dan anorganik memudahkan pembuatan kompos dan kerajinan daur ulang.",
+    "Poster kalimat imbauan mengajak seluruh warga sekolah ikut peduli lingkungan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bindo_hemat_lingkungan_1796984352362.jpg",
+      "caption": "Anak kelas 2 membiasakan bijak menabung uang serta menghemat air bersih dan memilah sampah.",
+      "alt": "Ilustrasi vektor anak Indonesia menabung di celengan, hemat air, dan memilah sampah",
+      "prompt": "Clean flat vector educational textbook illustration on pure white background showing children saving coins and conserving water",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bindo-7-1-pg-1",
+      "indikator": "Menyebutkan alasan pentingnya hemat air",
+      "soal": "Mengapa kita tidak boleh membuang-buang air tawar bersih dengan sia-sia?",
+      "pilihan": {
+        "A": "Karena persediaan air tawar bersih terbatas dan bisa habis saat musim kemarau",
+        "B": "Karena air laut rasanya manis dan bisa diminum langsung",
+        "C": "Karena air hujan turun setiap jam sepanjang tahun",
+        "D": "Karena keran air akan rusak jika ditutup"
+      },
+      "kunci": "A",
+      "pembahasan": "Air laut asin sehingga tidak langsung diminum; cadangan air tawar bersih harus dihemat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-2",
+      "indikator": "Menentukan cara hemat air saat gosok gigi",
+      "soal": "Kebiasaan hemat air yang benar ketika menggosok gigi di kamar mandi adalah ....",
+      "pilihan": {
+        "A": "membuka keran deras selama lima menit",
+        "B": "mematikan keran saat menyikat gigi dan memakai gelas untuk berkumur",
+        "C": "bermain semprotan air ke cermin",
+        "D": "membiarkan bak mandi meluap penuh"
+      },
+      "kunci": "B",
+      "pembahasan": "Menutup keran saat menyikat dan memakai gelas menghemat banyak liter air setiap hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-3",
+      "indikator": "Mengidentifikasi bahan pembuat kompos",
+      "soal": "Sampah dedaunan kering dan sisa sayuran dapat diolah menjadi ....",
+      "pilihan": {
+        "A": "mainan plastik",
+        "B": "kaca jendela",
+        "C": "pupuk kompos alami",
+        "D": "kaleng minuman"
+      },
+      "kunci": "C",
+      "pembahasan": "Sampah organik seperti daun kering diolah menjadi pupuk kompos yang menyuburkan tanaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-4",
+      "indikator": "Menentukan kata pembuka kalimat ajakan",
+      "soal": "Kalimat imbauan atau ajakan biasanya dimulai dengan kata ....",
+      "pilihan": {
+        "A": "Siapa atau Kapan",
+        "B": "Mengapa atau Bagaimana",
+        "C": "Dilarang keras",
+        "D": "Ayo atau Mari"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata \"Ayo\" dan \"Mari\" adalah kata kunci pembuka kalimat ajakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-5",
+      "indikator": "Menentukan tanda baca penutup kalimat ajakan",
+      "soal": "Pada bagian paling akhir sebuah kalimat ajakan, kita menuliskan tanda ....",
+      "pilihan": {
+        "A": "tanda seru (!)",
+        "B": "tanda tanya (?)",
+        "C": "tanda koma (,)",
+        "D": "tanda hubung (-)"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat ajakan atau seruan kebaikan diakhiri dengan tanda seru (!).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-6",
+      "indikator": "Mengurangi sampah plastik di sekolah",
+      "soal": "Cara paling mudah bagi siswa kelas 2 untuk mengurangi sampah gelas dan botol plastik di kantin adalah ....",
+      "pilihan": {
+        "A": "membeli minuman kemasan baru setiap jam",
+        "B": "membawa botol minum (tumbler) sendiri dari rumah",
+        "C": "membuang gelas plastik ke sungai",
+        "D": "tidak pernah minum air seharian"
+      },
+      "kunci": "B",
+      "pembahasan": "Botol minum guna ulang (tumbler) mengurangi timbulan sampah plastik sekali pakai.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-7",
+      "indikator": "Menentukan contoh benda daur ulang plastik",
+      "soal": "Botol plastik bekas air mineral dapat didaur ulang anak kelas 2 menjadi ....",
+      "pilihan": {
+        "A": "roti bakar",
+        "B": "kertas gambar",
+        "C": "tempat pensil hias atau pot bunga gantung",
+        "D": "sabun mandi"
+      },
+      "kunci": "C",
+      "pembahasan": "Memotong dan menghias botol bekas menghasilkan tempat pensil atau pot tanaman yang berguna.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-8",
+      "indikator": "Menentukan tempat sampah warna hijau dan kuning",
+      "soal": "Jika di sekolah tersedia tempat sampah organik (hijau) dan anorganik (kuning), maka bungkus permen plastik dibuang ke tempat ....",
+      "pilihan": {
+        "A": "organik (hijau)",
+        "B": "lubang pupuk kompos",
+        "C": "taman bunga",
+        "D": "anorganik (kuning)"
+      },
+      "kunci": "D",
+      "pembahasan": "Plastik termasuk sampah anorganik karena sulit membusuk secara alami.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-7-1-pg-9",
+      "indikator": "Mengidentifikasi kalimat ajakan yang paling tepat",
+      "soal": "Manakah kalimat berikut yang merupakan kalimat ajakan hemat air yang baik?",
+      "pilihan": {
+        "A": "Mari kita matikan keran air setelah selesai digunakan!",
+        "B": "Berapa liter air yang ada di ember itu?",
+        "C": "Kemarin hujan turun sangat deras di Porong.",
+        "D": "Air di gelas berwarna bening sekali."
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat \"Mari kita matikan keran air setelah selesai digunakan!\" memakai kata ajakan dan tanda seru.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-10",
+      "indikator": "Memahami istilah daur ulang",
+      "soal": "Kegiatan mengolah kembali barang bekas yang sudah tidak terpakai menjadi produk baru bermanfaat disebut ....",
+      "pilihan": {
+        "A": "penebangan",
+        "B": "daur ulang",
+        "C": "pemborosan",
+        "D": "pembakaran"
+      },
+      "kunci": "B",
+      "pembahasan": "Daur ulang (recycle) mengubah sampah bekas menjadi barang berguna.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-11",
+      "indikator": "Mengetahui bahaya membakar sampah plastik",
+      "soal": "Mengapa sampah plastik tidak baik dibakar sembarangan di depan rumah?",
+      "pilihan": {
+        "A": "Karena api akan mendingin cepat",
+        "B": "Karena plastik langsung berubah menjadi tanah subur",
+        "C": "Karena asap pembakaran plastik beracun dan mencemari udara pernapasan",
+        "D": "Karena membakar plastik menghasilkan udara segar"
+      },
+      "kunci": "C",
+      "pembahasan": "Asap bakaran plastik mengandung zat beracun berbahaya bagi paru-paru dan udara sekitar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-12",
+      "indikator": "Menggunakan kembali air bekas cucian",
+      "soal": "Ibu di rumah selesai mencuci beras untuk dimasak. Agar air bekas cucian beras bermanfaat, sebaiknya dipakai untuk ....",
+      "pilihan": {
+        "A": "diminum langsung",
+        "B": "mencuci pakaian seragam putih",
+        "C": "mengepel ruang tamu yang licin",
+        "D": "menyiram tanaman bunga dan sayur di pot halaman"
+      },
+      "kunci": "D",
+      "pembahasan": "Air bilasan beras kaya nutrisi dan sangat bagus untuk menyiram tanaman.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-13",
+      "indikator": "Memilih tindakan saat melihat keran menetes terus",
+      "soal": "Di tempat wudu sekolah ada satu keran yang sudah diputar tetapi airnya masih terus menetes deras. Tindakanmu yang tepat adalah ....",
+      "pilihan": {
+        "A": "segera melapor kepada guru piket atau penjaga sekolah agar diperbaiki",
+        "B": "membiarkannya karena bukan keran di rumahmu",
+        "C": "memukul keran sampai patah",
+        "D": "membuka semua keran lain agar sama-sama mengalir"
+      },
+      "kunci": "A",
+      "pembahasan": "Melaporkan keran rusak kepada guru/penjaga sekolah mencegah banyak air bersih terbuang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-14",
+      "indikator": "Mengelompokkan sampah daun dan botol",
+      "soal": "Pasangan barang dan jenis sampahnya yang benar adalah ....",
+      "pilihan": {
+        "A": "Kaleng susu — sampah organik",
+        "B": "Kulit pisang dan daun jambu — sampah organik",
+        "C": "Kantong kresek — sampah organik",
+        "D": "Sisa nasi — sampah anorganik"
+      },
+      "kunci": "B",
+      "pembahasan": "Kulit pisang dan daun mudah membusuk sehingga termasuk sampah organik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-15",
+      "indikator": "Mengetahui fungsi lubang biopori",
+      "soal": "Lubang resapan di halaman rumah atau sekolah yang diisi sampah daun kering untuk menyerap air hujan sekaligus menghasilkan kompos disebut ....",
+      "pilihan": {
+        "A": "sumur minyak",
+        "B": "kolam ikan",
+        "C": "lubang biopori",
+        "D": "tandon air atas"
+      },
+      "kunci": "C",
+      "pembahasan": "Lubang biopori membantu penyerapan air hujan ke tanah dan mengolah daun kering menjadi kompos.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-16",
+      "indikator": "Memilih judul poster lingkungan yang menarik",
+      "soal": "Kelompok Budi membuat poster tentang menanam pohon di sekitar sekolah. Kalimat poster yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Pohon adalah tumbuhan yang memiliki akar dan daun.",
+        "B": "Siapa yang kemarin menanam bunga melati di depan kelas?",
+        "C": "Di halaman belakang sekolah ada lima pohon mangga tinggi.",
+        "D": "Ayo tanam satu pohon untuk udara yang lebih sejuk!"
+      },
+      "kunci": "D",
+      "pembahasan": "Poster lingkungan memakai kalimat ajakan singkat, kuat, dan mudah diingat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-7-1-pg-17",
+      "indikator": "Menyelesaikan masalah sampah makanan di kelas",
+      "soal": "Di kelas 2 ada kegiatan makan bersama, namun banyak siswa membawa jajanan berkemasan plastik sehingga tong sampah meluap penuh. Solusi terbaik untuk kegiatan berikutnya adalah ....",
+      "pilihan": {
+        "A": "mengajak siswa membawa kotak makan dan botol minum sendiri dari rumah serta memilah sampah yang ada",
+        "B": "melarang seluruh siswa makan di sekolah selamanya",
+        "C": "membuang sampah ke halaman kelas sebelah agar tong sampah tetap kosong",
+        "D": "menyembunyikan sampah plastik di dalam laci bangku"
+      },
+      "kunci": "A",
+      "pembahasan": "Membawa wadah guna ulang dari rumah mencegah penumpukan sampah plastik sejak awal.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-7-1-pg-18",
+      "indikator": "Menganalisis kalimat ajakan vs kalimat larangan",
+      "soal": "Perhatikan kalimat: \"Jangan buang sampah di sungai!\" Agar lebih bersifat ajakan positif memakai kata \"Ayo\", kalimat tersebut dapat diubah menjadi ....",
+      "pilihan": {
+        "A": "Apakah sungai ini boleh diisi sampah?",
+        "B": "Ayo buang sampah pada tempatnya agar sungai kita bersih dan bebas banjir!",
+        "C": "Sungai di desa kami airnya sangat jernih sekali.",
+        "D": "Kemarin warga membersihkan sampah yang menyumbat sungai."
+      },
+      "kunci": "B",
+      "pembahasan": "Ajakan positif memberi tahu tindakan benar yang harus dilakukan (\"buang sampah pada tempatnya\") dimulai dengan \"Ayo\".",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-7-1-pg-19",
+      "indikator": "Mengaitkan perilaku hemat air dengan musim kemarau",
+      "soal": "Mengapa hemat air harus tetap dilakukan bahkan ketika sedang musim hujan?",
+      "pilihan": {
+        "A": "Karena air hujan tidak baik untuk tanaman",
+        "B": "Karena musim hujan tidak pernah terjadi banjir",
+        "C": "Karena air bersih yang mengalir dari keran membutuhkan pengolahan dan persediaan cadangan air tanah harus dijaga untuk musim kemarau",
+        "D": "Karena menyalakan keran saat hujan dilarang oleh dokter"
+      },
+      "kunci": "C",
+      "pembahasan": "Kebiasaan hemat air menjaga ketersediaan air tanah jangka panjang dan tidak membuang air olahan bersih.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-7-1-pg-20",
+      "indikator": "Memahami prinsip 3R (Reduce, Reuse, Recycle)",
+      "soal": "Siti memakai kembali sisi belakang kertas kalender lama yang masih kosong untuk membuat coretan berhitung matematika. Sikap Siti merupakan contoh ....",
+      "pilihan": {
+        "A": "memperbanyak sampah kertas",
+        "B": "merusak kalender di dinding",
+        "C": "membuang kertas ke tempat sampah",
+        "D": "memanfaatkan ulang barang bekas (Reuse) untuk menghemat kertas"
+      },
+      "kunci": "D",
+      "pembahasan": "Menggunakan kembali barang yang masih punya sisi layak pakai adalah langkah Reuse (memakai kembali).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-7-1-ur-1",
+      "indikator": "Menuliskan cara menghemat air di rumah dan sekolah",
+      "soal": "Tuliskan kembali empat cara menghemat air bersih yang dapat kamu lakukan setiap hari!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Mematikan keran saat menyabuni tangan atau menggosok gigi, 2) Memakai gayung/gelas seperlunya, 3) Melapor jika ada keran bocor, 4) Memakai air bekas cucian beras untuk menyiram tanaman.",
+      "pedoman": "Empat cara hemat air yang tepat = skor 10."
+    },
+    {
+      "id": "bindo-7-1-ur-2",
+      "indikator": "Menulis kembali perbedaan sampah organik dan anorganik",
+      "soal": "Tuliskan kembali pengertian serta contoh dari sampah organik dan sampah anorganik!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Sampah organik adalah sampah yang mudah membusuk berasal dari makhluk hidup (contoh: daun kering, kulit buah). Sampah anorganik sulit terurai (contoh: botol plastik, kaleng).",
+      "pedoman": "Organik + contoh (5), Anorganik + contoh (5)."
+    },
+    {
+      "id": "bindo-7-1-ur-3",
+      "indikator": "Menjelaskan arti daur ulang dan kompos",
+      "soal": "Tuliskan kembali arti dari \"daur ulang\" dan \"pupuk kompos\"!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Daur ulang adalah mengolah kembali barang bekas menjadi benda baru bermanfaat. Kompos adalah pupuk alami dari pembusukan sampah organik seperti daun dan sisa sayur.",
+      "pedoman": "Daur ulang (5) + kompos (5)."
+    },
+    {
+      "id": "bindo-7-1-ur-4",
+      "indikator": "Menulis kembali ciri kalimat imbauan/ajakan",
+      "soal": "Tuliskan kembali dua ciri kalimat imbauan (ajakan) yang baik!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Diawali kata ajakan seperti \"Ayo\" atau \"Mari\", bahasanya singkat dan sopan, serta diakhiri tanda seru (!).",
+      "pedoman": "Kata Ayo/Mari (5) + tanda seru (!) dan bahasa santun (5)."
+    },
+    {
+      "id": "bindo-7-1-ur-5",
+      "indikator": "Membuat kalimat ajakan hemat air",
+      "soal": "Buatlah satu kalimat ajakan yang tepat untuk ditempel di dekat keran tempat cuci tangan sekolah!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: \"Ayo hemat air, tutup kembali keran dengan rapat setelah mencuci tangan!\"",
+      "pedoman": "Memakai Ayo/Mari + tanda seru + pesan hemat air = skor 10."
+    },
+    {
+      "id": "bindo-7-1-ur-6",
+      "indikator": "Membuat kalimat ajakan mengurangi plastik",
+      "soal": "Tuliskan satu kalimat ajakan menggunakan kata \"Mari\" agar teman-teman membawa botol minum (tumbler) sendiri!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: \"Mari kurangi sampah plastik dengan membawa botol minum sendiri dari rumah!\"",
+      "pedoman": "Memakai Mari + tanda seru + topik tumbler = skor 10."
+    },
+    {
+      "id": "bindo-7-1-ur-7",
+      "indikator": "Menyebutkan hasil daur ulang botol plastik",
+      "soal": "Sebutkan dua benda berguna yang dapat dibuat dari daur ulang botol plastik bekas!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tempat pensil hias, pot bunga gantung, celengan hias, atau tempat menanam hidroponik sederhana.",
+      "pedoman": "Dua kerajinan daur ulang tepat = skor 10."
+    },
+    {
+      "id": "bindo-7-1-ur-8",
+      "indikator": "Menjelaskan mengapa air laut tidak bisa langsung diminum",
+      "soal": "Meskipun laut sangat luas, mengapa kita tetap harus menghemat air bersih dari sumur atau PDAM?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena air laut rasanya asin dan tidak bisa langsung diminum, sedangkan jumlah air tawar bersih terbatas.",
+      "pedoman": "Air laut asin + air tawar terbatas = skor 10."
+    },
+    {
+      "id": "bindo-7-1-ur-9",
+      "indikator": "Menjelaskan bahaya sampah plastik di sungai",
+      "soal": "Sebutkan dua akibat buruk jika botol dan kantong plastik dibuang sembarangan ke sungai!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Aliran sungai tersumbat menyebabkan banjir dan mencemari air sehingga ikan maupun makhluk air terganggu.",
+      "pedoman": "Dua dampak buruk logis = skor 10."
+    },
+    {
+      "id": "bindo-7-1-ur-10",
+      "indikator": "Memberi contoh pemanfaatan kertas bekas",
+      "soal": "Bagaimana caramu memanfaatkan kertas kalender bekas atau buku tulis yang masih memiliki halaman kosong di rumah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Memakai bagian belakang atau halaman kosongnya untuk latihan berhitung matematika, mencatat, atau melipat origami.",
+      "pedoman": "Memanfaatkan ulang sisi kosong kertas = skor 10."
+    }
+  ]
+}

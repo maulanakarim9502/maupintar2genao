@@ -1,0 +1,548 @@
+{
+  "id": "bing-6-1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris (Opsional)",
+  "babNo": 6,
+  "babJudul": "It Is My Family",
+  "subBabNo": 1,
+  "subBabJudul": "My Family (Anggota Keluarga)",
+  "verifikasi": true,
+  "cp": [
+    "CP Bahasa Inggris Fase A (Menyimak–Berbicara dan Membaca–Memirsa)"
+  ],
+  "atp": [
+    "Mengenal dan mengucapkan kosakata anggota keluarga inti dan keluarga besar dalam Bahasa Inggris.",
+    "Menggunakan kata ganti orang \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan secara tepat.",
+    "Memahami kata milik sederhana (my, your, his, her) dalam kalimat perkenalan keluarga."
+  ],
+  "modulPorong": "Disusun sesuai My Next Words Grade 2 Unit 6, ATP Sidoarjo, dan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 2 – Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 6: It Is My Family (Hal. 63–74)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Father & Mother",
+      "arti": "Father artinya ayah (bapak); Mother artinya ibu (mama/bunda).",
+      "contohKalimat": "He is my father. She is my mother."
+    },
+    {
+      "istilah": "Brother & Sister",
+      "arti": "Brother artinya saudara laki-laki (kakak/adik laki-laki); Sister artinya saudara perempuan (kakak/adik perempuan).",
+      "contohKalimat": "Dito is my brother, and Rina is my sister."
+    },
+    {
+      "istilah": "Grandfather & Grandmother",
+      "arti": "Grandfather artinya kakek; Grandmother artinya nenek.",
+      "contohKalimat": "My grandfather and grandmother live in Sidoarjo."
+    },
+    {
+      "istilah": "Uncle & Aunt",
+      "arti": "Uncle artinya paman (om); Aunt artinya bibi (tante/bulek).",
+      "contohKalimat": "Mr. Budi is my uncle. Mrs. Sari is my aunt."
+    },
+    {
+      "istilah": "He / She & My / Your",
+      "arti": "He = dia laki-laki; She = dia perempuan; My = milik saya; Your = milik kamu.",
+      "contohKalimat": "She is my grandmother. Who is she?"
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa saja anggota keluarga yang tinggal bersamamu di rumah?",
+    "Bagaimana cara memperkenalkan ayah dan ibumu kepada teman dalam Bahasa Inggris?"
+  ],
+  "pengertian": "Family artinya keluarga. Dalam Unit 6 My Next Words Grade 2, kita belajar menyebutkan anggota keluarga dalam Bahasa Inggris (father, mother, brother, sister, grandfather, grandmother, uncle, aunt) serta memakai kata \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+  "contohNyata": [
+    "Saat memperkenalkan foto ayah kepada teman di Porong: \"Look! He is my father. His name is Mr. Ahmad.\"",
+    "Saat menunjuk foto ibu dan adik perempuan: \"She is my mother, and she is my little sister.\"",
+    "Saat berkunjung ke rumah kakek dan nenek di desa: \"He is my grandfather. She is my grandmother.\"",
+    "Menggunakan kalimat tanya sopan: \"Who is he?\" -> \"He is my uncle.\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Kosakata Anggota Keluarga (Family Members)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setiap orang memiliki keluarga yang saling menyayangi. Keluarga inti terdiri dari ayah, ibu, dan anak-anak, sedangkan keluarga besar mencakup kakek, nenek, paman, dan bibi. Ayo pelajari nama-nama anggota keluarga dalam Bahasa Inggris pada tabel berikut!"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Daftar Kosakata Anggota Keluarga (My Family)",
+      "header": [
+        "Bahasa Inggris",
+        "Cara Baca Sederhana",
+        "Arti Bahasa Indonesia",
+        "Kata Ganti"
+      ],
+      "rows": [
+        [
+          "Father",
+          "fa-dher",
+          "Ayah / Bapak",
+          "He"
+        ],
+        [
+          "Mother",
+          "ma-dher",
+          "Ibu / Mama",
+          "She"
+        ],
+        [
+          "Brother",
+          "bra-dher",
+          "Saudara laki-laki",
+          "He"
+        ],
+        [
+          "Sister",
+          "sis-ter",
+          "Saudara perempuan",
+          "She"
+        ],
+        [
+          "Grandfather",
+          "gren-fa-dher",
+          "Kakek",
+          "He"
+        ],
+        [
+          "Grandmother",
+          "gren-ma-dher",
+          "Nenek",
+          "She"
+        ],
+        [
+          "Uncle / Aunt",
+          "ang-kel / ant",
+          "Paman / Bibi",
+          "He / She"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat: \"He is...\" dan \"She is...\""
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aturan Emas Kata Ganti \"He\" dan \"She\"",
+      "isi": "1) Gunakan \"He is...\" (Dia adalah...) khusus untuk anggota keluarga LAKI-LAKI: father, brother, grandfather, uncle. Contoh: He is my brother.\n2) Gunakan \"She is...\" (Dia adalah...) khusus untuk anggota keluarga PEREMPUAN: mother, sister, grandmother, aunt. Contoh: She is my mother.\n3) Untuk menanyakan siapa seseorang: \"Who is he?\" (Siapa dia laki-laki?) atau \"Who is she?\" (Siapa dia perempuan?)."
+    }
+  ],
+  "hafalkan": [
+    "Father = ayah, Mother = ibu, Brother = saudara laki-laki, Sister = saudara perempuan.",
+    "Grandfather = kakek, Grandmother = nenek, Parents = kedua orang tua (ayah dan ibu).",
+    "Uncle = paman (om), Aunt = bibi (tante), Cousin = sepupu.",
+    "\"He is...\" dipakai untuk laki-laki (father, brother, grandfather, uncle).",
+    "\"She is...\" dipakai untuk perempuan (mother, sister, grandmother, aunt)."
+  ],
+  "tahukahKamu": "Kata \"parents\" dalam Bahasa Inggris berarti kedua orang tua (father and mother), sedangkan \"grandparents\" berarti kakek dan nenek (grandfather and grandmother)!",
+  "rangkuman": [
+    "Anggota keluarga dalam Bahasa Inggris meliputi father, mother, brother, sister, grandfather, grandmother, uncle, dan aunt.",
+    "Kata ganti \"He\" digunakan untuk laki-laki dan \"She\" digunakan untuk perempuan.",
+    "Kalimat \"It is my family\" digunakan untuk menunjukkan foto atau anggota keluarga kita sendiri."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bing_keluarga_hewan_1796984352390.jpg",
+      "caption": "Ilustrasi anggota keluarga ramah dan berbagai hewan dengan ciri ukuran tubuhnya.",
+      "alt": "Ilustrasi keluarga Indonesia dan hewan seperti gajah, jerapah, dan kucing",
+      "prompt": "Clean flat vector illustration on pure white background showing a cheerful family and friendly animals like an elephant, giraffe, and cat for Grade 2 English learning",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-6-1-pg-1",
+      "indikator": "Menyebutkan arti kata father",
+      "soal": "Bahasa Inggris dari kata \"ayah\" adalah ....",
+      "pilihan": {
+        "A": "father",
+        "B": "mother",
+        "C": "sister",
+        "D": "aunt"
+      },
+      "kunci": "A",
+      "pembahasan": "Father berarti ayah, sedangkan mother berarti ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-2",
+      "indikator": "Menyebutkan arti kata mother",
+      "soal": "Arti dari kata \"mother\" dalam Bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "nenek",
+        "B": "ibu",
+        "C": "bibi",
+        "D": "saudara perempuan"
+      },
+      "kunci": "B",
+      "pembahasan": "Mother artinya ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-3",
+      "indikator": "Menentukan kata bahasa Inggris saudara perempuan",
+      "soal": "Rani memiliki seorang kakak perempuan bernama Sinta. Kakak perempuan dalam Bahasa Inggris disebut ....",
+      "pilihan": {
+        "A": "brother",
+        "B": "uncle",
+        "C": "sister",
+        "D": "grandfather"
+      },
+      "kunci": "C",
+      "pembahasan": "Sister berarti saudara perempuan (kakak atau adik perempuan).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-4",
+      "indikator": "Menentukan kata bahasa Inggris saudara laki-laki",
+      "soal": "Bima adalah adik laki-laki Dita. Kata \"saudara laki-laki\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "mother",
+        "B": "grandmother",
+        "C": "aunt",
+        "D": "brother"
+      },
+      "kunci": "D",
+      "pembahasan": "Brother berarti saudara laki-laki (kakak atau adik laki-laki).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-5",
+      "indikator": "Menyebutkan arti kata grandfather",
+      "soal": "\"He is my grandfather.\" Kata \"grandfather\" artinya ....",
+      "pilihan": {
+        "A": "kakek",
+        "B": "paman",
+        "C": "ayah",
+        "D": "adik laki-laki"
+      },
+      "kunci": "A",
+      "pembahasan": "Grandfather adalah kakek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-6",
+      "indikator": "Menyebutkan arti kata grandmother",
+      "soal": "Orang tua perempuan dari ayah atau ibu kita disebut nenek, dalam Bahasa Inggris disebut ....",
+      "pilihan": {
+        "A": "aunt",
+        "B": "grandmother",
+        "C": "mother",
+        "D": "sister"
+      },
+      "kunci": "B",
+      "pembahasan": "Grandmother berarti nenek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-7",
+      "indikator": "Menentukan arti kata uncle",
+      "soal": "Adik atau kakak laki-laki dari ayah atau ibu kita disebut paman. Kata bahasa Inggrisnya adalah ....",
+      "pilihan": {
+        "A": "brother",
+        "B": "father",
+        "C": "uncle",
+        "D": "aunt"
+      },
+      "kunci": "C",
+      "pembahasan": "Uncle artinya paman (om).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-8",
+      "indikator": "Menentukan arti kata aunt",
+      "soal": "Mrs. Wati adalah adik perempuan dari ibuku. Dalam Bahasa Inggris, Mrs. Wati adalah my ....",
+      "pilihan": {
+        "A": "uncle",
+        "B": "brother",
+        "C": "grandfather",
+        "D": "aunt"
+      },
+      "kunci": "D",
+      "pembahasan": "Aunt artinya bibi atau tante.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-6-1-pg-9",
+      "indikator": "Menggunakan kata ganti He atau She untuk father",
+      "soal": "Lengkapi kalimat perkenalan foto ayah berikut: \"... is my father.\"",
+      "pilihan": {
+        "A": "He",
+        "B": "She",
+        "C": "It",
+        "D": "We"
+      },
+      "kunci": "A",
+      "pembahasan": "Father adalah laki-laki, sehingga kata gantinya menggunakan \"He\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-10",
+      "indikator": "Menggunakan kata ganti He atau She untuk sister",
+      "soal": "Lengkapi kalimat berikut: \"Look at Rani. ... is my little sister.\"",
+      "pilihan": {
+        "A": "He",
+        "B": "She",
+        "C": "His",
+        "D": "They"
+      },
+      "kunci": "B",
+      "pembahasan": "Sister adalah perempuan, sehingga kata gantinya menggunakan \"She\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-11",
+      "indikator": "Menjawab pertanyaan Who is he",
+      "soal": "A: \"Who is he?\"\nB: \"He is my ... (paman).\" Kata yang tepat untuk melengkapi jawaban adalah ....",
+      "pilihan": {
+        "A": "aunt",
+        "B": "mother",
+        "C": "uncle",
+        "D": "grandmother"
+      },
+      "kunci": "C",
+      "pembahasan": "\"He\" merujuk pada laki-laki dan paman dalam Bahasa Inggris adalah uncle.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-12",
+      "indikator": "Menjawab pertanyaan Who is she",
+      "soal": "A: \"Who is she?\"\nB: \"She is my ... (nenek).\" Kata yang tepat untuk melengkapi jawaban adalah ....",
+      "pilihan": {
+        "A": "grandfather",
+        "B": "father",
+        "C": "brother",
+        "D": "grandmother"
+      },
+      "kunci": "D",
+      "pembahasan": "Nenek dalam Bahasa Inggris adalah grandmother dan sesuai dengan kata ganti \"She\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-13",
+      "indikator": "Menyusun kalimat bahasa Inggris sederhana",
+      "soal": "Susunan kalimat yang benar dari kata acak \"is - my - mother - She\" adalah ....",
+      "pilihan": {
+        "A": "She is my mother.",
+        "B": "My mother she is.",
+        "C": "Is she my mother.",
+        "D": "Mother my is she."
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat berita yang benar dimulai dari subjek \"She\", diikuti \"is\", lalu \"my mother\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-14",
+      "indikator": "Memahami arti kata family",
+      "soal": "Judul Unit 6 adalah \"It Is My Family\". Arti kata \"family\" adalah ....",
+      "pilihan": {
+        "A": "sekolah",
+        "B": "keluarga",
+        "C": "rumah",
+        "D": "teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Family artinya keluarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-15",
+      "indikator": "Membedakan anggota keluarga berdasarkan jenis kelamin",
+      "soal": "Kelompok anggota keluarga di bawah ini yang semuanya laki-laki adalah ....",
+      "pilihan": {
+        "A": "mother, sister, aunt",
+        "B": "father, mother, brother",
+        "C": "father, brother, grandfather",
+        "D": "grandmother, aunt, sister"
+      },
+      "kunci": "C",
+      "pembahasan": "Father (ayah), brother (saudara laki-laki), dan grandfather (kakek) semuanya laki-laki.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-16",
+      "indikator": "Menggunakan kata milik his dan her",
+      "soal": "Lengkapi kalimat berikut: \"She is my mother. ... name is Mrs. Ani.\"",
+      "pilihan": {
+        "A": "He",
+        "B": "His",
+        "C": "My",
+        "D": "Her"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata kepemilikan untuk perempuan (\"She\") adalah \"Her\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-6-1-pg-17",
+      "indikator": "Memahami bacaan pendek tentang keluarga",
+      "soal": "Bacalah teks singkat berikut:\n\"Hello, I am Edo. Mr. Joko is my father. Mrs. Dewi is my mother. Sinta is my sister.\"\nSiapakah Sinta dalam teks di atas?",
+      "pilihan": {
+        "A": "Saudara perempuan Edo",
+        "B": "Ibu Edo",
+        "C": "Bibi Edo",
+        "D": "Nenek Edo"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat terakhir menyatakan \"Sinta is my sister\", artinya Sinta adalah saudara perempuan Edo.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-6-1-pg-18",
+      "indikator": "Melengkapi dialog perkenalan keluarga",
+      "soal": "Dina: \"Is he your brother?\"\nBeni: \"Yes, .... He is Adi.\" Jawaban yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "she is",
+        "B": "he is",
+        "C": "he is not",
+        "D": "it is not"
+      },
+      "kunci": "B",
+      "pembahasan": "Pertanyaan \"Is he...?\" jika dijawab Ya maka menjadi \"Yes, he is.\"",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-6-1-pg-19",
+      "indikator": "Memahami konsep parents",
+      "soal": "Dalam Bahasa Inggris, ayah dan ibu (father and mother) dapat disebut bersama-sama dengan kata ....",
+      "pilihan": {
+        "A": "sisters",
+        "B": "brothers",
+        "C": "parents",
+        "D": "uncles"
+      },
+      "kunci": "C",
+      "pembahasan": "Parents artinya kedua orang tua (ayah dan ibu).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-6-1-pg-20",
+      "indikator": "Mengidentifikasi kesalahan kalimat penggunaan He dan She",
+      "soal": "Manakah kalimat perkenalan keluarga di bawah ini yang PENGGUNAAN KATA GANTINYA PALING TEPAT?",
+      "pilihan": {
+        "A": "She is my grandfather.",
+        "B": "He is my grandmother.",
+        "C": "She is my uncle.",
+        "D": "He is my brother."
+      },
+      "kunci": "D",
+      "pembahasan": "Brother adalah laki-laki sehingga tepat memakai \"He\". Tiga pilihan lain tertukar antara He dan She.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-6-1-ur-1",
+      "indikator": "Menulis kembali empat kosakata keluarga inti",
+      "soal": "Tuliskan kembali empat kata anggota keluarga inti dalam Bahasa Inggris beserta artinya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Father = ayah, 2) Mother = ibu, 3) Brother = saudara laki-laki, 4) Sister = saudara perempuan.",
+      "pedoman": "Empat kata beserta arti tepat = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-2",
+      "indikator": "Menulis kembali aturan penggunaan He is dan She is",
+      "soal": "Tuliskan kembali perbedaan penggunaan \"He is...\" dan \"She is...\" beserta masing-masing satu contoh kalimatnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "\"He is...\" untuk laki-laki (contoh: He is my father). \"She is...\" untuk perempuan (contoh: She is my mother).",
+      "pedoman": "Aturan benar (5) + dua contoh tepat (5) = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-3",
+      "indikator": "Menulis kembali arti grandfather, grandmother, uncle, aunt",
+      "soal": "Salin dan tuliskan artinya dalam Bahasa Indonesia: (a) grandfather, (b) grandmother, (c) uncle, (d) aunt!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) grandfather = kakek, (b) grandmother = nenek, (c) uncle = paman, (d) aunt = bibi.",
+      "pedoman": "Setiap arti benar = 2,5 poin (total 10)."
+    },
+    {
+      "id": "bing-6-1-ur-4",
+      "indikator": "Menyusun kalimat perkenalan ayah dan ibu",
+      "soal": "Tuliskan dua kalimat perkenalan sederhana dalam Bahasa Inggris untuk memperkenalkan ayah dan ibumu!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "He is my father. She is my mother.",
+      "pedoman": "Dua kalimat dengan struktur He/She benar = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-5",
+      "indikator": "Menulis kembali arti kata parents dan family",
+      "soal": "Tuliskan kembali arti dari kata \"family\" dan \"parents\" dalam Bahasa Indonesia!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Family artinya keluarga, sedangkan parents artinya kedua orang tua (ayah dan ibu).",
+      "pedoman": "Dua arti benar = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-6",
+      "indikator": "Menyusun kata acak menjadi kalimat benar",
+      "soal": "Susunlah dan tuliskan kembali kata acak berikut menjadi kalimat yang benar: \"my - He - is - grandfather\".",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "He is my grandfather.",
+      "pedoman": "Urutan dan kapitalisasi benar = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-7",
+      "indikator": "Melengkapi kata ganti He atau She dalam kalimat",
+      "soal": "Isilah titik-titik dengan kata \"He\" atau \"She\": (a) ... is my sister. (b) ... is my uncle.",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) She is my sister. (b) He is my uncle.",
+      "pedoman": "Dua isian tepat = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-8",
+      "indikator": "Menerjemahkan kalimat Bahasa Indonesia ke Bahasa Inggris",
+      "soal": "Terjemahkan ke dalam Bahasa Inggris: \"Dia (perempuan) adalah nenek saya.\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "She is my grandmother.",
+      "pedoman": "Kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-9",
+      "indikator": "Menjawab pertanyaan Yes/No tentang anggota keluarga",
+      "soal": "Lengkapi dialog: A: \"Is she your mother?\" B: \"Yes, ....\" (Jawab dengan benar dalam Bahasa Inggris)",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Yes, she is.",
+      "pedoman": "Jawaban singkat benar = skor 10."
+    },
+    {
+      "id": "bing-6-1-ur-10",
+      "indikator": "Mengelompokkan anggota keluarga laki-laki dan perempuan",
+      "soal": "Kelompokkan ke dalam dua golongan (Laki-laki / Perempuan): mother, brother, aunt, grandfather.",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Laki-laki: brother, grandfather. Perempuan: mother, aunt.",
+      "pedoman": "Empat kata dikelompokkan benar = skor 10."
+    }
+  ]
+}

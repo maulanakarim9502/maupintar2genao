@@ -1,0 +1,523 @@
+{
+  "id": "pjok-6-1",
+  "mapelId": "pjok",
+  "mapel": "PJOK (Olahraga & Kesehatan)",
+  "babNo": 6,
+  "babJudul": "Aktivitas Pengenalan Air",
+  "subBabNo": 1,
+  "subBabJudul": "Berjalan dan Bernapas di Air",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Keterampilan Gerak Air Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan tata tertib keselamatan di kolam renang dan memilih kolam dangkal sesuai tinggi badan.",
+    "Mempraktikkan pemanasan sebelum masuk air serta cara masuk kolam secara perlahan melalui tangga.",
+    "Mempraktikkan berjalan di air, latihan bernapas (tiup gelembung di air), dan mengapung berpegangan."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas II",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 6 (Hal. 179–204)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pengenalan Air",
+      "arti": "Latihan dasar membiasakan tubuh di dalam air kolam dangkal agar berani, nyaman, dan aman sebelum belajar berenang.",
+      "contohKalimat": "Siswa kelas 2 memulai pelajaran kolam dengan pengenalan air di bagian dangkal."
+    },
+    {
+      "istilah": "Kolam Dangkal",
+      "arti": "Bagian kolam renang yang kedalaman airnya hanya setinggi pinggang atau dada anak sehingga kaki tetap berpijak di dasar.",
+      "contohKalimat": "Anak kelas 2 wajib berlatih hanya di kolam dangkal di bawah pengawasan guru."
+    },
+    {
+      "istilah": "Mengambil & Mengembus Napas (Gelembung)",
+      "arti": "Menarik napas lewat mulut di atas air lalu membuang napas perlahan di dalam air hingga muncul gelembung udara.",
+      "contohKalimat": "Budi berlatih meniup gelembung air seperti ikan saat wajahnya masuk ke permukaan air."
+    },
+    {
+      "istilah": "Pelampung Renang",
+      "arti": "Alat bantu keselamatan seperti ban lengan atau papan pelampung agar tubuh mudah mengapung di air.",
+      "contohKalimat": "Pemula dapat memegang papan pelampung saat meluncur pelan di air."
+    },
+    {
+      "istilah": "Tata Tertib Kolam",
+      "arti": "Aturan wajib di kolam renang demi keselamatan, seperti tidak berlari di tepi kolam dan tidak mendorong teman.",
+      "contohKalimat": "Mematuhi tata tertib kolam melindungi seluruh siswa dari bahaya tergelincir."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa kita dilarang keras berlari-larian di tepi lantai kolam renang yang basah?",
+    "Bagaimana cara bernapas yang benar agar air kolam tidak masuk ke hidung saat belajar di kolam?"
+  ],
+  "pengertian": "Aktivitas pengenalan air adalah latihan awal di kolam dangkal untuk melatih keberanian, keseimbangan berjalan di air, serta teknik bernapas meniup gelembung udara dengan aman. Keselamatan dan pengawasan orang dewasa atau guru adalah aturan utama.",
+  "contohNyata": [
+    "Saat berkunjung ke kolam renang di Sidoarjo, kelas 2 melakukan pemanasan di tepi kolam sebelum masuk melalui tangga.",
+    "Rafi duduk di pinggir kolam sambil membasahi kaki dan bahu agar tubuh tidak kaget oleh suhu air yang dingin.",
+    "Siti dan teman-teman berjalan perlahan di kolam dangkal sambil mengayunkan lengan ke kanan-kiri.",
+    "Guru melatih anak menarik napas dalam lewat mulut di atas air lalu menunduk sebentar mengembuskan gelembung di air."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Aturan Keselamatan Wajib di Kolam Renang"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "6 Aturan Keselamatan (Safety Rules) Pengenalan Air Kelas 2:",
+      "items": [
+        "WAJIB ditemani guru PJOK atau orang tua; jangan pernah masuk kolam sendirian.",
+        "Hanya bermain dan berlatih di KOLAM DANGKAL (air maksimal setinggi dada anak).",
+        "Lakukan PEMANASAN di luar kolam dan bilas tubuh dahulu sebelum turun ke air.",
+        "DILARANG BERLARI di pinggir kolam karena lantai basah sangat licin dan mudah jatuh.",
+        "DILARANG MENDORONG teman masuk ke kolam atau bercanda menenggelamkan kepala teman.",
+        "Turun ke kolam pelan-pelan melalui TANGGA kolam (jangan langsung melompat/terjun bebas)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Latihan Berjalan, Bernapas, dan Mengapung Ringan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Langkah Praktik Pengenalan Air Kelas 2",
+      "header": [
+        "Nama Latihan",
+        "Cara Melakukan yang Aman & Benar"
+      ],
+      "rows": [
+        [
+          "Duduk & Kaki Menendang Air",
+          "Duduk di tepi kolam dangkal, masukkan kedua kaki ke air dan gerakkan naik-turun bergantian"
+        ],
+        [
+          "Berjalan di Kolam Dangkal",
+          "Berdiri di air setinggi pinggang, berjalan pelan ke depan sambil tangan menjaga keseimbangan"
+        ],
+        [
+          "Latihan Bernapas (Gelembung)",
+          "Tarik napas lewat MULUT di atas air -> masukkan mulut & hidung ke air -> embuskan napas membuat gelembung -> angkat wajah lalu hirup lagi"
+        ],
+        [
+          "Mengapung Berpegangan",
+          "Pegang dinding tepi kolam atau papan pelampung, luruskan kedua kaki ke belakang mengapung di permukaan"
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Pengenalan air dilakukan hanya di kolam dangkal bersama guru atau orang tua.",
+    "Larangan keras di kolam renang: jangan berlari di tepi kolam licin, jangan mendorong teman, dan jangan terjun langsung.",
+    "Sebelum masuk kolam wajib pemanasan, membilas badan, dan turun pelan melalui tangga kolam.",
+    "Teknik bernapas di air: tarik napas lewat mulut di atas permukaan air, lalu embuskan di dalam air hingga keluar gelembung.",
+    "Alat bantu pengenalan air yang aman antara lain kacamata renang, papan pelampung, dan ban pelampung."
+  ],
+  "tahukahKamu": "Mengapa perenang menarik napas lewat mulut bukan lewat hidung saat berenang? Karena menarik napas lewat mulut lebih cepat terisi udara dan mencegah air terhirup masuk ke dalam hidung!",
+  "rangkuman": [
+    "Keselamatan di kolam renang dimulai dari disiplin mengikuti pemanasan, tata tertib, dan tetap di kolam dangkal.",
+    "Berjalan di dalam air terasa lebih berat daripada di darat sehingga melatih kekuatan otot kaki dan keseimbangan.",
+    "Menguasai teknik tiup gelembung membuat anak tenang dan tidak takut air masuk wajah."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pjok_irama_air_1796984352611.jpg",
+      "caption": "Siswa kelas 2 melakukan gerak berirama dengan ceria serta latihan pengenalan air aman di kolam dangkal.",
+      "alt": "Ilustrasi anak SD Indonesia senam irama dan pengenalan air di kolam dangkal",
+      "prompt": "Clean flat vector educational illustration on pure white background showing Indonesian grade 2 children in sportswear doing rhythmic arm exercises near a shallow pool",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-6-1-pg-1",
+      "indikator": "Menentukan kolam yang aman bagi siswa kelas 2",
+      "soal": "Saat pelajaran pengenalan air berlangsung, siswa kelas 2 SD hanya boleh berlatih di bagian kolam yang ....",
+      "pilihan": {
+        "A": "dangkal (sedalam pinggang atau dada anak)",
+        "B": "paling dalam hingga tidak bisa berdiri",
+        "C": "tidak ada penjaga atau guru sama sekali",
+        "D": "gelap tanpa batas kedalaman"
+      },
+      "kunci": "A",
+      "pembahasan": "Kolam dangkal memastikan kaki anak dapat berpijak dengan aman di dasar kolam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-2",
+      "indikator": "Menentukan alasan dilarang berlari di tepi kolam",
+      "soal": "Mengapa siswa dilarang keras berlari-lari di sepanjang tepi kolam renang?",
+      "pilihan": {
+        "A": "Karena sepatu akan hilang",
+        "B": "Karena lantai tepi kolam basah dan licin sehingga berbahaya bisa terpeleset jatuh",
+        "C": "Karena air kolam akan langsung mengering",
+        "D": "Karena burung-burung akan takut"
+      },
+      "kunci": "B",
+      "pembahasan": "Lantai keramik di sekitar kolam terkena percikan air menjadi licin dan rawan menyebabkan cedera benturan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-3",
+      "indikator": "Mengetahui fungsi papan pelampung",
+      "soal": "Alat bantu berbentuk papan ringan yang dipegang kedua tangan untuk membantu tubuh mengapung di air disebut ....",
+      "pilihan": {
+        "A": "raket bulu tangkis",
+        "B": "tongkat kasti",
+        "C": "papan pelampung",
+        "D": "matras lompat"
+      },
+      "kunci": "C",
+      "pembahasan": "Papan pelampung membantu anak menjaga posisi tubuh tetap terapung di permukaan air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-4",
+      "indikator": "Menentukan cara masuk ke kolam renang yang aman",
+      "soal": "Setelah melakukan pemanasan, cara masuk ke dalam kolam dangkal yang paling aman bagi pemula adalah ....",
+      "pilihan": {
+        "A": "melompat jauh dengan kepala di bawah",
+        "B": "didorong oleh teman dari belakang",
+        "C": "berlari cepat lalu melompat",
+        "D": "turun perlahan melalui tangga kolam sambil berpegangan pegangan besi"
+      },
+      "kunci": "D",
+      "pembahasan": "Turun pelan lewat tangga menjaga keseimbangan dan menyesuaikan suhu air secara bertahap.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-5",
+      "indikator": "Menentukan cara menghirup udara saat latihan napas di air",
+      "soal": "Pada latihan bernapas pengenalan air, kita menghirup udara ketika wajah berada di atas permukaan air melalui ....",
+      "pilihan": {
+        "A": "mulut dengan cepat dan cukup",
+        "B": "telinga kanan",
+        "C": "tangan kiri",
+        "D": "ujung jari kaki"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengambil napas lewat mulut di atas air mencegah air masuk ke hidung dan tenggorokan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-6",
+      "indikator": "Mengetahui hasil mengembuskan napas di dalam air",
+      "soal": "Saat wajah dimasukkan sebentar ke permukaan air lalu kita mengembuskan udara perlahan, di dalam air akan muncul ....",
+      "pilihan": {
+        "A": "asap tebal hitam",
+        "B": "gelembung-gelembung udara",
+        "C": "es batu membeku",
+        "D": "api kecil"
+      },
+      "kunci": "B",
+      "pembahasan": "Udara yang diembuskan keluar dari mulut/hidung di dalam air tampak sebagai gelembung udara naik ke permukaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-7",
+      "indikator": "Menentukan fungsi kacamata renang",
+      "soal": "Perlengkapan renang yang melindungi mata agar tidak perih terkena air kolam adalah ....",
+      "pilihan": {
+        "A": "kacamata hitam pantai",
+        "B": "helm sepeda",
+        "C": "kacamata renang (goggles)",
+        "D": "topi rajut wol"
+      },
+      "kunci": "C",
+      "pembahasan": "Kacamata renang menutup rapat area mata dari air berkaporit sehingga anak bisa melihat jernih di air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-8",
+      "indikator": "Menolak perilaku berbahaya mendorong teman di kolam",
+      "soal": "Perbuatan bercanda mendorong teman hingga tercebur ke kolam renang tanpa aba-aba hukumnya ....",
+      "pilihan": {
+        "A": "sangat lucu dan dianjurkan",
+        "B": "wajib dilakukan sebelum pemanasan",
+        "C": "menunjukkan keberanian",
+        "D": "sangat berbahaya dan dilarang keras karena bisa mencelakai teman"
+      },
+      "kunci": "D",
+      "pembahasan": "Mendorong teman dapat membuat kepalanya terbentur tepi kolam atau tersedak air secara tiba-tiba.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-6-1-pg-9",
+      "indikator": "Menjelaskan tujuan membasahi tubuh sebelum masuk kolam",
+      "soal": "Mengapa sebelum turun ke dalam kolam renang kita dianjurkan membilas tubuh dan membasahi kaki dahulu?",
+      "pilihan": {
+        "A": "Agar tubuh terbiasa dengan suhu air kolam dan menjaga kebersihan air kolam",
+        "B": "Agar baju renang menjadi sangat berat",
+        "C": "Agar air kolam berubah rasa menjadi manis",
+        "D": "Agar bisa langsung pulang tanpa berlatih"
+      },
+      "kunci": "A",
+      "pembahasan": "Membilas badan menghilangkan keringat/debu serta mencegah tubuh terkejut oleh dinginnya air kolam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-10",
+      "indikator": "Menjelaskan perbedaan berjalan di air dan di darat",
+      "soal": "Saat berlatih berjalan di kolam dangkal setinggi pinggang, langkah kaki terasa lebih berat daripada di darat karena ....",
+      "pilihan": {
+        "A": "sepatu olahraga ikut masuk ke air",
+        "B": "adanya tahanan (tekanan) air yang melatih kekuatan otot kaki kita",
+        "C": "dasar kolam terbuat dari lem perekat",
+        "D": "gravitasi bumi menghilang saat di air"
+      },
+      "kunci": "B",
+      "pembahasan": "Air memberikan hambatan alami sehingga berjalan di air menjadi latihan kekuatan kaki yang aman.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-11",
+      "indikator": "Menentukan sikap tubuh saat latihan menendang air duduk di tepi",
+      "soal": "Posisi lutut dan kaki saat duduk di tepi kolam menendang-nendang permukaan air adalah ....",
+      "pilihan": {
+        "A": "ditekuk kaku hingga menyentuh dagu",
+        "B": "diam tidak bergerak sama sekali",
+        "C": "digerakkan naik-turun bergantian dari pangkal paha dengan santai",
+        "D": "disilangkan erat di atas kolam"
+      },
+      "kunci": "C",
+      "pembahasan": "Tendangan air berawal dari pangkal paha dengan gerakan naik-turun bergantian yang rileks.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-12",
+      "indikator": "Menjelaskan bahaya makan kekenyangan sebelum masuk air",
+      "soal": "Mengapa siswa sebaiknya tidak makan makanan berat hingga terlalu kenyang tepat sebelum berlatih di kolam renang?",
+      "pilihan": {
+        "A": "Karena makanan akan berubah menjadi batu",
+        "B": "Karena kolam hanya buka di malam hari",
+        "C": "Karena air kolam akan langsung kotor",
+        "D": "Karena perut bisa terasa mual, kram, atau tidak nyaman saat bergerak di air"
+      },
+      "kunci": "D",
+      "pembahasan": "Berolahraga di air tepat setelah makan berat memicu perut mual dan kram otot.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-13",
+      "indikator": "Menentukan pakaian renang yang sesuai",
+      "soal": "Mengapa sebaiknya memakai pakaian renang khusus (bukan baju kaus tebal atau celana jins) saat pengenalan air?",
+      "pilihan": {
+        "A": "Karena pakaian renang ringan, pas di badan, dan tidak menyerap air berlebihan yang memberatkan tubuh",
+        "B": "Karena baju kaus tidak boleh terkena air hujan",
+        "C": "Karena celana jins membuat anak mengapung terlalu tinggi",
+        "D": "Karena pakaian renang selalu berwarna kuning"
+      },
+      "kunci": "A",
+      "pembahasan": "Bahan katun tebal atau jins menjadi sangat berat saat basah sehingga berbahaya menarik tubuh ke dasar kolam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-14",
+      "indikator": "Menentukan langkah latihan mengapung berpegangan",
+      "soal": "Saat belajar mengapung sambil kedua tangan berpegangan kuat pada dinding tepi kolam, posisi tubuh dan pandangan adalah ....",
+      "pilihan": {
+        "A": "kaki dilipat ke perut sambil kepala menengadah ke langit",
+        "B": "badan diluruskan rata di permukaan air (telungkup) dan kaki menendang pelan",
+        "C": "berdiri kaku di pojok kolam sambil menutup telinga",
+        "D": "berpegangan dengan satu jari saja lalu berputar"
+      },
+      "kunci": "B",
+      "pembahasan": "Meluruskan badan rata di permukaan air membuat tubuh lebih mudah merasakan gaya apung air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-15",
+      "indikator": "Mengetahui tindakan saat kram atau takut di kolam",
+      "soal": "Jika di tengah latihan berjalan di kolam dangkal kaki tiba-tiba terasa pegal atau lelah, tindakan paling aman adalah ....",
+      "pilihan": {
+        "A": "berteriak sambil menendang teman di samping",
+        "B": "tetap memaksakan diri masuk ke bagian kolam dalam",
+        "C": "berhenti sebentar, berdiri tegak memegang tepi kolam, lalu melapor kepada guru PJOK",
+        "D": "menyelam ke dasar kolam tanpa memberi tahu siapa pun"
+      },
+      "kunci": "C",
+      "pembahasan": "Berpegangan ke tepi kolam dan memberi tahu guru membuat penanganan aman segera dilakukan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-16",
+      "indikator": "Mengidentifikasi peran penting pengawas/guru di kolam",
+      "soal": "Meskipun sudah bisa berjalan lancar di air dangkal, anak kelas 2 belum boleh pergi ke kolam renang sendirian tanpa ....",
+      "pilihan": {
+        "A": "membawa kamera foto",
+        "B": "membawa jajanan sepuluh bungkus",
+        "C": "membawa payung warna biru",
+        "D": "pendampingan dan pengawasan orang tua atau guru"
+      },
+      "kunci": "D",
+      "pembahasan": "Anak SD tetap wajib didampingi orang dewasa/guru setiap kali berada di area kolam renang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-6-1-pg-17",
+      "indikator": "Menganalisis kesalahan teknik napas saat air masuk hidung",
+      "soal": "Rina mengeluh air sering masuk ke hidungnya ketika berlatih memasukkan wajah ke air. Kesalahan apa yang kemungkinan Rina lakukan?",
+      "pilihan": {
+        "A": "Rina berusaha menghirup napas lewat hidung saat masih di dalam air, bukannya mengembuskan gelembung udara",
+        "B": "Rina memakai kacamata renang yang terlalu jernih",
+        "C": "Rina mengembuskan napas perlahan sehingga keluar gelembung udara",
+        "D": "Rina melakukan pemanasan selama lima menit sebelum turun"
+      },
+      "kunci": "A",
+      "pembahasan": "Selama wajah di dalam air, kita harus membuang napas perlahan (gelembung) atau menahannya, bukan menghirupnya.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-6-1-pg-18",
+      "indikator": "Menentukan tindakan menolong teman dari tepi kolam (tanpa langsung terjun)",
+      "soal": "Jika seorang teman yang belum mahir berenang terpeleset di kolam agak dalam dan meminta tolong, langkah paling aman bagi anak kelas 2 yang berada di tepi adalah ....",
+      "pilihan": {
+        "A": "langsung melompat masuk ke kolam dalam tanpa pelampung",
+        "B": "berteriak memanggil guru/penjaga kolam serta mengulurkan pelampung atau galah dari tepi kolam",
+        "C": "menonton sambil tertawa di pinggir kolam",
+        "D": "pulang diam-diam meninggalkan teman itu"
+      },
+      "kunci": "B",
+      "pembahasan": "Anak tidak boleh terjun sembarangan ke kolam dalam; panggil segera orang dewasa/penjaga dan ulurkan pelampung dari darat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-6-1-pg-19",
+      "indikator": "Mengurutkan prosedur lengkap praktik pengenalan air",
+      "soal": "Urutan praktik pengenalan air kelas 2 yang benar adalah: (1) Turun lewat tangga kolam dangkal, (2) Pemanasan & bilas badan, (3) Berjalan & latihan tiup gelembung di air, (4) Bilas bersih & ganti baju kering. Urutannya ialah ....",
+      "pilihan": {
+        "A": "(1) - (2) - (3) - (4)",
+        "B": "(3) - (1) - (2) - (4)",
+        "C": "(2) - (1) - (3) - (4)",
+        "D": "(2) - (3) - (1) - (4)"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemanasan & bilas -> turun lewat tangga -> latihan di kolam dangkal -> bilas bersih setelah selesai.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-6-1-pg-20",
+      "indikator": "Menilai fungsi permainan memercik air wajah bersama",
+      "soal": "Mengapa guru PJOK sering mengajak anak membasahi wajah dengan percikan air terlebih dahulu sebelum latihan menyelam pendek?",
+      "pilihan": {
+        "A": "Agar semua baju guru basah kuyup",
+        "B": "Untuk menghabiskan air di dalam kolam",
+        "C": "Supaya anak takut mendekati air",
+        "D": "Untuk melatih keberanian serta membiasakan mata dan wajah saat terkena air secara santai"
+      },
+      "kunci": "D",
+      "pembahasan": "Permainan percikan air ringan menghilangkan rasa takut dan membiasakan wajah menerima kontak air.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-6-1-ur-1",
+      "indikator": "Menulis kembali pengertian pengenalan air dan lokasi aman",
+      "soal": "Tuliskan kembali arti aktivitas pengenalan air dan di bagian kolam manakah siswa kelas 2 wajib berlatih!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Pengenalan air adalah latihan dasar membiasakan tubuh agar berani, aman, dan nyaman berada di air. Siswa kelas 2 wajib berlatih di kolam dangkal bersama guru/orang tua.",
+      "pedoman": "Pengertian (5) + kolam dangkal bersama guru/ortu (5)."
+    },
+    {
+      "id": "pjok-6-1-ur-2",
+      "indikator": "Menuliskan empat aturan keselamatan di kolam renang",
+      "soal": "Tuliskan kembali empat aturan keselamatan yang wajib ditaati di kolam renang!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Dilarang berlari di tepi kolam yang licin, 2) Dilarang mendorong teman ke kolam, 3) Hanya berlatih di kolam dangkal bersama guru/orang tua, 4) Turun perlahan lewat tangga dan lakukan pemanasan dulu.",
+      "pedoman": "Empat aturan keselamatan benar = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-3",
+      "indikator": "Menuliskan urutan teknik bernapas (gelembung)",
+      "soal": "Tuliskan kembali langkah-langkah teknik mengambil dan mengembuskan napas (meniup gelembung) di kolam dangkal!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Tarik napas lewat mulut saat wajah di atas air, 2) Masukkan wajah perlahan ke air, 3) Embuskan napas pelan dari mulut/hidung hingga muncul gelembung udara, 4) Angkat wajah dan tarik napas lagi lewat mulut.",
+      "pedoman": "Empat langkah urut benar = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-4",
+      "indikator": "Menyebutkan 3 alat bantu keselamatan pengenalan air",
+      "soal": "Tuliskan tiga perlengkapan atau alat bantu keselamatan yang dipakai saat berlatih pengenalan air!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Papan pelampung, ban pelampung (armband), pakaian renang yang pas, dan kacamata renang.",
+      "pedoman": "Minimal 3 perlengkapan tepat = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-5",
+      "indikator": "Menjelaskan bahaya pakaian tebal saat berlatih di air",
+      "soal": "Mengapa siswa sebaiknya memakai baju renang, bukan celana jins atau jaket tebal saat belajar di kolam?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena pakaian tebal atau jins menyerap banyak air sehingga menjadi sangat berat dan menghambat gerak tubuh di air.",
+      "pedoman": "Menjelaskan menyerap air & berat = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-6",
+      "indikator": "Menjelaskan manfaat berjalan di air kolam dangkal",
+      "soal": "Apa manfaat latihan berjalan perlahan di kolam dangkal bagi tubuh anak kelas 2?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Melatih keberanian di air, menjaga keseimbangan tubuh, dan menguatkan otot kaki karena melawan tahanan air.",
+      "pedoman": "Keberanian/keseimbangan + penguatan otot kaki = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-7",
+      "indikator": "Menyebutkan alasan pemanasan sebelum masuk kolam",
+      "soal": "Mengapa kita tetap wajib melakukan pemanasan di tepi kolam sebelum masuk ke dalam air?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Untuk melemaskan otot serta sendi agar tidak mudah mengalami kram atau cedera saat berada di air dingin.",
+      "pedoman": "Mencegah kram/cedera = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-8",
+      "indikator": "Menentukan tindakan saat melihat teman mendorong di kolam",
+      "soal": "Bagaimana sikapmu jika melihat teman mendorong teman lain di tepi kolam renang?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menegurnya dengan sopan agar berhenti karena berbahaya, dan segera memberi tahu guru PJOK jika masih dilakukan.",
+      "pedoman": "Menegur + melapor guru demi keselamatan = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-9",
+      "indikator": "Menyebutkan urutan latihan sebelum mengapung",
+      "soal": "Sebutkan dua latihan ringan pengenalan air sebelum kamu mencoba meluncur memakai papan pelampung!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Duduk di tepi kolam menendang-nendang air, berjalan di kolam dangkal, serta latihan meniup gelembung napas di air.",
+      "pedoman": "Dua latihan dasar tepat = skor 10."
+    },
+    {
+      "id": "pjok-6-1-ur-10",
+      "indikator": "Menuliskan kegiatan setelah selesai berlatih di kolam",
+      "soal": "Apa yang harus kamu lakukan segera setelah selesai berlatih di kolam renang dan naik ke darat?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Membilas badan dengan air bersih (sabun/sampo), mengeringkan tubuh memakai handuk, dan berganti pakaian bersih kering agar tidak masuk angin.",
+      "pedoman": "Bilas bersih + handuk + ganti baju kering = skor 10."
+    }
+  ]
+}

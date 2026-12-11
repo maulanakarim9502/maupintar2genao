@@ -1,0 +1,520 @@
+{
+  "id": "seni-5-1",
+  "mapelId": "seni",
+  "mapel": "Seni dan Budaya (Rupa & Musik)",
+  "babNo": 5,
+  "babJudul": "Menggambar Pola dan Motif",
+  "subBabNo": 1,
+  "subBabJudul": "Pola Berulang, Simetris & Motif Nusantara",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Mengalami & Menciptakan Seni Rupa Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengenali dan melanjutkan susunan pola berulang teratur (A-B-A-B, A-A-B-B, atau perubahan ukuran/warna).",
+    "Membedakan susunan pola simetris (seimbang kanan-kiri sama) dan asimetris.",
+    "Mengenal motif hias Nusantara dan kearifan lokal Sidoarjo (batik motif beras wutah, sekar jagad, dan motif udang-bandeng)."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas II",
+      "penulis": "Rizki Raindriati & Della Naradika",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 5 (Hal. 107–132)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pola Berulang",
+      "arti": "Susunan bentuk, garis, atau warna yang diulang-ulang secara teratur sehingga tampak indah dan berirama.",
+      "contohKalimat": "Hiasan pinggir kertas gambar Siti memakai pola berulang lingkaran-segitiga-lingkaran-segitiga."
+    },
+    {
+      "istilah": "Motif",
+      "arti": "Bentuk atau corak gambar dasar yang menjadi unsur penghias pada kain batik, tenun, atau keramik.",
+      "contohKalimat": "Kain batik khas Kampung Jetis Sidoarjo sering menampilkan motif udang dan bandeng."
+    },
+    {
+      "istilah": "Simetris",
+      "arti": "Susunan bentuk yang sebelah kiri dan sebelah kanan (atau atas dan bawah) persis sama seperti bercermin.",
+      "contohKalimat": "Bentuk sayap kupu-kupu dan motif batik kawung memiliki keseimbangan simetris."
+    },
+    {
+      "istilah": "Asimetris",
+      "arti": "Susunan bentuk yang bagian kanan dan kirinya tidak sama persis, namun tetap terlihat serasi.",
+      "contohKalimat": "Gambar tangkai bunga yang condong ke satu sisi membentuk susunan asimetris."
+    },
+    {
+      "istilah": "Batik Nusantara",
+      "arti": "Karya seni kain tradisional Indonesia yang dihias dengan motif pola berulang menggunakan malam/lilin atau cap.",
+      "contohKalimat": "Setiap hari Kamis siswa mengenakan baju batik motif khas daerah masing-masing."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Coba lihat ubin lantai atau baju batikmu: apakah bentuk gambarnya diulang secara teratur?",
+    "Jika kupu-kupu dilipat tepat di tengah tubuhnya, apakah sayap kiri dan kanannya sama besar?"
+  ],
+  "pengertian": "Pola adalah susunan bentuk, garis, atau warna yang diulang-ulang dengan aturan tertentu. Motif merupakan corak dasar hiasan (seperti bunga, daun, bangun datar, atau hewan). Pola dapat disusun berulang (A-B-A-B), simetris (kanan-kiri sama), maupun menghiasi kain batik Nusantara dan batik Sidoarjo.",
+  "contohNyata": [
+    "Hiasan bingkai mading kelas 2 dibuat dengan pola warna merah-kuning-merah-kuning (pola A-B-A-B).",
+    "Kain seragam batik siswa di Sidoarjo sering memiliki motif beras wutah, parang, kawung, atau motif khas udang-bandeng.",
+    "Daun, bunga, dan kupu-kupu saat digambar dari garis sumbu tengah menghasilkan pola simetris.",
+    "Anak-anak menghias taplak meja kertas dengan pola cap kentang atau pelepah pisang secara teratur."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Pola Berulang dan Melanjutkan Pola"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Di sekitar kita banyak sekali benda berpola: pagar rumah, susunan ubin lantai, renda baju, hingga kulit zebra dan sisik nanas. Pola berulang dibentuk oleh satu atau lebih motif yang diletakkan berulang secara teratur—baik berdasarkan bentuk (● ▲ ● ▲), warna (biru-biru-putih-biru-biru-putih), maupun ukuran (besar-kecil-besar-kecil)."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Simetris, Asimetris, dan Motif Batik Nusantara"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Jenis Susunan Pola & Contoh Motif Batik Indonesia",
+      "header": [
+        "Konsep Seni Rupa",
+        "Ciri Utama",
+        "Contoh Nyata"
+      ],
+      "rows": [
+        [
+          "Pola Berulang (A-B-A-B)",
+          "Dua unsur diulang bergantian teratur",
+          "Lingkaran - Kotak - Lingkaran - Kotak"
+        ],
+        [
+          "Pola Simetris",
+          "Kiri dan kanan persis sama bila dibagi garis tengah (cermin)",
+          "Kupu-kupu, motif batik kawung empat kelopak"
+        ],
+        [
+          "Pola Asimetris",
+          "Kiri dan kanan berbeda bentuk tetapi tetap seimbang indah",
+          "Motif ranting bambu melengkung di satu sisi kain"
+        ],
+        [
+          "Batik Khas Sidoarjo",
+          "Mengangkat kekayaan alam pesisir daerah",
+          "Batik Jetis motif Udang-Bandeng dan Beras Wutah"
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Pola berulang adalah susunan garis, bentuk, atau warna yang diulang secara teratur (contoh: A-B-A-B).",
+    "Motif adalah bentuk gambar dasar yang dipakai berulang untuk menghias kain batik, tenun, atau benda.",
+    "Pola simetris berarti sisi kiri dan sisi kanan sama persis jika dilipat atau diberi garis tengah.",
+    "Pola asimetris berarti sisi kiri dan kanan berbeda bentuk tetapi tetap terasa seimbang indah.",
+    "Contoh motif Nusantara: Kawung dan Parang (Jawa), Mega Mendung (Cirebon), serta Batik Jetis Sidoarjo (motif Udang-Bandeng)."
+  ],
+  "tahukahKamu": "Kampung Batik Jetis di Sidoarjo terkenal sejak ratusan tahun lalu dengan corak khas warna cerah dan motif udang serta bandeng yang melambangkan hasil tambak masyarakat Sidoarjo!",
+  "rangkuman": [
+    "Mengamati benda sekitar melatih kita menemukan pola teratur dari alam maupun buatan manusia.",
+    "Pola dapat dibuat berbeda-beda lewat bentuk, warna, ukuran, maupun susunan simetris.",
+    "Mengenal motif batik lokal menumbuhkan rasa cinta terhadap warisan budaya Indonesia."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_cetak_dan_musik_1796563866568.jpg",
+      "caption": "Siswa kelas 2 berkarya menggambar pemandangan, pola motif batik, dan berkreasi seni.",
+      "alt": "Ilustrasi anak SD Indonesia berkarya seni rupa dan warna",
+      "prompt": "Clean flat educational vector illustration on white background showing Indonesian elementary school children drawing scenery and geometric patterns",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-5-1-pg-1",
+      "indikator": "Menyebutkan pengertian pola berulang",
+      "soal": "Susunan bentuk, garis, atau warna yang diulang-ulang secara teratur disebut ....",
+      "pilihan": {
+        "A": "pola berulang",
+        "B": "coretan acak",
+        "C": "lukisan wajah",
+        "D": "gambar bebas tak beraturan"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengulangan bentuk/garis/warna secara teratur membentuk pola berulang.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-2",
+      "indikator": "Melanjutkan pola bangun datar A-B-A-B",
+      "soal": "Perhatikan pola berikut: Lingkaran - Segitiga - Lingkaran - Segitiga - Lingkaran - .... Bangun selanjutnya yang tepat adalah ....",
+      "pilihan": {
+        "A": "Lingkaran",
+        "B": "Segitiga",
+        "C": "Persegi",
+        "D": "Bintang"
+      },
+      "kunci": "B",
+      "pembahasan": "Polanya bergantian A-B-A-B; setelah Lingkaran (A) berikutnya adalah Segitiga (B).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-3",
+      "indikator": "Memahami pengertian pola simetris",
+      "soal": "Susunan pola gambar yang bagian kiri dan bagian kanannya persis sama seperti bercermin disebut ....",
+      "pilihan": {
+        "A": "asimetris",
+        "B": "abstrak acak",
+        "C": "simetris",
+        "D": "melayang"
+      },
+      "kunci": "C",
+      "pembahasan": "Simetris berarti seimbang dan identik di kedua sisi garis tengah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-4",
+      "indikator": "Menentukan contoh benda alam simetris",
+      "soal": "Hewan atau bagian alam berikut ini yang bentuk sayap kanan dan kirinya tampak simetris adalah ....",
+      "pilihan": {
+        "A": "batu kerikil pecah",
+        "B": "awan tertiup angin",
+        "C": "akar pohon bengkok",
+        "D": "kupu-kupu dan daun waru"
+      },
+      "kunci": "D",
+      "pembahasan": "Sayap kiri dan kanan kupu-kupu memiliki bentuk dan corak yang simetris.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-5",
+      "indikator": "Mengenal kain tradisional bermotif berulang Indonesia",
+      "soal": "Kain warisan budaya Indonesia yang terkenal dengan hiasan motif pola berulang indah dan telah diakui UNESCO adalah ....",
+      "pilihan": {
+        "A": "Batik",
+        "B": "kain plastik terpal",
+        "C": "karung goni polos",
+        "D": "kertas koran"
+      },
+      "kunci": "A",
+      "pembahasan": "Batik Indonesia menggunakan teknik perintang lilin/malam dengan motif berulang yang diakui UNESCO.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-6",
+      "indikator": "Melanjutkan pola warna A-A-B-A-A-B",
+      "soal": "Pita hias diwarnai berurutan: Merah - Merah - Kuning - Merah - Merah - Kuning - Merah - .... Dua warna berikutnya secara berurutan adalah ....",
+      "pilihan": {
+        "A": "Kuning - Kuning",
+        "B": "Merah - Kuning",
+        "C": "Biru - Merah",
+        "D": "Kuning - Merah"
+      },
+      "kunci": "B",
+      "pembahasan": "Pola A-A-B: Merah (A) baru muncul 1 kali di akhir, maka berikutnya Merah lagi lalu Kuning (B).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-7",
+      "indikator": "Mengenal arti kata motif",
+      "soal": "Gambar dasar berupa bunga, daun, garis lengkung, atau hewan yang disusun menghiasi kain batik disebut ....",
+      "pilihan": {
+        "A": "bingkai kayu",
+        "B": "palet cat",
+        "C": "motif",
+        "D": "kuas lukis"
+      },
+      "kunci": "C",
+      "pembahasan": "Motif adalah corak atau bentuk dasar hiasan pada karya seni dekoratif/tekstil.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-8",
+      "indikator": "Mengenal motif khas batik Sidoarjo",
+      "soal": "Batik Jetis yang berasal dari Kabupaten Sidoarjo terkenal memiliki ciri khas motif kekayaan tambak setempat berupa ....",
+      "pilihan": {
+        "A": "unta dan kaktus gurun",
+        "B": "menara Eiffel",
+        "C": "ikan salem kutub",
+        "D": "udang, ikan bandeng, dan beras wutah"
+      },
+      "kunci": "D",
+      "pembahasan": "Udang dan bandeng merupakan lambang hasil tambak Sidoarjo yang sering digambar pada Batik Jetis.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-5-1-pg-9",
+      "indikator": "Membedakan pola simetris dan asimetris",
+      "soal": "Siti menggambar vas bunga di tengah dengan satu tangkai mawar condong ke kanan dan satu daun di kiri tanpa kembaran sama persis. Susunan itu disebut ....",
+      "pilihan": {
+        "A": "asimetris",
+        "B": "simetris mutlak",
+        "C": "pola A-A-A",
+        "D": "garis pijak"
+      },
+      "kunci": "A",
+      "pembahasan": "Asimetris artinya sisi kanan dan kiri tidak sama persis, tetapi tetap teratur dan seimbang nyaman dilihat.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-10",
+      "indikator": "Melanjutkan pola ukuran besar-kecil",
+      "soal": "Urutan gambar daun di bingkai kartu ucapan: Besar - Sedang - Kecil - Besar - Sedang - Kecil - Besar - .... Ukuran berikutnya adalah ....",
+      "pilihan": {
+        "A": "Besar",
+        "B": "Sedang",
+        "C": "Kecil",
+        "D": "Sangat Besar"
+      },
+      "kunci": "B",
+      "pembahasan": "Polanya 3 tahap: Besar -> Sedang -> Kecil, sehingga sesudah Besar kembali ke Sedang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-11",
+      "indikator": "Mengenal asal motif Mega Mendung",
+      "soal": "Motif batik tradisional berbentuk awan berarak yang terkenal bernama \"Mega Mendung\" berasal dari daerah ....",
+      "pilihan": {
+        "A": "Papua",
+        "B": "Bali",
+        "C": "Cirebon (Jawa Barat)",
+        "D": "Kalimantan Utara"
+      },
+      "kunci": "C",
+      "pembahasan": "Batik Mega Mendung dengan motif awan berlapis merupakan ciri khas kota Cirebon.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-12",
+      "indikator": "Mengidentifikasi motif alami di lingkungan sekitar",
+      "soal": "Contoh benda alam ciptaan Tuhan yang permukaannya memiliki pola berulang sangat rapi adalah ....",
+      "pilihan": {
+        "A": "tumpukan pasir jatuh",
+        "B": "pecahan batu aspal",
+        "C": "air hujan di genangan",
+        "D": "sarang lebah segi enam dan sisik kulit buah nanas"
+      },
+      "kunci": "D",
+      "pembahasan": "Sarang lebah berbentuk segi enam berulang dan kulit nanas tersusun sangat teratur.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-13",
+      "indikator": "Menentukan cara membuat pola cap berulang sederhana",
+      "soal": "Siswa kelas 2 dapat mencetak pola gambar bunga atau bintang yang sama ukurannya berulang kali di kertas menggunakan ....",
+      "pilihan": {
+        "A": "potongan pelepah pisang atau cetakan umbi kentang yang dioles pewarna",
+        "B": "air putih bening saja",
+        "C": "lem kayu kering",
+        "D": "penghapus papan tulis kotor"
+      },
+      "kunci": "A",
+      "pembahasan": "Teknik cap memakai pelepah pisang atau kentang menghasilkan motif berulang rapi dan seragam.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-14",
+      "indikator": "Menentukan letak sumbu lipat pola simetris",
+      "soal": "Agar guntingan kertas membentuk gambar hati atau kupu-kupu yang simetris sempurna, langkah yang paling mudah adalah ....",
+      "pilihan": {
+        "A": "menggunting kertas sambil menutup mata",
+        "B": "melipat kertas jadi 2 bagian sama besar, menggambar setengah bentuk di lipatan, lalu mengguntingnya",
+        "C": "merobek kertas dengan kedua tangan",
+        "D": "menggambar dulu tanpa melipat kertas"
+      },
+      "kunci": "B",
+      "pembahasan": "Menggunting pada kertas terlipat dua menghasilkan sisi kanan dan kiri yang simetris persis.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-15",
+      "indikator": "Mengenal motif geometris vs organis",
+      "soal": "Motif hiasan bingkai yang disusun dari bangun segitiga, persegi, dan lingkaran disebut motif ....",
+      "pilihan": {
+        "A": "motif hewan (fauna)",
+        "B": "motif tumbuhan (flora)",
+        "C": "motif geometris",
+        "D": "motif pemandangan laut"
+      },
+      "kunci": "C",
+      "pembahasan": "Bangun datar terukur (segitiga, persegi, lingkaran) membentuk motif geometris.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-16",
+      "indikator": "Menentukan fungsi pola pada benda sehari-hari",
+      "soal": "Selain pada baju batik sekolah, pola berulang yang rapi sering diterapkan pada benda di rumah berupa ....",
+      "pilihan": {
+        "A": "kaca jendela polos bening",
+        "B": "air putih di dalam gelas",
+        "C": "atap seng tanpa cat",
+        "D": "ubin keramik lantai, taplak meja, dan pagar rumah"
+      },
+      "kunci": "D",
+      "pembahasan": "Keramik bermotif, taplak meja, dan teralis pagar umumnya menggunakan pola berulang agar indah.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-5-1-pg-17",
+      "indikator": "Menemukan unsur salah pada barisan pola berulang",
+      "soal": "Budi membuat bingkai pola A-B-C: Bintang - Bulan - Matahari - Bintang - Bulan - Matahari - Bintang - Matahari - Matahari. Kesalahan pola yang harus diperbaiki Budi ada pada gambar ke- ....",
+      "pilihan": {
+        "A": "urutan ke-8 (seharusnya Bulan, bukan Matahari)",
+        "B": "urutan ke-1 (Bintang pertama)",
+        "C": "urutan ke-3 (Matahari pertama)",
+        "D": "semua urutannya sudah benar"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan 1–6 benar (Bintang-Bulan-Matahari x2), urutan 7 Bintang, maka ke-8 seharusnya Bulan, bukan Matahari.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-5-1-pg-18",
+      "indikator": "Memadukan pola bentuk dan pola warna sekaligus",
+      "soal": "Perhatikan pola gabungan bentuk & warna: (1) Bulat Merah, (2) Kotak Biru, (3) Segitiga Kuning, (4) Bulat Merah, (5) Kotak Biru, (6) .... Isi kotak ke-6 agar pola konsisten adalah ....",
+      "pilihan": {
+        "A": "Bulat Kuning",
+        "B": "Segitiga Kuning",
+        "C": "Segitiga Merah",
+        "D": "Kotak Kuning"
+      },
+      "kunci": "B",
+      "pembahasan": "Setiap 3 langkah berulang utuh: Bulat Merah -> Kotak Biru -> Segitiga Kuning.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-5-1-pg-19",
+      "indikator": "Menganalisis alasan motif Kawung bersifat simetris",
+      "soal": "Batik motif Kawung berbentuk empat bulatan lonjong seperti buah kolang-kaling yang mengarah ke empat penjuru mata angin sama rata. Jika diberi garis lipat mendatar maupun tegak di tengahnya, kedua sisinya selalu sama. Hal itu membuktikan motif Kawung memiliki sifat ....",
+      "pilihan": {
+        "A": "acak tidak teratur",
+        "B": "pola asimetris",
+        "C": "pola simetris yang seimbang dan terpusat",
+        "D": "garis pijak lanskap"
+      },
+      "kunci": "C",
+      "pembahasan": "Simetri lipat vertikal dan horizontal membuat motif Kawung tergolong pola simetris terpusat.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-5-1-pg-20",
+      "indikator": "Merancang hiasan taplak kertas memakai 2 motif Nusantara",
+      "soal": "Rani ingin menghias taplak kertas putih untuk pameran kelas agar bernilai budaya lokal Sidoarjo sekaligus berpola teratur. Desain paling tepat adalah ....",
+      "pilihan": {
+        "A": "mencoret kertas dengan satu warna hitam penuh",
+        "B": "menggambar bebas satu gajah di sudut tanpa pola berulang",
+        "C": "membiarkan taplak kosong putih polos",
+        "D": "menggambar motif udang-bandeng bergantian teratur pada tepi taplak dengan pola A-B-A-B berwarna cerah"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengulang motif udang-bandeng secara teratur memadukan konsep pola seni rupa dengan kearifan lokal Sidoarjo.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-5-1-ur-1",
+      "indikator": "Menulis kembali pengertian pola dan motif",
+      "soal": "Tuliskan kembali arti dari pola berulang dan arti dari motif dalam seni rupa!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Pola berulang adalah susunan bentuk, garis, atau warna yang diulang-ulang secara teratur. Motif adalah gambar/corak dasar yang menghiasi karya seni seperti kain batik.",
+      "pedoman": "Arti pola (5) + arti motif (5)."
+    },
+    {
+      "id": "seni-5-1-ur-2",
+      "indikator": "Membedakan pola simetris dan asimetris",
+      "soal": "Tuliskan kembali perbedaan pola simetris dan pola asimetris beserta masing-masing satu contohnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Simetris artinya sisi kiri dan kanan persis sama seperti cermin (contoh: kupu-kupu/motif kawung). Asimetris artinya sisi kiri dan kanan tidak sama persis tetapi tetap seimbang indah (contoh: ranting bunga condong ke satu sisi).",
+      "pedoman": "Simetris + contoh (5), Asimetris + contoh (5)."
+    },
+    {
+      "id": "seni-5-1-ur-3",
+      "indikator": "Melanjutkan 2 contoh pola bangun dan warna",
+      "soal": "Lanjutkan pola berikut untuk 3 langkah berikutnya: (a) ● ▲ ● ▲ ● ... ... ... (b) Merah - Biru - Biru - Merah - Biru - ... ... ...",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) ▲ ● ▲ (Segitiga, Lingkaran, Segitiga). (b) Biru - Merah - Biru.",
+      "pedoman": "(a) benar = 5 poin, (b) benar = 5 poin."
+    },
+    {
+      "id": "seni-5-1-ur-4",
+      "indikator": "Menyebutkan 3 contoh pola teratur di alam atau rumah",
+      "soal": "Tuliskan kembali tiga benda di alam sekitar atau di rumahmu yang memiliki pola teratur!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Sarang lebah segi enam, 2) Sisik kulit nanas, 3) Susunan ubin keramik lantai / kulit zebra.",
+      "pedoman": "Tiga benda berpola teratur = skor 10."
+    },
+    {
+      "id": "seni-5-1-ur-5",
+      "indikator": "Menuliskan nama motif batik Nusantara & Sidoarjo",
+      "soal": "Tuliskan tiga nama motif batik Nusantara termasuk satu motif batik khas dari Sidoarjo!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Batik Kawung/Parang, Batik Mega Mendung (Cirebon), dan Batik Jetis Sidoarjo dengan motif Udang-Bandeng atau Beras Wutah.",
+      "pedoman": "Dua batik Nusantara + satu batik Sidoarjo = skor 10."
+    },
+    {
+      "id": "seni-5-1-ur-6",
+      "indikator": "Menjelaskan cara mudah menggunting bentuk simetris",
+      "soal": "Tuliskan kembali langkah mudah membuat guntingan kertas berbentuk daun atau kupu-kupu yang simetris kanan-kirinya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Lipat kertas menjadi dua bagian sama besar, gambar setengah bentuk daun/kupu-kupu menempel di garis lipatan, gunting mengikuti garis, lalu buka lipatan.",
+      "pedoman": "Lipat dua + gambar setengah + gunting + buka = skor 10."
+    },
+    {
+      "id": "seni-5-1-ur-7",
+      "indikator": "Menyebutkan contoh bahan alam untuk teknik cap pola",
+      "soal": "Bahan tumbuhan apa saja di dapur atau kebun yang bisa dipakai mengecap pola berulang di kertas gambar?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Pelepah pisang, umbi kentang/wortel yang dipahat, belimbing, atau potongan batang sawi.",
+      "pedoman": "Minimal dua bahan cap alam tepat = skor 10."
+    },
+    {
+      "id": "seni-5-1-ur-8",
+      "indikator": "Membedakan motif geometris dan motif flora",
+      "soal": "Berikan dua contoh motif geometris dan dua contoh motif tumbuhan (flora)!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Motif geometris: segitiga dan persegi/lingkaran. Motif flora: gambar bunga melati dan daun mangga.",
+      "pedoman": "2 geometris (5) + 2 flora (5)."
+    },
+    {
+      "id": "seni-5-1-ur-9",
+      "indikator": "Menjelaskan manfaat mengenal batik daerah sendiri",
+      "soal": "Mengapa siswa kelas 2 di Sidoarjo perlu mengenal motif batik khas daerah seperti Batik Jetis?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar bangga mencintai budaya daerah sendiri dan ikut melestarikan warisan kerajinan tradisional Indonesia.",
+      "pedoman": "Bangga budaya lokal + melestarikan warisan = skor 10."
+    },
+    {
+      "id": "seni-5-1-ur-10",
+      "indikator": "Merancang pola A-B-C memakai 3 bangun datar",
+      "soal": "Tuliskan susunan satu barisan pola A-B-C menggunakan kata: Persegi, Bintang, dan Lingkaran sebanyak 6 urutan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Persegi - Bintang - Lingkaran - Persegi - Bintang - Lingkaran.",
+      "pedoman": "Enam urutan pola A-B-C konsisten = skor 10."
+    }
+  ]
+}

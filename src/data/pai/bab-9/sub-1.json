@@ -1,0 +1,544 @@
+{
+  "id": "pai-9-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 9,
+  "babJudul": "Ayo Zikir dan Doa Setelah Salat",
+  "subBabNo": 1,
+  "subBabJudul": "Zikir dan Doa Singkat Sesudah Salat",
+  "verifikasi": true,
+  "agama": "islam",
+  "cp": [
+    "Elemen Fikih / Ibadah Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menyebutkan pengertian zikir dan doa menurut ajaran agama Islam.",
+    "Melafalkan bacaan zikir singkat sesudah salat (Istigfar, Tasbih, Tahmid, Takbir).",
+    "Melafalkan doa singkat untuk kedua orang tua dan doa kebaikan dunia akhirat.",
+    "Menyebutkan adab atau tata cara berzikir dan berdoa yang benar."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "A. Zainal Abidin & Siti Kusrini",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 9 (Hal. 197–216)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Zikir",
+      "arti": "Mengingat Allah Swt. dengan hati dan lisan melalui kalimat-kalimat thayyibah.",
+      "contohKalimat": "Setelah salam dalam salat, kami tidak langsung berdiri melainkan berzikir dahulu."
+    },
+    {
+      "istilah": "Istigfar",
+      "arti": "Bacaan memohon ampunan kepada Allah Swt.: Astaghfirullahal 'azhim.",
+      "contohKalimat": "Kita membaca istigfar sebanyak tiga kali setelah selesai salat."
+    },
+    {
+      "istilah": "Tasbih, Tahmid, Takbir",
+      "arti": "Subhanallah (Maha Suci Allah), Alhamdulillah (Segala puji bagi Allah), Allahu Akbar (Allah Maha Besar).",
+      "contohKalimat": "Bacaan tasbih, tahmid, dan takbir masing-masing dibaca 33 kali."
+    },
+    {
+      "istilah": "Doa",
+      "arti": "Memohon atau meminta kebaikan hanya kepada Allah Swt. dengan hati tulus.",
+      "contohKalimat": "Setiap selesai salat, anak salih memanjatkan doa untuk ayah dan ibu."
+    },
+    {
+      "istilah": "Khusyuk",
+      "arti": "Bersungguh-sungguh, tenang, dan memusatkan pikiran hanya kepada Allah Swt.",
+      "contohKalimat": "Kita berdoa dengan suara lembut dan hati yang khusyuk."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apakah kamu langsung berlari bangun setelah salam dalam salat, atau duduk sebentar berzikir?",
+    "Doa apa yang paling sering kamu panjatkan untuk ayah dan ibumu sesudah salat?"
+  ],
+  "pengertian": "Zikir artinya mengingat Allah Swt. dengan membaca kalimat mulia, sedangkan doa artinya memohon kebaikan hanya kepada Allah Swt. Sesudah salat fardu, umat Islam dianjurkan duduk tenang untuk berzikir dan berdoa agar hati tenteram dan mendapat rahmat Allah.",
+  "contohNyata": [
+    "Setelah salat Subuh berjamaah di musala Porong, Ahmad duduk membaca Istigfar, Tasbih, Tahmid, dan Takbir bersama ayahnya.",
+    "Rani mengangkat kedua tangannya dengan sopan saat berdoa untuk ayah, ibu, dan gurunya.",
+    "Anak-anak kelas 2 membaca doa kebaikan dunia akhirat dengan suara lembut tanpa berteriak-teriak.",
+    "Saat merasa sedih karena nilai ulangan kurang, Siti berzikir \"Subhanallah\" dan berdoa memohon kemudahan belajar."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Bacaan Zikir Singkat Sesudah Salat Fardu"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setelah mengucap salam ke kanan dan ke kiri pada akhir salat, jangan tergesa-gesa bangkit berdiri. Luangkan waktu beberapa menit untuk berzikir mengingat Allah Swt. dengan tenang. Berikut urutan bacaan zikir singkat yang mudah dihafalkan siswa kelas 2:"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Urutan Zikir Pendek Sesudah Salat",
+      "header": [
+        "Nama Bacaan",
+        "Lafal Arab/Latin",
+        "Arti Singkat & Hitungan"
+      ],
+      "rows": [
+        [
+          "Istigfar",
+          "Astaghfirullahal 'azhim",
+          "Aku memohon ampun kepada Allah Yang Maha Agung (3x)"
+        ],
+        [
+          "Doa Selamat",
+          "Allahumma antas salam wa minkas salam",
+          "Ya Allah, Engkau Maha Sejahtera, dari-Mu keselamatan"
+        ],
+        [
+          "Tasbih",
+          "Subhanallah",
+          "Maha Suci Allah (33x)"
+        ],
+        [
+          "Tahmid",
+          "Alhamdulillah",
+          "Segala puji bagi Allah (33x)"
+        ],
+        [
+          "Takbir",
+          "Allahu Akbar",
+          "Allah Maha Besar (33x)"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Doa Singkat Sesudah Salat"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Dua Doa Utama yang Wajib Dihafal Anak Salih:",
+      "items": [
+        "Doa untuk Kedua Orang Tua: \"Rabbighfirli waliwalidayya warhamhuma kama rabbayani shaghira\" (Ya Tuhanku, ampunilah aku dan kedua orang tuaku, sayangilah mereka sebagaimana mereka menyayangiku waktu kecil).",
+        "Doa Kebaikan Dunia dan Akhirat (Sapu Jagat): \"Rabbana atina fiddunya hasanah wafil akhirati hasanah waqina 'adzabannar\" (Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, serta lindungilah kami dari siksa neraka)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Adab (Tata Cara) Berzikir dan Berdoa"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Adab Mulia Saat Berdoa",
+      "isi": "1) Dalam keadaan suci, duduk rapi, dan menghadap kiblat. 2) Mengawali doa dengan memuji Allah (hamdalah) dan berselawat kepada Nabi Muhammad saw. 3) Mengangkat kedua tangan di depan dada dengan khusyuk. 4) Suara lembut (tidak berteriak), penuh keyakinan doa dikabulkan, dan menutup doa dengan \"Aamiin\"."
+    }
+  ],
+  "hafalkan": [
+    "Zikir artinya mengingat Allah Swt.; Doa artinya memohon kebaikan hanya kepada Allah Swt.",
+    "Setelah salam salat, kita membaca Istigfar \"Astaghfirullahal 'azhim\" sebanyak 3 kali.",
+    "Tasbih (Subhanallah), Tahmid (Alhamdulillah), dan Takbir (Allahu Akbar) masing-masing dibaca 33 kali.",
+    "Doa untuk orang tua: \"Rabbighfirli waliwalidayya warhamhuma kama rabbayani shaghira\".",
+    "Adab berdoa: menghadap kiblat, mengawali dengan hamdalah & selawat, mengangkat tangan lembut, dan khusyuk."
+  ],
+  "tahukahKamu": "Selain berdoa setelah salat, ada waktu-waktu yang sangat baik untuk berdoa, misalnya saat turun hujan, antara azan dan iqamah, serta sepertiga malam terakhir.",
+  "rangkuman": [
+    "Zikir membuat hati menjadi tenang karena selalu dekat dengan Allah Swt.",
+    "Istigfar, Tasbih, Tahmid, dan Takbir adalah zikir utama setelah salat fardu.",
+    "Anak salih wajib mendoakan kedua orang tua setiap selesai salat sebagai tanda bakti."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pai_doa_salat_1796984351013.jpg",
+      "caption": "Anak-anak SD belajar mengaji, berzikir, dan berdoa dengan tertib sesuai ajaran Islam.",
+      "alt": "Ilustrasi anak muslim Indonesia membaca Al-Quran, berzikir, dan berdoa dengan khusyuk",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 Muslim boy and girl praying and reading Quran neatly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-9-1-pg-1",
+      "indikator": "Menyebutkan arti kata zikir",
+      "soal": "Secara bahasa, arti dari berzikir adalah ....",
+      "pilihan": {
+        "A": "mengingat Allah Swt.",
+        "B": "bermain bersama teman",
+        "C": "tidur siang di rumah",
+        "D": "berlari cepat di lapangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Zikir artinya mengingat Allah Swt. dengan hati dan lisan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-2",
+      "indikator": "Menyebutkan arti doa",
+      "soal": "Memohon atau meminta sesuatu kebaikan hanya kepada Allah Swt. disebut ....",
+      "pilihan": {
+        "A": "tidur",
+        "B": "berdoa",
+        "C": "makan",
+        "D": "olahraga"
+      },
+      "kunci": "B",
+      "pembahasan": "Doa adalah permohonan seorang hamba kepada Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-3",
+      "indikator": "Mengenal bacaan Istigfar",
+      "soal": "Kalimat zikir yang diucapkan untuk memohon ampunan kepada Allah Swt. adalah ....",
+      "pilihan": {
+        "A": "Allahu Akbar",
+        "B": "Subhanallah",
+        "C": "Astaghfirullahal 'azhim",
+        "D": "Alhamdulillah"
+      },
+      "kunci": "C",
+      "pembahasan": "Astaghfirullahal 'azhim artinya aku memohon ampun kepada Allah Yang Maha Agung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-4",
+      "indikator": "Menyebutkan lafal Tasbih",
+      "soal": "Bacaan zikir \"Subhanallah\" yang berarti Maha Suci Allah disebut bacaan ....",
+      "pilihan": {
+        "A": "Tahmid",
+        "B": "Takbir",
+        "C": "Tahlil",
+        "D": "Tasbih"
+      },
+      "kunci": "D",
+      "pembahasan": "Subhanallah adalah bacaan Tasbih (menyucikan Allah).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-5",
+      "indikator": "Menyebutkan lafal Tahmid",
+      "soal": "Kalimat pujian \"Alhamdulillah\" disebut bacaan ....",
+      "pilihan": {
+        "A": "Tahmid",
+        "B": "Tasbih",
+        "C": "Istigfar",
+        "D": "Takbir"
+      },
+      "kunci": "A",
+      "pembahasan": "Alhamdulillah artinya segala puji bagi Allah dan disebut Tahmid.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-6",
+      "indikator": "Menyebutkan jumlah hitungan Tasbih setelah salat",
+      "soal": "Sesudah salat fardu, bacaan Tasbih, Tahmid, dan Takbir biasanya diucapkan masing-masing sebanyak ....",
+      "pilihan": {
+        "A": "5 kali",
+        "B": "33 kali",
+        "C": "10 kali",
+        "D": "2 kali"
+      },
+      "kunci": "B",
+      "pembahasan": "Tasbih, Tahmid, dan Takbir masing-masing dibaca sebanyak 33 kali.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-7",
+      "indikator": "Menentukan lafal Takbir",
+      "soal": "Bacaan Takbir yang memuji kebesaran Allah Swt. berbunyi ....",
+      "pilihan": {
+        "A": "Subhanallah",
+        "B": "Astaghfirullah",
+        "C": "Allahu Akbar",
+        "D": "Alhamdulillah"
+      },
+      "kunci": "C",
+      "pembahasan": "Allahu Akbar berarti Allah Maha Besar (Takbir).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-8",
+      "indikator": "Mengidentifikasi doa untuk kedua orang tua",
+      "soal": "\"Rabbighfirli waliwalidayya warhamhuma kama rabbayani shaghira\" adalah lafal doa untuk ....",
+      "pilihan": {
+        "A": "sebelum makan siang",
+        "B": "masuk ke kamar mandi",
+        "C": "memakai pakaian baru",
+        "D": "kedua orang tua (ayah dan ibu)"
+      },
+      "kunci": "D",
+      "pembahasan": "Doa tersebut memohon ampunan dan kasih sayang Allah untuk ayah dan ibu kita.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-9-1-pg-9",
+      "indikator": "Menyebutkan arti Subhanallah",
+      "soal": "Arti dari kalimat zikir \"Subhanallah\" adalah ....",
+      "pilihan": {
+        "A": "Maha Suci Allah",
+        "B": "Allah Maha Besar",
+        "C": "Segala puji bagi Allah",
+        "D": "Dengan nama Allah"
+      },
+      "kunci": "A",
+      "pembahasan": "Subhanallah berarti Maha Suci Allah dari segala kekurangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-10",
+      "indikator": "Menentukan ucapan saat berbuat salah kepada Allah",
+      "soal": "Apabila kita sadar telah melakukan kesalahan atau lupa beribadah tepat waktu, zikir yang tepat segera diucapkan adalah ....",
+      "pilihan": {
+        "A": "Allahu Akbar",
+        "B": "Astaghfirullahal 'azhim",
+        "C": "Alhamdulillah",
+        "D": "Innalillahi"
+      },
+      "kunci": "B",
+      "pembahasan": "Istigfar (Astaghfirullahal 'azhim) diucapkan untuk memohon ampunan Allah Swt.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-11",
+      "indikator": "Menyebutkan adab memulai doa",
+      "soal": "Sebelum memohon permintaan kepada Allah dalam doa, sebaiknya kita mengawali dengan ....",
+      "pilihan": {
+        "A": "berteriak sekeras-kerasnya",
+        "B": "berbicara dan bercanda dulu",
+        "C": "membaca hamdalah dan selawat atas Nabi Muhammad saw.",
+        "D": "menutup mata dan berlari keluar"
+      },
+      "kunci": "C",
+      "pembahasan": "Adab berdoa adalah memuji Allah (hamdalah) dan berselawat kepada Nabi Muhammad saw.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-12",
+      "indikator": "Mengenal arti Rabbana atina fiddunya hasanah",
+      "soal": "Doa \"Rabbana atina fiddunya hasanah wafil akhirati hasanah...\" memohon kepada Allah Swt. agar diberi ....",
+      "pilihan": {
+        "A": "mainan mahal saja",
+        "B": "harta melimpah tanpa batas",
+        "C": "tidur yang panjang setiap hari",
+        "D": "kebaikan hidup di dunia serta di akhirat dan dijauhkan dari api neraka"
+      },
+      "kunci": "D",
+      "pembahasan": "Doa tersebut memohon keselamatan dan kebaikan di dunia maupun di akhirat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-13",
+      "indikator": "Mengetahui adab sikap tubuh ketika berdoa",
+      "soal": "Sikap badan dan tangan yang sopan saat berdoa sesudah salat adalah ....",
+      "pilihan": {
+        "A": "duduk tenang menghadap kiblat dan mengangkat kedua telapak tangan",
+        "B": "berbaring santai sambil membelakangi kiblat",
+        "C": "berdiri sambil menoleh ke kiri dan kanan",
+        "D": "menggoyang-goyangkan kaki dengan cepat"
+      },
+      "kunci": "A",
+      "pembahasan": "Menghadap kiblat dan mengangkat kedua tangan menunjukkan kerendahan hati seorang hamba.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-14",
+      "indikator": "Menyebutkan arti \"Aamiin\" di akhir doa",
+      "soal": "Setelah selesai berdoa, kita mengucapkan kata \"Aamiin\" yang berarti ....",
+      "pilihan": {
+        "A": "selamat tinggal",
+        "B": "kabulkanlah ya Allah",
+        "C": "terima kasih teman",
+        "D": "aku sudah mengantuk"
+      },
+      "kunci": "B",
+      "pembahasan": "Aamiin berarti memohon agar Allah Swt. mengabulkan doa yang dipanjatkan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-15",
+      "indikator": "Mengenal manfaat berzikir bagi hati",
+      "soal": "Salah satu manfaat membiasakan zikir setelah salat adalah membuat hati kita terasa ....",
+      "pilihan": {
+        "A": "takut dan selalu gelisah",
+        "B": "marah kepada semua orang",
+        "C": "tenang, damai, dan selalu ingat Allah Swt.",
+        "D": "sombong karena merasa hebat"
+      },
+      "kunci": "C",
+      "pembahasan": "Sesuai Al-Qur'an, hanya dengan mengingat Allah (berzikir) hati menjadi tenteram.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-16",
+      "indikator": "Menyebutkan ucapan Allahumma antas salam",
+      "soal": "Bacaan doa setelah istigfar: \"Allahumma antas salam...\" berisi permohonan kepada Allah berupa ....",
+      "pilihan": {
+        "A": "hujan deras setiap hari",
+        "B": "kepandaian menggambar",
+        "C": "kekuatan berenang",
+        "D": "kesejahteraan dan keselamatan"
+      },
+      "kunci": "D",
+      "pembahasan": "As-Salam berarti Maha Sejahtera; kita memohon keselamatan dan kesejahteraan dari Allah Swt.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-9-1-pg-17",
+      "indikator": "Menerapkan adab berdoa ketika teman sedang berdoa bersama",
+      "soal": "Saat guru memimpin doa bersama di kelas seusai salat Duha, ada seorang teman yang mengajakmu berbicara. Sikapmu sebaiknya ....",
+      "pilihan": {
+        "A": "tetap diam khusyuk berdoa dan memberi isyarat sopan agar teman ikut tenang",
+        "B": "ikut mengobrol keras bersama teman tersebut",
+        "C": "menertawakan gerakan tangan teman lain",
+        "D": "meninggalkan barisan doa tanpa izin"
+      },
+      "kunci": "A",
+      "pembahasan": "Menjaga kekhusyukan dan tidak mengobrol saat doa berlangsung merupakan adab terpuji.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-9-1-pg-18",
+      "indikator": "Mengoreksi perilaku terburu-buru usai salam",
+      "soal": "Hasan langsung berlari keluar musala begitu imam mengucap salam pertama. Nasihat baik untuk Hasan adalah ....",
+      "pilihan": {
+        "A": "berlari lebih cepat lagi agar tidak tertinggal",
+        "B": "duduk sebentar setelah salat untuk berzikir dan mendoakan orang tua",
+        "C": "tidak perlu ikut salat berjamaah lagi",
+        "D": "hanya membaca takbir satu kali sambil berjalan"
+      },
+      "kunci": "B",
+      "pembahasan": "Sesudah salat fardu, sangat dianjurkan duduk sejenak berzikir dan memanjatkan doa.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-9-1-pg-19",
+      "indikator": "Memahami hubungan usaha belajar dan doa",
+      "soal": "Menjelang ujian semester, Siti hanya berdoa tanpa pernah membuka buku pelajaran dan mengulang hafalan. Bagaimana pendapatmu?",
+      "pilihan": {
+        "A": "Sudah sangat tepat karena berdoa saja cukup",
+        "B": "Tidak masalah karena doa otomatis membuat hafal tanpa membaca",
+        "C": "Kurang tepat, karena selain berdoa kita wajib berusaha rajin belajar",
+        "D": "Sebaiknya Siti berhenti berdoa saja dan hanya bermain"
+      },
+      "kunci": "C",
+      "pembahasan": "Dalam Islam, doa harus selalu diiringi dengan usaha (ikhtiar) sungguh-sungguh seperti rajin belajar.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-9-1-pg-20",
+      "indikator": "Menerapkan kalimat syukur saat mendapat nikmat",
+      "soal": "Keluarga Budi selamat sampai di rumah setelah perjalanan jauh dari Surabaya ke Porong. Kalimat zikir yang tepat diucapkan sebagai syukur adalah ....",
+      "pilihan": {
+        "A": "Astaghfirullahal 'azhim",
+        "B": "Subhanallah wa astaghfirullah",
+        "C": "Laa haula wala quwwata",
+        "D": "Alhamdulillahi rabbil 'alamin"
+      },
+      "kunci": "D",
+      "pembahasan": "Bacaan Tahmid (Alhamdulillahi rabbil 'alamin) diucapkan ketika bersyukur mendapat nikmat dan keselamatan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-9-1-ur-1",
+      "indikator": "Menulis kembali arti zikir dan doa",
+      "soal": "Tuliskan kembali arti dari zikir dan arti dari doa menurut ajaran Islam!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Zikir artinya mengingat Allah Swt. dengan hati dan lisan. Doa artinya memohon atau meminta kebaikan hanya kepada Allah Swt.",
+      "pedoman": "Arti zikir (5) + arti doa (5)."
+    },
+    {
+      "id": "pai-9-1-ur-2",
+      "indikator": "Menuliskan bacaan Istigfar dan artinya",
+      "soal": "Tuliskan bacaan Istigfar sesudah salat beserta artinya dan berapa kali dibaca!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "\"Astaghfirullahal 'azhim\" artinya aku memohon ampun kepada Allah Yang Maha Agung, dibaca 3 kali.",
+      "pedoman": "Lafal (4) + arti (4) + hitungan 3x (2)."
+    },
+    {
+      "id": "pai-9-1-ur-3",
+      "indikator": "Menuliskan bacaan Tasbih, Tahmid, Takbir",
+      "soal": "Tuliskan bacaan Tasbih, Tahmid, dan Takbir beserta arti dan jumlah hitungannya sesudah salat!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Tasbih: Subhanallah (Maha Suci Allah); Tahmid: Alhamdulillah (Segala puji bagi Allah); Takbir: Allahu Akbar (Allah Maha Besar); masing-masing dibaca 33 kali.",
+      "pedoman": "Tasbih (3) + Tahmid (3) + Takbir (3) + 33x (1)."
+    },
+    {
+      "id": "pai-9-1-ur-4",
+      "indikator": "Menulis kembali doa untuk kedua orang tua",
+      "soal": "Tuliskan kembali lafal doa untuk kedua orang tua beserta artinya secara lengkap!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Rabbighfirli waliwalidayya warhamhuma kama rabbayani shaghira. Artinya: Ya Tuhanku, ampunilah aku dan kedua orang tuaku, sayangilah mereka sebagaimana mereka menyayangiku di waktu kecil.",
+      "pedoman": "Lafal doa (5) + arti benar (5)."
+    },
+    {
+      "id": "pai-9-1-ur-5",
+      "indikator": "Menulis kembali doa kebaikan dunia akhirat",
+      "soal": "Tuliskan kembali lafal doa kebaikan dunia dan akhirat!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Rabbana atina fiddunya hasanah wafil akhirati hasanah waqina 'adzabannar.",
+      "pedoman": "Lafal lengkap dan benar = skor 10."
+    },
+    {
+      "id": "pai-9-1-ur-6",
+      "indikator": "Menyebutkan adab berdoa yang benar",
+      "soal": "Sebutkan empat adab atau tata cara berdoa yang baik menurut ajaran Islam!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Menghadap kiblat dan duduk tenang, 2) Mengawali dengan hamdalah dan selawat, 3) Mengangkat kedua tangan dengan suara lembut dan khusyuk, 4) Menutup dengan \"Aamiin\".",
+      "pedoman": "Empat adab benar = skor 10."
+    },
+    {
+      "id": "pai-9-1-ur-7",
+      "indikator": "Menjelaskan manfaat berzikir setelah salat",
+      "soal": "Apa manfaat yang dirasakan hati kita apabila rutin berzikir sesudah salat lima waktu?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Hati menjadi tenang, damai, dekat dengan Allah Swt., terhindar dari rasa marah atau gelisah, serta mendapat pahala.",
+      "pedoman": "Minimal menyebutkan hati tenang & dekat dengan Allah = skor 10."
+    },
+    {
+      "id": "pai-9-1-ur-8",
+      "indikator": "Menjelaskan hubungan doa dan usaha",
+      "soal": "Mengapa siswa yang rajin berdoa tetap wajib rajin belajar dan mengulang materi di rumah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena keberhasilan membutuhkan doa kepada Allah Swt. sekaligus usaha (ikhtiar) sungguh-sungguh dari diri sendiri.",
+      "pedoman": "Menjelaskan keseimbangan doa dan usaha = skor 10."
+    },
+    {
+      "id": "pai-9-1-ur-9",
+      "indikator": "Mengidentifikasi kalimat thayyibah untuk musibah atau takjub",
+      "soal": "Sebutkan kalimat zikir apa yang sebaiknya diucapkan saat melihat pemandangan alam yang sangat indah!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mengucapkan kalimat Tasbih \"Subhanallah\" (Maha Suci Allah) atas keindahan ciptaan-Nya.",
+      "pedoman": "Subhanallah + alasan tepat = skor 10."
+    },
+    {
+      "id": "pai-9-1-ur-10",
+      "indikator": "Menulis doa kebaikan untuk guru dan teman",
+      "soal": "Selain kedua orang tua, siapakah lagi yang baiknya kita doakan setelah selesai salat?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Para guru yang mengajar kita, saudara, teman-teman, serta seluruh kaum muslimin.",
+      "pedoman": "Menyebutkan guru/saudara/sesama = skor 10."
+    }
+  ]
+}

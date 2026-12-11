@@ -1,0 +1,529 @@
+{
+  "id": "seni-6-1",
+  "mapelId": "seni",
+  "mapel": "Seni dan Budaya (Rupa & Musik)",
+  "babNo": 6,
+  "babJudul": "Menggunting dan Menempel Kolase",
+  "subBabNo": 1,
+  "subBabJudul": "Teknik Gunting Tempel dan Kolase Bercerita",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Menciptakan & Berpikir Artistik Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengenal karya kolase dua dimensi dari kertas warna, majalah bekas, daun kering, maupun bahan alam sekitar.",
+    "Mempraktikkan cara memegang, memakai, dan menyerahkan gunting ujung tumpul dengan aman.",
+    "Merancang dan membuat karya kolase bercerita dengan komposisi rapi serta lem secukupnya."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas II",
+      "penulis": "Rizki Raindriati & Della Naradika",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 6–7 (Hal. 133–172)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kolase",
+      "arti": "Karya seni rupa menempelkan berbagai potongan bahan (kertas warna, kain perca, daun kering, biji) pada satu permukaan gambar.",
+      "contohKalimat": "Rani membuat kolase gambar ikan bandeng dari potongan kertas origami dan daun kering."
+    },
+    {
+      "istilah": "Kolase Bercerita",
+      "arti": "Karya tempelan gambar kolase yang menggambarkan suatu peristiwa, dongeng, atau kegiatan sehari-hari.",
+      "contohKalimat": "Kolase bercerita buatan Budi menggambarkan anak-anak sedang menanam pohon di halaman sekolah."
+    },
+    {
+      "istilah": "Gunting Ujung Tumpul",
+      "arti": "Gunting khusus anak SD yang ujung pisaunya membulat agar aman dan tidak melukai jari.",
+      "contohKalimat": "Siswa kelas 2 wajib memakai gunting berujung tumpul saat berkarya kolase."
+    },
+    {
+      "istilah": "Bahan Alam",
+      "arti": "Bahan kerajinan yang diperoleh langsung dari alam sekitar, seperti daun kering, ranting kecil, cangkang kerang, dan biji-bijian.",
+      "contohKalimat": "Daun nangka dan daun bambu kering yang gugur dapat disusun menjadi kolase burung hantu."
+    },
+    {
+      "istilah": "Komposisi",
+      "arti": "Penataan letak, ukuran, dan perpaduan warna potongan kolase agar terlihat seimbang dan menarik.",
+      "contohKalimat": "Atur dulu letak semua potongan daun di kertas sebelum mulai memberi lem."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana caramu menyulap daun kering yang gugur di halaman sekolah menjadi gambar kupu-kupu atau ikan yang indah?",
+    "Mengapa kita tidak boleh berlari sambil memegang gunting di dalam ruang kelas?"
+  ],
+  "pengertian": "Kolase adalah karya seni menempel berbagai potongan bahan berbeda—seperti kertas warna, kertas majalah bekas, kain perca, maupun bahan alam seperti daun kering dan biji-bijian—pada bidang datar. Pada kolase bercerita, tempelan disusun menggambarkan sebuah kisah dengan memperhatikan keselamatan menggunting.",
+  "contohNyata": [
+    "Siti mengumpulkan daun mangga kering di halaman sekolah Porong untuk ditempel menjadi sayap kupu-kupu kolase.",
+    "Rafi menggunting bentuk bangun dari kertas majalah bekas dan kertas origami untuk kolase bercerita suasana pasar pagi.",
+    "Saat meminjamkan gunting kepada teman, Budi menggenggam bilah gunting yang tertutup rapat dan mengarahkan pegangannya ke teman.",
+    "Siswa kelas 2 menata potongan kolase terlebih dahulu di atas kertas sebelum mengoleskan lem secukupnya."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Bahan Kolase (Kertas & Bahan Alam)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Kolase sangat ramah lingkungan karena bisa memanfaatkan kertas warna sisa, kalender bekas, maupun bahan alam yang gugur di halaman seperti daun kering, bunga kering, kulit telur bersih, dan biji kacang hijau. Menggabungkan bentuk guntingan kertas dengan tekstur daun kering menghasilkan kolase bercerita yang unik."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Aturan Keselamatan Menggunakan Gunting"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "4 Aturan Wajib Aman Menggunting untuk Kelas 2:",
+      "items": [
+        "Gunakan gunting kecil khusus anak dengan UJUNG TUMPUL (membulat).",
+        "Guntinglah dalam posisi DUDUK TENANG di bangku, jangan pernah berjalan atau berlari sambil membawa gunting.",
+        "Selalu arahkan mata gunting menjauh dari jari tangan kiri yang memegang kertas.",
+        "Saat menyerahkan gunting ke teman, tutup bilah guntingnya terlebih dahulu dan sodorkan bagian PEGANGANNYA (bukan ujung lancipnya)."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Langkah Urut Membuat Kolase Bercerita"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Langkah Kerja SIBER Membuat Kolase Rapi",
+      "header": [
+        "Tahap",
+        "Kegiatan Siswa"
+      ],
+      "rows": [
+        [
+          "1. Rancang Cerita",
+          "Tentukan cerita sederhana (misal: rumahku, taman sekolah, atau kehidupan laut) lalu buat sketsa tipis"
+        ],
+        [
+          "2. Gunting & Kumpulkan",
+          "Gunting kertas warna atau pilih bentuk daun kering yang sesuai ukuran gambar"
+        ],
+        [
+          "3. Tata Komposisi Dulu",
+          "Susun seluruh potongan di atas kertas TANPA LEM dulu untuk mengecek apakah letak dan warnanya sudah pas"
+        ],
+        [
+          "4. Tempel Rapi & Jemur",
+          "Oleskan lem secukupnya (jangan terlalu basah), tempel perlahan, lalu buang sisa potongan kertas ke tempat sampah"
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Kolase adalah teknik seni menempel potongan berbagai bahan (kertas warna, daun kering, biji, kain) pada bidang gambar.",
+    "Kolase bercerita menampilkan adegan cerita, seperti bermain di taman atau suasana alam sekitar.",
+    "Anak kelas 2 wajib memakai gunting ujung tumpul sambil duduk tenang.",
+    "Cara menyerahkan gunting ke teman: tutup gunting lalu arahkan bagian pegangannya kepada teman.",
+    "Urutan membuat kolase rapi: sketsa -> gunting bahan -> tata letak tanpa lem dulu -> tempel dengan lem secukupnya -> bersihkan sisa potongan."
+  ],
+  "tahukahKamu": "Kata \"kolase\" berasal dari bahasa Prancis \"coller\" yang artinya \"merekatkan atau menempel\"! Selain kolase, teknik menempel kepingan kecil sejenis seperti pecahan keramik atau potongan kertas kotak-kotak sama ukuran disebut mozaik.",
+  "rangkuman": [
+    "Karya kolase melatih kreativitas menyusun berbagai bahan dan kertas bekas menjadi cerita visual.",
+    "Menata komposisi sebelum mengelem mencegah kesalahan tempel dan menjaga kertas tetap bersih.",
+    "Keselamatan kerja dengan gunting serta merapikan sisa kertas wajib dibiasakan di kelas."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_kolase_musik_1796984353012.jpg",
+      "caption": "Anak kelas 2 membuat karya kolase daun dan kertas warna serta bermain alat musik ritmis marakas dan tamborin.",
+      "alt": "Ilustrasi anak SD menggunting kolase kertas dan memainkan marakas serta tamborin",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 children making leaf paper collage and playing maracas and tambourine",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-6-1-pg-1",
+      "indikator": "Menyebutkan pengertian karya kolase",
+      "soal": "Karya seni rupa yang dibuat dengan cara menempelkan berbagai potongan kertas warna, daun kering, atau bahan lain ke bidang gambar disebut ....",
+      "pilihan": {
+        "A": "kolase",
+        "B": "patung tanah liat",
+        "C": "anyaman bambu",
+        "D": "lukisan cat minyak"
+      },
+      "kunci": "A",
+      "pembahasan": "Kolase adalah karya menempel aneka potongan bahan pada permukaan kertas/papan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-2",
+      "indikator": "Menentukan jenis gunting aman untuk siswa kelas 2",
+      "soal": "Jenis gunting yang paling aman dipakai siswa kelas 2 SD saat praktik membuat kolase adalah gunting yang ....",
+      "pilihan": {
+        "A": "berukuran sangat besar dan berat",
+        "B": "berujung tumpul atau membulat di bagian ujungnya",
+        "C": "berkarat dan tumpul pegangannya",
+        "D": "tajam runcing seperti jarum"
+      },
+      "kunci": "B",
+      "pembahasan": "Gunting anak SD dirancang berujung tumpul agar tidak melukai tangan bila tersentuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-3",
+      "indikator": "Menyebutkan contoh bahan alam untuk kolase",
+      "soal": "Berikut ini yang termasuk bahan alam ramah lingkungan untuk membuat kolase adalah ....",
+      "pilihan": {
+        "A": "plastik kemasan detergen",
+        "B": "pecahan kaca tajam",
+        "C": "daun kering, bunga gugur, dan biji kacang hijau",
+        "D": "kabel listrik bekas"
+      },
+      "kunci": "C",
+      "pembahasan": "Daun kering, ranting kecil, dan biji-bijian berasal dari alam sekitar dan aman digunakan anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-4",
+      "indikator": "Menentukan cara menyerahkan gunting kepada teman",
+      "soal": "Ketika teman sebangkumu meminjam gunting, cara menyerahkan gunting yang paling aman dan sopan adalah ....",
+      "pilihan": {
+        "A": "melemparkan gunting dari seberang meja",
+        "B": "membuka mata gunting lebar lalu menusukkannya",
+        "C": "menodongkan ujung logam gunting ke arah wajah teman",
+        "D": "menutup rapat mata gunting dan menyodorkan bagian pegangannya kepada teman"
+      },
+      "kunci": "D",
+      "pembahasan": "Menutup mata gunting dan mengarahkan pegangannya memastikan teman memegang bagian aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-5",
+      "indikator": "Menentukan alat perekat untuk kolase kertas",
+      "soal": "Bahan perekat yang tepat untuk menempelkan potongan kertas origami dan daun kering ke buku gambar adalah ....",
+      "pilihan": {
+        "A": "lem kertas atau lem putih PVA secukupnya",
+        "B": "air garam dingin",
+        "C": "minyak goreng panas",
+        "D": "kapur tulis basah"
+      },
+      "kunci": "A",
+      "pembahasan": "Lem kertas (stick) atau lem putih PVA merekatkan kertas dan daun dengan bersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-6",
+      "indikator": "Menentukan arti kolase bercerita",
+      "soal": "Karya kolase yang susunan tempelannya menggambarkan kejadian atau kisah, misalnya anak-anak menanam pohon, disebut ....",
+      "pilihan": {
+        "A": "kolase angka",
+        "B": "kolase bercerita",
+        "C": "diagram turus",
+        "D": "garis pijak"
+      },
+      "kunci": "B",
+      "pembahasan": "Kolase bercerita menampilkan tokoh, latar, dan cerita yang dapat diceritakan kembali oleh anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-7",
+      "indikator": "Menentukan posisi tubuh aman saat menggunting",
+      "soal": "Saat menggunting potongan kertas untuk kolase di ruang kelas, posisi tubuh siswa seharusnya ....",
+      "pilihan": {
+        "A": "berjalan-jalan berkeliling ruangan",
+        "B": "berdiri di atas kursi bangku",
+        "C": "duduk tenang di kursi meja masing-masing",
+        "D": "melompat-lompat di lantai"
+      },
+      "kunci": "C",
+      "pembahasan": "Duduk tenang mencegah gunting terhentak atau mengenai tubuh sendiri maupun teman sebelah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-8",
+      "indikator": "Menentukan kewajiban sesudah selesai berkarya kolase",
+      "soal": "Setelah selesai menempel kolase di kelas, sisa potongan kertas kecil di lantai dan meja wajib ....",
+      "pilihan": {
+        "A": "ditiup ke kolong meja teman",
+        "B": "dibiarkan berserakan hingga pulang",
+        "C": "dimasukkan ke tas teman tanpa izin",
+        "D": "dikumpulkan dan dibuang ke tempat sampah kelas"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebersihan alat dan ruangan setelah berkarya melatih tanggung jawab siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-6-1-pg-9",
+      "indikator": "Menentukan langkah sebelum mengoleskan lem pada potongan kolase",
+      "soal": "Agar letak gambar ikan dan rumput laut pada kolase terlihat pas dan tidak miring, sebaiknya sebelum mengelem kita harus ....",
+      "pilihan": {
+        "A": "menata sementara semua potongan di atas kertas tanpa lem terlebih dahulu",
+        "B": "menuangkan sebotol lem langsung ke seluruh kertas",
+        "C": "menggunting kertas saat sudah dilem basah",
+        "D": "membuang kertas sketsa"
+      },
+      "kunci": "A",
+      "pembahasan": "Menata komposisi tanpa lem memungkinkan anak menggeser-geser letak hingga seimbang indah.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-10",
+      "indikator": "Menentukan cara memotong kertas tipis tidak robek",
+      "soal": "Saat menggunting kertas berpola lengkung seperti bentuk awan atau ikan, agar guntingan rapi dan halus caranya adalah ....",
+      "pilihan": {
+        "A": "menarik kertas dengan paksa sambil menggunting cepat",
+        "B": "tangan yang memegang kertas memutar kertas perlahan mengikuti arah mata gunting",
+        "C": "memakai penggaris besi untuk memukul kertas",
+        "D": "menekuk kertas menjadi sepuluh lipatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Memutar kertas perlahan dengan tangan lainnya memudahkan menggunting lengkungan dengan halus.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-11",
+      "indikator": "Memilih kertas majalah bekas untuk kolase warna",
+      "soal": "Bila tidak punya kertas origami warna biru untuk gambar laut, kita dapat memanfaatkan bahan bekas berupa ....",
+      "pilihan": {
+        "A": "daun kering berwarna cokelat tua semua",
+        "B": "plastik pembungkus kotor berminyak",
+        "C": "halaman majalah, koran, atau brosur bekas yang berwarna biru",
+        "D": "batu kerikil tajam"
+      },
+      "kunci": "C",
+      "pembahasan": "Halaman majalah atau brosur bekas memiliki beragam warna yang bagus untuk didaur ulang jadi kolase.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-12",
+      "indikator": "Mengetahui dampak memakai lem terlalu banyak",
+      "soal": "Apa yang terjadi jika kita mengoleskan lem basah terlalu tebal saat menempelkan kertas kolase?",
+      "pilihan": {
+        "A": "Gambar menjadi langsung kering dalam 1 detik",
+        "B": "Kertas warna berubah menjadi bahan plastik",
+        "C": "Gunting otomatis menjadi sangat tajam",
+        "D": "Kertas gambar menjadi berkerut, sobek, kotor lengket, dan lama kering"
+      },
+      "kunci": "D",
+      "pembahasan": "Lem secukupnya di bagian pinggir dan tengah sudah kuat menempel tanpa merusak kertas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-13",
+      "indikator": "Menentukan bahan daun kering yang tepat untuk kolase",
+      "soal": "Mengapa untuk membuat kolase daun, kita sebaiknya memakai daun kering yang sudah gugur di tanah dan tidak memetik daun segar di pohon?",
+      "pilihan": {
+        "A": "Karena memanfaatkan daun gugur berarti melestarikan tanaman dan daun kering warnanya tahan lebih lama",
+        "B": "Karena daun segar rasanya pahit",
+        "C": "Karena daun segar tidak bisa dipotong gunting",
+        "D": "Karena semua pohon tidak punya daun lagi"
+      },
+      "kunci": "A",
+      "pembahasan": "Memungut daun gugur menjaga tanaman tetap lestari dan daun kering tidak mudah menyusut/membusuk di kertas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-14",
+      "indikator": "Menghubungkan bentuk daun dengan objek kolase",
+      "soal": "Sehelai daun bambu atau daun mangga kering yang bentuknya memanjang runcing paling cocok disusun menjadi gambar ....",
+      "pilihan": {
+        "A": "roda sepeda bundar",
+        "B": "badan ikan atau sayap capung",
+        "C": "kotak televisi persegi",
+        "D": "matahari bulat penuh"
+      },
+      "kunci": "B",
+      "pembahasan": "Bentuk lonjong daun sangat pas menjadi badan ikan atau sayap capung dan burung.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-15",
+      "indikator": "Membedakan warna latar agar objek kolase menonjol",
+      "soal": "Siti membuat kolase ikan dari kertas warna kuning cerah. Agar gambar ikannya tampak jelas dan mencolok, warna kertas latar di belakangnya sebaiknya ....",
+      "pilihan": {
+        "A": "kuning muda persis sama dengan ikannya",
+        "B": "putih kekuningan pucat",
+        "C": "biru laut yang kontras sehingga ikan kuning terlihat jelas",
+        "D": "kuning cerah dengan pola kuning"
+      },
+      "kunci": "C",
+      "pembahasan": "Kontras warna (kuning cerah di atas biru laut) membuat objek utama langsung menonjol jelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-16",
+      "indikator": "Mengetahui asal kata dan arti dasar teknik menempel",
+      "soal": "Asal kata \"kolase\" (coller) berasal dari bahasa Prancis yang berarti ....",
+      "pilihan": {
+        "A": "menggambar pensil",
+        "B": "menyanyi bersama",
+        "C": "melipat dua bagian",
+        "D": "merekatkan atau menempel"
+      },
+      "kunci": "D",
+      "pembahasan": "Coller dalam bahasa Prancis bermakna merekatkan/menempelkan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-6-1-pg-17",
+      "indikator": "Menganalisis kesalahan urutan pembuatan kolase",
+      "soal": "Andi langsung mengelem penuh seluruh permukaan kertas dengan gambar matahari, padahal ia lupa belum menempel kertas latar langit biru terlebih dahulu. Apa kesulitannya?",
+      "pilihan": {
+        "A": "Latar langit biru tidak bisa ditempel rapi di belakang matahari sehingga menumpuk atau menutup gambar matahari",
+        "B": "Matahari otomatis bergeser ke bawah sendiri",
+        "C": "Kertas latar biru berubah menjadi merah",
+        "D": "Tidak ada kesulitan sama sekali"
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam kolase berlapis, lapisan paling belakang (latar langit/rumput) ditempel dahulu sebelum objek depan (rumah/tokoh/matahari).",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-6-1-pg-18",
+      "indikator": "Memecahkan masalah menggunting bagian dalam kertas tanpa merobek pinggir",
+      "soal": "Budi ingin membuat bagian jendela kosong pada kolase rumah kertas, atau memotong bentuk sederhana tanpa merusak tepi. Cara yang paling aman bagi kelas 2 SD adalah ....",
+      "pilihan": {
+        "A": "menusuk keras dengan gunting runcing sendiri",
+        "B": "menempel potongan kertas warna jendela di atas tembok rumah (teknik tumpang susun) sehingga lebih mudah dan aman",
+        "C": "membakar bagian tengah kertas dengan korek api",
+        "D": "merobek bagian tengah dengan penggaris besi"
+      },
+      "kunci": "B",
+      "pembahasan": "Teknik kolase menempel lapis atas (kertas warna jendela ditempel di atas kertas dinding rumah) jauh lebih rapi dan aman daripada melubangi bagian tengah.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-6-1-pg-19",
+      "indikator": "Mengevaluasi keselamatan ruang kerja kelompok kolase",
+      "soal": "Dalam satu kelompok meja terdapat dua gunting, tiga lem, dan banyak kertas majalah bekas, namun teman-teman bercanda berebut gunting sambil berdiri. Sebagai anggota kelompok yang peduli keselamatan, tindakanmu adalah ....",
+      "pilihan": {
+        "A": "ikut berdiri berebut gunting agar dapat lebih dulu",
+        "B": "menyembunyikan semua gunting di lantai",
+        "C": "mengajak teman duduk tenang, meletakkan gunting di tengah meja, dan memakainya bergantian sesuai aturan aman",
+        "D": "melempar sisa kertas ke kelompok sebelah"
+      },
+      "kunci": "C",
+      "pembahasan": "Duduk tenang dan bergantian memakai gunting mencegah kecelakaan luka saat bekerja kelompok.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-6-1-pg-20",
+      "indikator": "Menyusun cerita lisan dari karya kolase bercerita",
+      "soal": "Setelah membuat kolase bercerita bergambar anak membuang sampah di taman bersih bersama burung-burung, cara mempresentasikan karya di depan kelas yang baik adalah ....",
+      "pilihan": {
+        "A": "diam saja sambil menyembunyikan karya di belakang badan",
+        "B": "membaca cerita di buku tulis teman lain",
+        "C": "menyebutkan harga kertas belinya saja",
+        "D": "menjelaskan bahan yang dipakai, cara menempelnya, dan pesan cerita kepedulian lingkungan dari gambar kolase tersebut"
+      },
+      "kunci": "D",
+      "pembahasan": "Apresiasi karya seni di kelas 2 melatih anak menceritakan ide cerita, bahan, dan pesan karyanya dengan percaya diri.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-6-1-ur-1",
+      "indikator": "Menulis kembali pengertian kolase dan kolase bercerita",
+      "soal": "Tuliskan kembali apa arti dari karya kolase dan apa arti kolase bercerita!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kolase adalah karya seni menempel berbagai potongan bahan pada bidang gambar. Kolase bercerita adalah karya kolase yang menggambarkan sebuah kisah atau peristiwa.",
+      "pedoman": "Arti kolase (5) + arti kolase bercerita (5)."
+    },
+    {
+      "id": "seni-6-1-ur-2",
+      "indikator": "Menyebutkan contoh bahan kertas dan bahan alam",
+      "soal": "Tuliskan masing-masing tiga contoh bahan buatan/kertas dan tiga contoh bahan alam untuk membuat kolase!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Bahan kertas/buatan: kertas origami, kertas majalah/koran bekas, kain perca. Bahan alam: daun kering, kelopak bunga kering, biji-bijian (kacang hijau/jagung) atau kulit telur bersih.",
+      "pedoman": "3 bahan buatan (5) + 3 bahan alam (5)."
+    },
+    {
+      "id": "seni-6-1-ur-3",
+      "indikator": "Menuliskan empat aturan keselamatan memakai gunting",
+      "soal": "Tuliskan kembali empat aturan keselamatan saat memakai gunting di kelas!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Gunakan gunting berujung tumpul, 2) Menggunting sambil duduk tenang tidak berlari, 3) Arahkan gunting menjauh dari jari tangan lainnya, 4) Tutup gunting dan berikan bagian pegangannya saat meminjamkan ke teman.",
+      "pedoman": "Empat aturan aman benar = skor 10."
+    },
+    {
+      "id": "seni-6-1-ur-4",
+      "indikator": "Menuliskan langkah urut membuat kolase",
+      "soal": "Tuliskan kembali empat langkah berurutan membuat karya kolase agar hasilnya rapi dan tidak berantakan!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Buat sketsa gambar cerita, 2) Gunting kertas atau siapkan bahan daun kering, 3) Susun dan tata letaknya tanpa lem dulu, 4) Tempel perlahan memakai lem secukupnya lalu rapikan sisa potongan.",
+      "pedoman": "Empat langkah urut logis = skor 10."
+    },
+    {
+      "id": "seni-6-1-ur-5",
+      "indikator": "Menjelaskan mengapa menata letak tanpa lem dulu penting",
+      "soal": "Mengapa kita dianjurkan menyusun semua potongan gambar di atas kertas TANPA LEM terlebih dahulu sebelum mulai menempel?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar dapat mengecek letak, jarak, dan perpaduan warna hingga seimbang pas; jika belum cocok masih bisa digeser tanpa merusak kertas.",
+      "pedoman": "Mencegah salah tempel / mengatur komposisi = skor 10."
+    },
+    {
+      "id": "seni-6-1-ur-6",
+      "indikator": "Menjelaskan alasan memakai lem secukupnya",
+      "soal": "Apa akibat yang terjadi jika lem basah dioleskan terlalu tebal ke potongan kertas kolase?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kertas menjadi basah berkerut, mudah sobek, lem bleberan mengotori gambar, dan membutuhkan waktu lama untuk kering.",
+      "pedoman": "Kertas kerut/sobek/kotor = skor 10."
+    },
+    {
+      "id": "seni-6-1-ur-7",
+      "indikator": "Menjelaskan etika memakai daun kering bukan daun segar",
+      "soal": "Mengapa lebih baik memakai daun kering yang sudah jatuh di tanah untuk kolase daripada memetik daun hijau dari pohon?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar tanaman tetap hidup subur tidak rusak, dan daun kering lebih awet tidak mudah mengerut atau busuk setelah ditempel.",
+      "pedoman": "Menjaga kelestarian tanaman (5) + lebih awet/tidak menyusut (5)."
+    },
+    {
+      "id": "seni-6-1-ur-8",
+      "indikator": "Menjelaskan pemilihan warna latar agar gambar jelas",
+      "soal": "Jika kamu membuat kolase burung putih dari kertas origami, warna kertas latar apa yang bagus dipilih agar burung terlihat jelas?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Warna yang kontras atau lebih gelap/cerah berbeda dari putih, misalnya biru langit, hijau daun, atau hitam malam.",
+      "pedoman": "Menyebutkan warna kontras selain putih = skor 10."
+    },
+    {
+      "id": "seni-6-1-ur-9",
+      "indikator": "Menuliskan cara menggunting garis lengkung rapi",
+      "soal": "Bagaimana gerakan tangan yang membantu agar guntingan berbentuk lingkaran atau lengkungan awan tampak halus?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tangan yang memegang kertas memutar kertas secara perlahan dan stabil mengikuti arah mata gunting.",
+      "pedoman": "Memutar kertas perlahan = skor 10."
+    },
+    {
+      "id": "seni-6-1-ur-10",
+      "indikator": "Menuliskan sikap tanggung jawab sesudah praktik kolase",
+      "soal": "Sebutkan dua kegiatan merapikan meja setelah selesai praktik membuat kolase di kelas!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menutup kembali lem agar tidak kering, mengembalikan gunting ke tempatnya, dan membuang seluruh potongan sisa kertas ke tempat sampah.",
+      "pedoman": "Dua langkah merapikan tepat = skor 10."
+    }
+  ]
+}

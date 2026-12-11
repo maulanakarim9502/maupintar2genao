@@ -1,0 +1,861 @@
+{
+  "kurikulum": "Kurikulum Merdeka (Fase A)",
+  "skCp": "Keputusan Kepala BSKAP No. 032/H/KR/2024 & No. 046/H/KR/2025",
+  "jenjang": "SD/MI Kelas 2 Semester Genap",
+  "konteksLokal": "Kecamatan Porong, Kabupaten Sidoarjo, Jawa Timur",
+  "modulPorongStatus": "Disusun mengikuti alur CP/ATP Kabupaten Sidoarjo dan struktur modul pendamping siswa Sigap Belajar (SIBER) — tetap merujuk buku resmi SIBI Kemendikbudristek",
+  "catatanPenting": "Sesuai struktur Kurikulum Merdeka SD/MI Fase A (Kelas 1–2), mata pelajaran IPAS belum diajarkan secara terpisah (baru dimulai di Kelas 3 Fase B). Seluruh 8 mata pelajaran dan 31 sub bab Kelas 2 Semester Genap disusun lengkap mengikuti daftar isi buku teks utama Kemendikbudristek (SIBI), Tantri Basa Jatim, serta gaya modul pendamping Sigap Belajar (SIBER).",
+  "mapel": [
+    {
+      "id": "pai",
+      "nama": "Pendidikan Agama Islam & Budi Pekerti",
+      "namaSingkat": "PAI & BP",
+      "ikon": "mosque",
+      "warna": "#15803d",
+      "agama": "islam",
+      "deskripsi": "Mengenal Surah Al-Falaq & Al-Kautsar, 10 Malaikat Allah, akhlak terpuji, zikir dan doa, serta kisah Nabi Ibrahim a.s.",
+      "cpUtama": "Peserta didik mengenal surah pendek, nama malaikat, perilaku terpuji, zikir doa, dan kisah teladan nabi.",
+      "bukuUtama": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II (Kemendikbudristek, 2021)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 6,
+          "judul": "Senang Bisa Membaca Al-Qur'an",
+          "ikon": "book",
+          "ringkasan": "Mengenal Surah Al-Falaq dan Surah Al-Kautsar beserta pesan pokoknya.",
+          "bukuJudul": "Pendidikan Agama Islam dan Budi Pekerti SD Kelas II",
+          "bukuPenulis": "A. Zainal Abidin & Siti Kusrini",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 6",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pai-6-1",
+              "no": 1,
+              "judul": "Mengenal Surah Al-Falaq dan Al-Kautsar",
+              "file": "pai/bab-6/sub-1.json",
+              "cp": "Elemen Al-Qur'an dan Hadis Fase A",
+              "atp": "Menyebutkan arti, jumlah ayat, tempat turun, dan pesan pokok Surah Al-Falaq serta Al-Kautsar.",
+              "halaman": "Bab 6",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "Mari Mengenal Malaikat Allah",
+          "ikon": "scroll",
+          "ringkasan": "Memahami rukun iman kedua: 10 nama malaikat Allah Swt. yang wajib diketahui dan tugasnya.",
+          "bukuJudul": "Pendidikan Agama Islam dan Budi Pekerti SD Kelas II",
+          "bukuPenulis": "A. Zainal Abidin & Siti Kusrini",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 7",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pai-7-1",
+              "no": 1,
+              "judul": "Sepuluh Malaikat Allah dan Tugasnya",
+              "file": "pai/bab-7/sub-1.json",
+              "cp": "Elemen Akidah Fase A",
+              "atp": "Menyebutkan pengertian malaikat, 10 nama malaikat wajib diketahui, dan tugas masing-masing.",
+              "halaman": "Bab 7",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "judul": "Aku Senang Bisa Berakhlak Terpuji",
+          "ikon": "star",
+          "ringkasan": "Membiasakan gaya hidup bersih, gaya hidup rapi, dan gaya hidup teratur dalam keseharian.",
+          "bukuJudul": "Pendidikan Agama Islam dan Budi Pekerti SD Kelas II",
+          "bukuPenulis": "A. Zainal Abidin & Siti Kusrini",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 8",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pai-8-1",
+              "no": 1,
+              "judul": "Gaya Hidup Bersih, Rapi, dan Teratur",
+              "file": "pai/bab-8/sub-1.json",
+              "cp": "Elemen Akhlak Fase A",
+              "atp": "Menjelaskan dan membiasakan gaya hidup bersih, rapi, dan teratur di rumah dan sekolah.",
+              "halaman": "Bab 8",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "judul": "Ayo Zikir dan Doa Setelah Salat",
+          "ikon": "globe",
+          "ringkasan": "Mempelajari bacaan zikir dan doa pendek setelah melaksanakan salat fardu.",
+          "bukuJudul": "Pendidikan Agama Islam dan Budi Pekerti SD Kelas II",
+          "bukuPenulis": "A. Zainal Abidin & Siti Kusrini",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 9",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pai-9-1",
+              "no": 1,
+              "judul": "Zikir dan Doa Singkat Sesudah Salat",
+              "file": "pai/bab-9/sub-1.json",
+              "cp": "Elemen Ibadah Fase A",
+              "atp": "Menyebutkan arti zikir serta melafalkan zikir dan doa pendek sesudah salat fardu.",
+              "halaman": "Bab 9",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "judul": "Asyiknya Belajar Kisah Teladan",
+          "ikon": "shield",
+          "ringkasan": "Mempelajari kisah keteladanan Nabi Ibrahim a.s. yang taat kepada Allah Swt.",
+          "bukuJudul": "Pendidikan Agama Islam dan Budi Pekerti SD Kelas II",
+          "bukuPenulis": "A. Zainal Abidin & Siti Kusrini",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 10",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pai-10-1",
+              "no": 1,
+              "judul": "Kisah Teladan Nabi Ibrahim a.s.",
+              "file": "pai/bab-10/sub-1.json",
+              "cp": "Elemen Sejarah Peradaban Islam Fase A",
+              "atp": "Menyebutkan keteladanan Nabi Ibrahim a.s. dalam mencari kebenaran dan ketaatan kepada Allah.",
+              "halaman": "Bab 10",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pancasila",
+      "nama": "Pendidikan Pancasila",
+      "namaSingkat": "Pancasila",
+      "ikon": "shield",
+      "warna": "#b91c1c",
+      "deskripsi": "Menghargai keberagaman teman di rumah dan sekolah serta peduli menjaga kebersihan lingkungan sekitar.",
+      "cpUtama": "Peserta didik mengenal keberagaman identitas diri dan teman serta menunjukkan sikap peduli dan kerja sama menjaga lingkungan rumah dan sekolah.",
+      "bukuUtama": "Pendidikan Pancasila untuk SD/MI Kelas II (Resha Hadi Sucipto, dkk., Kemendikbudristek, 2023)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 3,
+          "judul": "Aku dan Teman-Temanku",
+          "ikon": "globe",
+          "ringkasan": "Mengenal perbedaan hobi, ciri fisik, agama, dan suku teman serta cara hidup rukun.",
+          "bukuJudul": "Pendidikan Pancasila SD/MI Kelas II",
+          "bukuPenulis": "Resha Hadi Sucipto, dkk.",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2023,
+          "halaman": "Bab 3",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pancasila-3-1",
+              "no": 1,
+              "judul": "Menghargai Keberagaman dan Hidup Rukun",
+              "file": "pancasila/bab-3/sub-1.json",
+              "cp": "Elemen Bhinneka Tunggal Ika Fase A",
+              "atp": "Mengidentifikasi perbedaan di sekitar dan menunjukkan sikap saling menghargai.",
+              "halaman": "Bab 3",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "judul": "Aku Peduli Lingkungan",
+          "ikon": "star",
+          "ringkasan": "Mengenal cara menjaga kebersihan rumah dan sekolah serta bekerja sama dengan tetangga.",
+          "bukuJudul": "Pendidikan Pancasila SD/MI Kelas II",
+          "bukuPenulis": "Resha Hadi Sucipto, dkk.",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2023,
+          "halaman": "Bab 4",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pancasila-4-1",
+              "no": 1,
+              "judul": "Peduli Kebersihan dan Kerja Sama di Sekitar",
+              "file": "pancasila/bab-4/sub-1.json",
+              "cp": "Elemen NKRI Fase A",
+              "atp": "Menyebutkan cara menjaga kebersihan rumah, sekolah, dan lingkungan Porong serta manfaat kerja sama.",
+              "halaman": "Bab 4",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bindo",
+      "nama": "Bahasa Indonesia",
+      "namaSingkat": "B. Indonesia",
+      "ikon": "quill",
+      "warna": "#0369a1",
+      "deskripsi": "Memakai tanda koma, kata ajaib, menabung, sayang lingkungan, serta hobi dan prestasi.",
+      "cpUtama": "Peserta didik memahami informasi bacaan pendek, menggunakan tanda koma, kosakata santun, hemat air, dan hobi.",
+      "bukuUtama": "Bahasa Indonesia: Keluargaku Unik untuk SD Kelas II (Widjati Hartiningtyas & Eni Priyanti, 2021)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 5,
+          "judul": "Berteman dalam Keragaman",
+          "ikon": "megaphone",
+          "ringkasan": "Penggunaan tanda koma, kata ajaib (tolong, maaf, terima kasih), dan lawan kata (antonim).",
+          "bukuJudul": "Bahasa Indonesia: Keluargaku Unik SD Kelas II",
+          "bukuPenulis": "Widjati Hartiningtyas & Eni Priyanti",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 5",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bindo-5-1",
+              "no": 1,
+              "judul": "Tanda Koma, Kata Ajaib, dan Lawan Kata",
+              "file": "bindo/bab-5/sub-1.json",
+              "cp": "Elemen Membaca & Menulis Fase A",
+              "atp": "Menggunakan tanda koma pada perincian, mengucapkan 4 kata ajaib, dan menentukan antonim.",
+              "halaman": "Bab 5",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "judul": "Bijak Memakai Uang",
+          "ikon": "compass",
+          "ringkasan": "Membedakan kebutuhan dan keinginan, cara hemat menabung, dan membaca pantun anak sederhana.",
+          "bukuJudul": "Bahasa Indonesia: Keluargaku Unik SD Kelas II",
+          "bukuPenulis": "Widjati Hartiningtyas & Eni Priyanti",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 6",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bindo-6-1",
+              "no": 1,
+              "judul": "Kebutuhan, Keinginan, Menabung, dan Pantun",
+              "file": "bindo/bab-6/sub-1.json",
+              "cp": "Elemen Membaca & Berbicara Fase A",
+              "atp": "Membedakan kebutuhan dan keinginan, mengenal uang rupiah, dan ciri pantun sederhana.",
+              "halaman": "Bab 6",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "Sayang Lingkungan",
+          "ikon": "book",
+          "ringkasan": "Cara menghemat air, mengelola sampah plastik, dan menulis kalimat imbauan sederhana.",
+          "bukuJudul": "Bahasa Indonesia: Keluargaku Unik SD Kelas II",
+          "bukuPenulis": "Widjati Hartiningtyas & Eni Priyanti",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 7",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bindo-7-1",
+              "no": 1,
+              "judul": "Hemat Air dan Pengelolaan Sampah",
+              "file": "bindo/bab-7/sub-1.json",
+              "cp": "Elemen Membaca & Menulis Fase A",
+              "atp": "Menjelaskan cara menghemat air bersih dan mendaur ulang sampah botol plastik.",
+              "halaman": "Bab 7",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "judul": "Hobi yang Jadi Prestasi",
+          "ikon": "star",
+          "ringkasan": "Mengenal hobi positif, cerita rakyat sederhana, serta penggunaan kata sambung 'dan' serta 'tetapi'.",
+          "bukuJudul": "Bahasa Indonesia: Keluargaku Unik SD Kelas II",
+          "bukuPenulis": "Widjati Hartiningtyas & Eni Priyanti",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Bab 8",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bindo-8-1",
+              "no": 1,
+              "judul": "Kegemaran, Cerita Rakyat, dan Kata Sambung",
+              "file": "bindo/bab-8/sub-1.json",
+              "cp": "Elemen Membaca & Berbicara Fase A",
+              "atp": "Menggunakan kata sambung 'dan' serta 'tetapi' dengan tepat dalam kalimat sederhana.",
+              "halaman": "Bab 8",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematika",
+      "nama": "Matematika",
+      "namaSingkat": "Matematika",
+      "ikon": "ruler",
+      "warna": "#6d28d9",
+      "deskripsi": "Pecahan 1/2 & 1/4, pengukuran berat & jam, membilang sampai 100, serta berbagai diagram.",
+      "cpUtama": "Peserta didik mengenal pecahan, berat dan waktu, nilai tempat bilangan sampai 100, serta diagram turus dan gambar.",
+      "bukuUtama": "Matematika untuk SD/MI Kelas II (Dara Retno Wulan & Rasfaniwaty, 2022)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 5,
+          "judul": "Pecahan",
+          "ikon": "scale",
+          "ringkasan": "Mengenal pecahan setengah (1/2) dan seperempat (1/4) dari benda utuh dan kumpulan benda.",
+          "bukuJudul": "Matematika SD/MI Kelas II",
+          "bukuPenulis": "Dara Retno Wulan & Rasfaniwaty",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2022,
+          "halaman": "Bab 5",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "matematika-5-1",
+              "no": 1,
+              "judul": "Setengah (1/2) dan Seperempat (1/4)",
+              "file": "matematika/bab-5/sub-1.json",
+              "cp": "Elemen Bilangan Fase A",
+              "atp": "Menentukan pecahan setengah (1/2) dan seperempat (1/4) dari benda utuh dan kumpulan benda.",
+              "halaman": "Bab 5",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "judul": "Pengukuran (Berat dan Waktu)",
+          "ikon": "triangle",
+          "ringkasan": "Membandingkan berat benda dan membaca jam tepat serta setengah jam.",
+          "bukuJudul": "Matematika SD/MI Kelas II",
+          "bukuPenulis": "Dara Retno Wulan & Rasfaniwaty",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2022,
+          "halaman": "Bab 6",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "matematika-6-1",
+              "no": 1,
+              "judul": "Berat Benda dan Membaca Jam",
+              "file": "matematika/bab-6/sub-1.json",
+              "cp": "Elemen Pengukuran Fase A",
+              "atp": "Membandingkan berat benda dan membaca waktu pada jam analog.",
+              "halaman": "Bab 6",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "Ayo Membilang Sampai dengan 100",
+          "ikon": "table",
+          "ringkasan": "Nilai tempat puluhan & satuan, serta membandingkan bilangan sampai 100.",
+          "bukuJudul": "Matematika SD/MI Kelas II",
+          "bukuPenulis": "Dara Retno Wulan & Rasfaniwaty",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2022,
+          "halaman": "Bab 7",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "matematika-7-1",
+              "no": 1,
+              "judul": "Puluhan, Satuan, dan Membandingkan Bilangan 1–100",
+              "file": "matematika/bab-7/sub-1.json",
+              "cp": "Elemen Bilangan Fase A",
+              "atp": "Menentukan nilai tempat puluhan dan satuan, serta membandingkan bilangan sampai 100.",
+              "halaman": "Bab 7",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "judul": "Berbagai Diagram",
+          "ikon": "globe",
+          "ringkasan": "Membaca dan menyajikan data sederhana menggunakan diagram turus dan diagram gambar.",
+          "bukuJudul": "Matematika SD/MI Kelas II",
+          "bukuPenulis": "Dara Retno Wulan & Rasfaniwaty",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2022,
+          "halaman": "Bab 8",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "matematika-8-1",
+              "no": 1,
+              "judul": "Diagram Turus dan Diagram Gambar",
+              "file": "matematika/bab-8/sub-1.json",
+              "cp": "Elemen Analisis Data & Peluang Fase A",
+              "atp": "Membaca dan menyajikan data sederhana dengan diagram turus dan diagram gambar.",
+              "halaman": "Bab 8",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pjok",
+      "nama": "PJOK (Olahraga & Kesehatan)",
+      "namaSingkat": "PJOK",
+      "ikon": "heart",
+      "warna": "#ea580c",
+      "deskripsi": "Gerak berirama, pengenalan air, kebugaran jasmani, dan pola hidup sehat.",
+      "cpUtama": "Peserta didik mempraktikkan gerak berirama, pengenalan air, latihan kebugaran, dan menjaga kebersihan.",
+      "bukuUtama": "Buku Panduan Guru PJOK untuk SD Kelas II (Muhajir & Agus Gunawan, 2021)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 5,
+          "judul": "Aktivitas Gerak Berirama",
+          "ikon": "music",
+          "ringkasan": "Rangkaian gerak lokomotor dan nonlokomotor mengikuti irama musik atau ketukan.",
+          "bukuJudul": "Buku Panduan Guru PJOK SD Kelas II",
+          "bukuPenulis": "Muhajir & Agus Gunawan",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 5",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pjok-5-1",
+              "no": 1,
+              "judul": "Langkah Kaki dan Ayunan Lengan Berirama",
+              "file": "pjok/bab-5/sub-1.json",
+              "cp": "Elemen Keterampilan Gerak Fase A",
+              "atp": "Mempraktikkan gerak langkah kaki dan ayunan lengan secara berirama.",
+              "halaman": "Unit 5",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "judul": "Aktivitas Pengenalan Air",
+          "ikon": "run",
+          "ringkasan": "Pengenalan lingkungan air yang aman serta latihan dasar di kolam renang.",
+          "bukuJudul": "Buku Panduan Guru PJOK SD Kelas II",
+          "bukuPenulis": "Muhajir & Agus Gunawan",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 6",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pjok-6-1",
+              "no": 1,
+              "judul": "Berjalan dan Bernapas di Air",
+              "file": "pjok/bab-6/sub-1.json",
+              "cp": "Elemen Keterampilan Air Fase A",
+              "atp": "Menjelaskan cara masuk ke air, berjalan di air, dan bernapas dengan aman.",
+              "halaman": "Unit 6",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "Aktivitas Kebugaran untuk Kesehatan",
+          "ikon": "shield",
+          "ringkasan": "Latihan kekuatan otot, kelenturan, dan keseimbangan tubuh.",
+          "bukuJudul": "Buku Panduan Guru PJOK SD Kelas II",
+          "bukuPenulis": "Muhajir & Agus Gunawan",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 7",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pjok-7-1",
+              "no": 1,
+              "judul": "Latihan Kekuatan, Kelenturan, dan Keseimbangan",
+              "file": "pjok/bab-7/sub-1.json",
+              "cp": "Elemen Kebugaran Jasmani Fase A",
+              "atp": "Mempraktikkan bentuk latihan kebugaran jasmani sederhana terkait kesehatan.",
+              "halaman": "Unit 7",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "judul": "Pola Perilaku Hidup Sehat",
+          "ikon": "book",
+          "ringkasan": "Mengenal makanan bergizi seimbang dan cara menjaga kebersihan diri dan lingkungan.",
+          "bukuJudul": "Buku Panduan Guru PJOK SD Kelas II",
+          "bukuPenulis": "Muhajir & Agus Gunawan",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 8",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "pjok-8-1",
+              "no": 1,
+              "judul": "Makanan Sehat dan Kebersihan Lingkungan",
+              "file": "pjok/bab-8/sub-1.json",
+              "cp": "Elemen Kesehatan Fase A",
+              "atp": "Menjelaskan makanan sehat bergizi seimbang dan cara menjaga kebersihan lingkungan.",
+              "halaman": "Unit 8",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seni",
+      "nama": "Seni dan Budaya (Rupa & Musik)",
+      "namaSingkat": "Seni Budaya",
+      "ikon": "palette",
+      "warna": "#be185d",
+      "deskripsi": "Menggambar pemandangan dan potret, menggambar pola, kolase bercerita, serta bermain musik dan ansambel.",
+      "cpUtama": "Peserta didik mengenal garis pijak, pola berulang, karya kolase bercerita, serta bernyanyi dan bermain ansambel ritmis.",
+      "bukuUtama": "Buku Panduan Guru Seni Rupa & Seni Musik untuk SD Kelas II (Kemendikbudristek, 2021)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 4,
+          "judul": "Menggambar Pemandangan dan Potret",
+          "ikon": "brush",
+          "ringkasan": "Mengenal garis pijak (baseline), arah kertas lanskap dan potret, serta eksplorasi warna primer dan sekunder.",
+          "bukuJudul": "Buku Panduan Guru Seni Rupa SD Kelas II",
+          "bukuPenulis": "Rizki Raindriati & Della Naradika",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 4 Seni Rupa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "seni-4-1",
+              "no": 1,
+              "judul": "Garis Pijak, Pemandangan, Potret & Warna",
+              "file": "seni/bab-4/sub-1.json",
+              "cp": "Elemen Mengalami & Menciptakan Seni Rupa Fase A",
+              "atp": "Menggunakan garis pijak, membedakan orientasi lanskap dan potret, serta mencampur warna primer menjadi sekunder.",
+              "halaman": "Unit 4 Seni Rupa",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "judul": "Menggambar Pola dan Motif",
+          "ikon": "palette",
+          "ringkasan": "Mengamati pola berulang a-b-a-b, pola simetris, serta motif batik dan tenun Nusantara.",
+          "bukuJudul": "Buku Panduan Guru Seni Rupa SD Kelas II",
+          "bukuPenulis": "Rizki Raindriati & Della Naradika",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 5 Seni Rupa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "seni-5-1",
+              "no": 1,
+              "judul": "Pola Berulang, Simetris & Motif Nusantara",
+              "file": "seni/bab-5/sub-1.json",
+              "cp": "Elemen Mengalami & Menciptakan Seni Rupa Fase A",
+              "atp": "Mengenali susunan pola berulang teratur, pola simetris, dan inspirasi motif kain daerah sekitar.",
+              "halaman": "Unit 5 Seni Rupa",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "judul": "Menggunting dan Menempel Kolase",
+          "ikon": "star",
+          "ringkasan": "Membuat karya seni rupa dua dimensi dengan teknik potong dan tempel (kolase bercerita) secara aman.",
+          "bukuJudul": "Buku Panduan Guru Seni Rupa SD Kelas II",
+          "bukuPenulis": "Rizki Raindriati & Della Naradika",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 6–7 Seni Rupa",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "seni-6-1",
+              "no": 1,
+              "judul": "Teknik Gunting Tempel dan Kolase Bercerita",
+              "file": "seni/bab-6/sub-1.json",
+              "cp": "Elemen Menciptakan & Berpikir Artistik Fase A",
+              "atp": "Membuat karya kolase bercerita dari kertas warna, daun kering, atau bahan alam menggunakan alat potong dengan aman.",
+              "halaman": "Unit 6–7 Seni Rupa",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "Bermain Musik dan Ansambel",
+          "ikon": "music",
+          "ringkasan": "Mengenal ritme, pola irama, menyanyikan lagu daerah/anak, dan memainkan alat musik ritmis secara ansambel.",
+          "bukuJudul": "Buku Panduan Guru Seni Musik SD Kelas II",
+          "bukuPenulis": "Aton Rustandi Mulyana & Ayuthia Mayang Sari",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 3–4 Seni Musik",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "seni-7-1",
+              "no": 1,
+              "judul": "Lagu Nusantara dan Ansambel Alat Musik Ritmis",
+              "file": "seni/bab-7/sub-1.json",
+              "cp": "Elemen Seni Musik Fase A",
+              "atp": "Membedakan alat musik ritmis dan melodis serta bermain musik ansambel sejenis maupun gabungan.",
+              "halaman": "Unit 3–4 Seni Musik",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bing",
+      "nama": "Bahasa Inggris (Opsional)",
+      "namaSingkat": "B. Inggris",
+      "ikon": "chat",
+      "warna": "#0f766e",
+      "opsional": true,
+      "deskripsi": "Mengenal keluarga, hewan, bagian tubuh hewan, serta makanan dan minuman kesukaan.",
+      "cpUtama": "Students identify family members, animals, physical descriptions, and favorite foods.",
+      "bukuUtama": "My Next Words Grade 2 – Student's Book (EYLC Team, Kemendikbudristek, 2021)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 6,
+          "judul": "It Is My Family",
+          "ikon": "school",
+          "ringkasan": "Kosakata anggota keluarga inti & besar serta penggunaan 'He is' dan 'She is'.",
+          "bukuJudul": "My Next Words Grade 2",
+          "bukuPenulis": "EYLC Team",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 6",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-6-1",
+              "no": 1,
+              "judul": "My Family (Anggota Keluarga)",
+              "file": "bing/bab-6/sub-1.json",
+              "cp": "Elemen Menyimak-Berbicara Fase A",
+              "atp": "Menyebutkan nama anggota keluarga dalam Bahasa Inggris dan memakai He/She.",
+              "halaman": "Unit 6",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "She Is My Sister",
+          "ikon": "book",
+          "ringkasan": "Mendeskripsikan anggota keluarga dan ciri fisik sederhana (tall, short, big, small).",
+          "bukuJudul": "My Next Words Grade 2",
+          "bukuPenulis": "EYLC Team",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 7",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-7-1",
+              "no": 1,
+              "judul": "Describing Family Members",
+              "file": "bing/bab-7/sub-1.json",
+              "cp": "Elemen Membaca Fase A",
+              "atp": "Menggunakan kata sifat sederhana untuk mendeskripsikan ciri fisik anggota keluarga.",
+              "halaman": "Unit 7",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "judul": "The Elephant Is Big",
+          "ikon": "star",
+          "ringkasan": "Mengenal nama hewan, ukuran, dan sifatnya (big, small, tall, short, strong).",
+          "bukuJudul": "My Next Words Grade 2",
+          "bukuPenulis": "EYLC Team",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 8",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-8-1",
+              "no": 1,
+              "judul": "Animals and Their Sizes",
+              "file": "bing/bab-8/sub-1.json",
+              "cp": "Elemen Menyimak-Berbicara Fase A",
+              "atp": "Menyebutkan nama hewan dan mendeskripsikan ukuran tubuhnya dalam Bahasa Inggris.",
+              "halaman": "Unit 8",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "judul": "The Giraffe Is Tall",
+          "ikon": "globe",
+          "ringkasan": "Melanjutkan deskripsi hewan dan bagian tubuh hewan (long neck, four legs, tail).",
+          "bukuJudul": "My Next Words Grade 2",
+          "bukuPenulis": "EYLC Team",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 9",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-9-1",
+              "no": 1,
+              "judul": "Animal Body Parts",
+              "file": "bing/bab-9/sub-1.json",
+              "cp": "Elemen Membaca Fase A",
+              "atp": "Menyebutkan bagian tubuh hewan dan mendeskripsikannya secara sederhana.",
+              "halaman": "Unit 9",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "judul": "Yummy Fried Chicken",
+          "ikon": "school",
+          "ringkasan": "Mempelajari kosakata makanan dan minuman kesukaan (eat, drink, fried chicken, milk, water).",
+          "bukuJudul": "My Next Words Grade 2",
+          "bukuPenulis": "EYLC Team",
+          "bukuPenerbit": "Kemendikbudristek",
+          "bukuTahun": 2021,
+          "halaman": "Unit 10",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bing-10-1",
+              "no": 1,
+              "judul": "Favorite Food and Drink",
+              "file": "bing/bab-10/sub-1.json",
+              "cp": "Elemen Berbicara Fase A",
+              "atp": "Menyebutkan makanan dan minuman kesukaan menggunakan ekspresi 'I like...'.",
+              "halaman": "Unit 10",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bjawa",
+      "nama": "Bahasa Jawa (Muatan Lokal Jatim)",
+      "namaSingkat": "B. Jawa",
+      "ikon": "wayang",
+      "warna": "#92400e",
+      "muatanLokal": true,
+      "deskripsi": "Urip resik, basa sopan, benda alam (banyu, bumi, srengenge), lan karang kitri (tanduran).",
+      "cpUtama": "Peserta didik mengenal kosakata sopan, teks tentang kebersihan, benda alam, dan tumbuhan sekitar.",
+      "bukuUtama": "Tantri Basa Kelas 2 SD/MI (Rujukan Mulok Jatim / Pergub Jatim No. 19 Tahun 2014)",
+      "verifikasi": false,
+      "bab": [
+        {
+          "no": 5,
+          "judul": "Urip Resik lan Sehat",
+          "ikon": "music",
+          "ringkasan": "Ngenal tembung resik-resik, basa sopan marang wong tuwa, lan tembang dolanan.",
+          "bukuJudul": "Tantri Basa Kelas 2 SD/MI",
+          "bukuPenulis": "Tim Dinas Pendidikan Provinsi Jawa Timur",
+          "bukuPenerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+          "bukuTahun": 2016,
+          "halaman": "Wulangan 5",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bjawa-5-1",
+              "no": 1,
+              "judul": "Njaga Karesikan, Basa Sopan, lan Tembang Dolanan",
+              "file": "bjawa/bab-5/sub-1.json",
+              "cp": "CP Mulok Bahasa Jawa Fase A",
+              "atp": "Menyebutkan kosakata kebersihan, contoh ucapan sopan basa krama, dan tembang dolanan.",
+              "halaman": "Wulangan 5",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "judul": "Banyu, Bumi lan Srengenge",
+          "ikon": "book",
+          "ringkasan": "Mengenal benda-benda alam (air, bumi, matahari) serta kegunaannya bagi kehidupan.",
+          "bukuJudul": "Tantri Basa Kelas 2 SD/MI",
+          "bukuPenulis": "Tim Dinas Pendidikan Provinsi Jawa Timur",
+          "bukuPenerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+          "bukuTahun": 2016,
+          "halaman": "Wulangan 6",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bjawa-6-1",
+              "no": 1,
+              "judul": "Benda Alam Banyu, Bumi lan Srengenge",
+              "file": "bjawa/bab-6/sub-1.json",
+              "cp": "CP Mulok Bahasa Jawa Fase A",
+              "atp": "Menjelaskan kegunaan air, bumi, dan sinar matahari dalam Bahasa Jawa sederhana.",
+              "halaman": "Wulangan 6",
+              "verifikasi": false
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "judul": "Karang Kitri",
+          "ikon": "star",
+          "ringkasan": "Mengenal berbagai jenis tanaman dan buah-buahan di pekarangan rumah.",
+          "bukuJudul": "Tantri Basa Kelas 2 SD/MI",
+          "bukuPenulis": "Tim Dinas Pendidikan Provinsi Jawa Timur",
+          "bukuPenerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+          "bukuTahun": 2016,
+          "halaman": "Wulangan 7",
+          "verifikasi": false,
+          "subBab": [
+            {
+              "id": "bjawa-7-1",
+              "no": 1,
+              "judul": "Tanduran ing Karang Kitri",
+              "file": "bjawa/bab-7/sub-1.json",
+              "cp": "CP Mulok Bahasa Jawa Fase A",
+              "atp": "Menyebutkan nama-nama tanaman dan buah di pekarangan rumah (karang kitri).",
+              "halaman": "Wulangan 7",
+              "verifikasi": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

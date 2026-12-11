@@ -1,0 +1,530 @@
+{
+  "id": "bjawa-5-1",
+  "mapelId": "bjawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 5,
+  "babJudul": "Urip Resik lan Sehat",
+  "subBabNo": 1,
+  "subBabJudul": "Njaga Karesikan, Cathetan Padinan, lan Basa Sopan",
+  "verifikasi": true,
+  "cp": [
+    "CP Muatan Lokal Bahasa Jawa Fase A (Pergub Jatim No. 19 Tahun 2014)"
+  ],
+  "atp": [
+    "Memahami isi teks buku harian (cathetan padinan) sederhana tentang hidup bersih dan sehat.",
+    "Mengenal kosakata kebersihan dan kesehatan dalam Bahasa Jawa (resik, reged, nyaponi, sulak, pawuhan).",
+    "Membedakan penggunaan Basa Ngoko (untuk sebaya) lan Basa Krama/sopan (untuk orang tua lan guru)."
+  ],
+  "modulPorong": "Disusun sesuai Tantri Basa Jawa Timur Kelas 2 Wulangan 5, ATP Sidoarjo, lan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 2 SD/MI",
+      "penulis": "Tim Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 5 (Hal. 79–100)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Cathetan Padinan",
+      "arti": "Buku harian utawa tulisan pengalaman sing ditulis saben dina kanthi urut wektune.",
+      "contohKalimat": "Bima nulis cathetan padinan babagan kerja bakti ngresiki latar omah."
+    },
+    {
+      "istilah": "Karesikan & Reged",
+      "arti": "Karesikan tegese kebersihan (resik = bersih); reged tegese kotor.",
+      "contohKalimat": "Latar sing reged kudu disaponi supaya dadi resik lan sehat."
+    },
+    {
+      "istilah": "Pawuhan / Wadhah Larahan",
+      "arti": "Tempat pembuangan sampah (larahan = sampah).",
+      "contohKalimat": "Godhong garing lan larahan dilebokake ing pawuhan utawa tong sampah."
+    },
+    {
+      "istilah": "Basa Ngoko & Basa Krama",
+      "arti": "Basa Ngoko kanggo kanca sakpantaran; Basa Krama (alus) kanggo matur marang wong tuwa lan guru.",
+      "contohKalimat": "Yen matur marang Ibu Guru kudu nganggo basa krama sing sopan."
+    },
+    {
+      "istilah": "Sulak / Kemoceng & Cikrak",
+      "arti": "Sulak kanggo ngresiki bledug ing meja; cikrak (serok) kanggo njupuk sampah sing wis disapu.",
+      "contohKalimat": "Siti njupuk larahan nganggo cikrak sawise nyaponi kelas."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa wae piranti resik-resik sing ana ing kelasmu lan omahmu?",
+    "Kepriye carane matur nganggo basa Jawa sing sopan yen arep nyuwun pirsa marang Ibu utawa Pak Guru?"
+  ],
+  "pengertian": "Wulangan 5 Tantri Basa ngajari urip resik lan sehat ing omah sarta sekolah, nulis cathetan padinan (buku harian), ngenal piranti karesikan, lan nggunakake unggah-ungguh basa Jawa (Ngoko kanggo kanca, Krama kanggo wong tuwa lan guru).",
+  "contohNyata": [
+    "Saben dina Minggu ing Porong, Rini lan kulawarga kerja bakti: Rini nyaponi latar nganggo sapu sada, Bapak ngresiki kalen.",
+    "Ing cathetan padinane, Bima nyathet tanggal, dina, lan kedadeyan seneng kerja bakti bareng kanca.",
+    "Yen matur marang Bapak: \"Pak, kula nyuwun pangapunten\" (basa krama), ora \"Pak, aku njaluk ngapura\".",
+    "Kamar turu ditata resik lan kasur diresiki nganggo sulak supaya ora akeh lemut lan bledug."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Cathetan Padinan (Buku Harian) lan Piranti Karesikan"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Cathetan padinan yaiku cathetan kedadeyan penting saben dina kang ana dinane, tanggale, lan crita cekak. Tuladha isine bab urip resik lan sehat: tangi turu nata bantal, adus nganggo sabun, sikatan untu, nyaponi kelas, lan ora mbuwang larahan sembarangan."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kosakata Piranti Karesikan lan Unggah-Ungguh Basa Jawa",
+      "header": [
+        "Tembung Ngoko / Barang",
+        "Basa Krama Alus",
+        "Tegese (Bahasa Indonesia)"
+      ],
+      "rows": [
+        [
+          "Sapu duk / sapu sada",
+          "Sapu",
+          "Sapu ijuk lantai / sapu lidi halaman"
+        ],
+        [
+          "Cikrak / Sulak",
+          "Cikrak / Sulak",
+          "Serok sampah / kemoceng pembersih debu"
+        ],
+        [
+          "Mangan / Ngombe",
+          "Nedha (kula) / Dhahar (tiyang sepuh) | Ngunjuk",
+          "Makan / Minum"
+        ],
+        [
+          "Turu / Adus",
+          "Tilem (kula) / Sare (tiyang sepuh) | Siram",
+          "Tidur / Mandi"
+        ],
+        [
+          "Lunga / Teka",
+          "Kesah (kula) / Tindak (tiyang sepuh) | Rawuh",
+          "Pergi / Datang"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tuladha Cathetan Padinan Urip Resik"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Contoh Cathetan Padinane Siti (Minggu, 12 Mei)",
+      "isi": "\"Dina Minggu esuk aku tangi jam lima. Sabubare salat Subuh lan nata paturon, aku mbantu Ibu nyaponi teras nganggo sapu duk. Adhikku nglumpukake godhong garing nganggo cikrak banjur dibuwang ing pawuhan. Latar omah dadi resik, asri, lan nyenengake.\""
+    }
+  ],
+  "hafalkan": [
+    "Cathetan padinan yaiku buku harian kanggo nyathet kedadeyan penting saben dina (ana dina, tanggal, lan critane).",
+    "Piranti resik-resik: sapu duk (lantai), sapu sada (latar), cikrak (serok), sulak (kemoceng), lan pel.",
+    "Tegese tembung: resik = bersih, reged = kotor, larahan = sampah, pawuhan = tempat sampah.",
+    "Basa Ngoko dienggo pacelathon karo kanca sakpantaran; Basa Krama dienggo matur marang wong tuwa lan guru.",
+    "Tuladha krama: Bapak tindak (pergi), Ibu dhahar (makan), Simbah sare (tidur), kula nyuwun pamit."
+  ],
+  "tahukahKamu": "Ing Jawa Timur, unggah-ungguh basa Jawa nglatih bocah kelas 2 supaya andhap asor (rendah hati) lan ngajeni marang wong sing luwih tuwa liwat tembung sing alus!",
+  "rangkuman": [
+    "Urip resik lan sehat njaga awake dhewe saka penyakit lan nggawe lingkungan omah sarta sekolah nyaman.",
+    "Cathetan padinan kudu ditulis kanthi urut dina, tanggal, lan basa sing cetha.",
+    "Nggunakake Basa Krama marang wong tuwa lan guru nuduhake tata krama luhur."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bjawa_karang_kitri_1796984352785.jpg",
+      "caption": "Suasana pekarangan karang kitri ing Jawa Timur sing resik, asri, lan akeh tanduran woh-wohan.",
+      "alt": "Ilustrasi pekarangan rumah Jawa asri berisi tanaman karang kitri dan anak menyapu halaman",
+      "prompt": "Clean flat vector illustration on pure white background of an Indonesian Javanese tidy yard with banana, mango trees, medicinal plants, and child sweeping cleanly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjawa-5-1-pg-1",
+      "indikator": "Menyebutkan arti cathetan padinan",
+      "soal": "Tulisan pengalaman utawa kedadeyan penting sing dicathet saben dina kanthi ana dina lan tanggale ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "cathetan padinan (buku harian)",
+        "B": "tembang dolanan",
+        "C": "layang ulem",
+        "D": "dongeng kewan"
+      },
+      "kunci": "A",
+      "pembahasan": "Cathetan padinan iku tegese buku harian sing nyathet kegiatan saben dina.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-2",
+      "indikator": "Mengetahui arti tembung reged",
+      "soal": "Lawan tembunge \"resik\" ing Basa Jawa kanggo nuduhake panggonan sing akeh bledug lan larahan yaiku ....",
+      "pilihan": {
+        "A": "asri",
+        "B": "reged",
+        "C": "apik",
+        "D": "padhang"
+      },
+      "kunci": "B",
+      "pembahasan": "Resik tegese bersih, dene reged tegese kotor.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-3",
+      "indikator": "Mengetahui arti tembung larahan",
+      "soal": "Tembung Basa Jawa \"larahan\" yen diartekake ing Basa Indonesia tegese ....",
+      "pilihan": {
+        "A": "kembang",
+        "B": "tanduran",
+        "C": "sampah",
+        "D": "banyu bening"
+      },
+      "kunci": "C",
+      "pembahasan": "Larahan (utawa uwuh) tegese sampah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-4",
+      "indikator": "Menentukan piranti nyaponi latar lemah",
+      "soal": "Kanggo nyaponi godhong garing ing latar lemah utawa pekarangan, piranti sing paling pas dienggo yaiku ....",
+      "pilihan": {
+        "A": "sulak wulu",
+        "B": "kain lap meja",
+        "C": "ember cat",
+        "D": "sapu sada (sapu lidi)"
+      },
+      "kunci": "D",
+      "pembahasan": "Sapu sada (sapu lidi) kuwat kanggo nyaponi latar pekarangan sing akeh godhong lan krikil.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-5",
+      "indikator": "Menentukan piranti ngresiki bledug ing meja/kaca",
+      "soal": "Piranti karesikan sing digawe saka wulu utawa tali alus kanggo ngresiki bledug ing meja lan cendhela diarani ....",
+      "pilihan": {
+        "A": "sulak (kemoceng)",
+        "B": "cikrak",
+        "C": "pacul",
+        "D": "arit"
+      },
+      "kunci": "A",
+      "pembahasan": "Sulak digunakake kanggo ngresiki bledug ing meja, lemari, lan kaca.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-6",
+      "indikator": "Menentukan kegunaan Basa Krama",
+      "soal": "Nalika matur utawa takon marang Ibu Guru lan wong tuwa, becike kita nganggo basa ....",
+      "pilihan": {
+        "A": "basa kasar",
+        "B": "basa krama sing alus lan sopan",
+        "C": "basa ngoko lugu",
+        "D": "basa guyon bengok-bengok"
+      },
+      "kunci": "B",
+      "pembahasan": "Basa Krama kanggo ngajeni wong sing luwih tuwa kayata bapak, ibu, simbah, lan guru.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-7",
+      "indikator": "Menentukan krama alus tembung turu kanggo wong tuwa",
+      "soal": "\"Simbah lagi turu ing kamar.\" Yen diowahi nganggo Basa Krama Alus sing bener kanggo Simbah yaiku: Simbah nembe ....",
+      "pilihan": {
+        "A": "dhahar",
+        "B": "tindak",
+        "C": "sare",
+        "D": "rawuh"
+      },
+      "kunci": "C",
+      "pembahasan": "Basa Krama Alus (Inggil) kanggo turu yaiku \"sare\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-8",
+      "indikator": "Menentukan krama alus tembung mangan kanggo Bapak",
+      "soal": "\"Bapak lagi mangan soto.\" Tembung \"mangan\" kanggo Bapak yen dikramakake dadi ....",
+      "pilihan": {
+        "A": "ngunjuk",
+        "B": "tilem",
+        "C": "mlampah",
+        "D": "dhahar"
+      },
+      "kunci": "D",
+      "pembahasan": "Dhahar iku tembung krama inggil kanggo wong tuwa/guru kang tegese makan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-5-1-pg-9",
+      "indikator": "Menentukan fungsi cikrak",
+      "soal": "Sawise larahan diklumpukake nganggo sapu, piranti kanggo njupuk larahan lan dibuwang menyang pawuhan yaiku ....",
+      "pilihan": {
+        "A": "cikrak (serok sampah)",
+        "B": "timba sumur",
+        "C": "gayung adus",
+        "D": "panci masak"
+      },
+      "kunci": "A",
+      "pembahasan": "Cikrak digunakake kanggo nyerok sampah banjur dibuwang ing pawuhan/tong sampah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-10",
+      "indikator": "Memilih tembung krama sing bener kanggo awake dhewe (turu)",
+      "soal": "Ing unggah-ungguh basa, tembung \"sare\" mung kanggo wong tuwa/liyan, dene yen awake dhewe matur marang Ibu arep turu, tembung krama sing tepat yaiku ....",
+      "pilihan": {
+        "A": "\"Bu, kula badhe sare.\"",
+        "B": "\"Bu, kula badhe tilem.\"",
+        "C": "\"Bu, kula badhe dhahar.\"",
+        "D": "\"Bu, kula badhe tindak.\""
+      },
+      "kunci": "B",
+      "pembahasan": "Kanggo awake dhewe ora oleh nganggo krama inggil \"sare\", nanging krama lugu \"tilem\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-11",
+      "indikator": "Menentukan arti tembung tindak lan rawuh",
+      "soal": "Ibu guru badhe tindak menyang sekolah, lan sesuk esuk Pak Lurah bakal rawuh. Tembung \"tindak\" lan \"rawuh\" tegese ....",
+      "pilihan": {
+        "A": "turu lan tangi",
+        "B": "mangan lan ngombe",
+        "C": "pergi (lunga) lan datang (teka)",
+        "D": "lungguh lan ngadeg"
+      },
+      "kunci": "C",
+      "pembahasan": "Tindak tegese pergi (lunga), dene rawuh tegese datang (teka).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-12",
+      "indikator": "Memahami isi cathetan padinan kesehatan",
+      "soal": "Unsur penting sing kudu tansah ditulis ing dhuwure cathetan padinan yaiku ....",
+      "pilihan": {
+        "A": "rega buku harian",
+        "B": "jenenge kanca sak sekolah kabeh",
+        "C": "alamat pasar kabupaten",
+        "D": "dina lan tanggal kedadeyan"
+      },
+      "kunci": "D",
+      "pembahasan": "Cathetan padinan mesthi nyantumake dina lan tanggal supaya urut wektune.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-13",
+      "indikator": "Menentukan krama alus tembung ngombe kanggo Ibu",
+      "soal": "\"Ibu nembe ... teh anget ing teras.\" Tembung krama alus kanggo ngombe sing trep yaiku ....",
+      "pilihan": {
+        "A": "ngunjuk",
+        "B": "nedha",
+        "C": "mriksani",
+        "D": "mundhut"
+      },
+      "kunci": "A",
+      "pembahasan": "Ngunjuk iku tembung krama inggil tegese minum (ngombe).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-14",
+      "indikator": "Menentukan kebiasaan njaga karesikan awak",
+      "soal": "Supaya kuku tangan ora reged lan ora nyimpen kuman penyakit, becike kuku rutin ....",
+      "pilihan": {
+        "A": "diwenehi lem",
+        "B": "dikethok (dipotong) saben seminggu sepisan",
+        "C": "diumbar dawa nganti patah",
+        "D": "dicoret nganggo mangsi"
+      },
+      "kunci": "B",
+      "pembahasan": "Ngethok kuku kanthi rutin njaga tangan resik lan sehat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-15",
+      "indikator": "Menentukan krama alus kanggo adus",
+      "soal": "Bapak durung mangkat kerja amarga Bapak isih adus. Basa krama alus kanggo tembung \"adus\" yaiku ....",
+      "pilihan": {
+        "A": "mireng",
+        "B": "lenggah",
+        "C": "siram",
+        "D": "kondur"
+      },
+      "kunci": "C",
+      "pembahasan": "Siram iku basa krama inggil kanggo wong tuwa tegese mandi (adus).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-16",
+      "indikator": "Menentukan ukara ajakan urip resik ing basa Jawa",
+      "soal": "Ukara ajakan njaga karesikan kelas sing paling apik yaiku ....",
+      "pilihan": {
+        "A": "Aja nyaponi kelas ben kelas reged!",
+        "B": "Kapan bocah kelas loro mulih sekolah?",
+        "C": "Sapu duk iku regane murah banget.",
+        "D": "Ayo padha kerja bakti ngresiki kelas supaya sehat lan kepenak sinau!"
+      },
+      "kunci": "D",
+      "pembahasan": "Ukara nganggo tembung \"Ayo\" ngajak kanca-kanca njaga karesikan bebarengan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-5-1-pg-17",
+      "indikator": "Memperbaiki kesalahan unggah-ungguh basa marang guru",
+      "soal": "Raka matur marang Bu Guru: \"Bu, aku arep njupuk buku ing meja.\" Ukara iku kurang sopan. Ukara basa krama sing luwih bener lan sopan yaiku ....",
+      "pilihan": {
+        "A": "\"Bu, nyuwun sewu, kula badhe mendhet buku ing meja.\"",
+        "B": "\"Bu, sampeyan tak jupukne buku.\"",
+        "C": "\"Bu, kula badhe sare ing meja.\"",
+        "D": "\"Bu, kowe mengko ngunjuk ya.\""
+      },
+      "kunci": "A",
+      "pembahasan": "Nganggo \"nyuwun sewu\", \"kula\" (aku), lan \"badhe mendhet\" (akan mengambil) luwih santun kanggo guru.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-5-1-pg-18",
+      "indikator": "Menganalisis kalimat cathetan padinan urut wektu",
+      "soal": "Urutan kegiatan esuk ing cathetan padinan sing runtut yaiku: (1) Sarapan bebarengan kulawarga, (2) Tangi turu jam 05.00 lan nata paturon, (3) Mangkat sekolah pamit wong tuwa, (4) Adus resik lan nganggo seragam rapi. Urutan sing trep yaiku ....",
+      "pilihan": {
+        "A": "(1) - (2) - (3) - (4)",
+        "B": "(2) - (4) - (1) - (3)",
+        "C": "(4) - (2) - (1) - (3)",
+        "D": "(2) - (1) - (4) - (3)"
+      },
+      "kunci": "B",
+      "pembahasan": "Tangi & nata paturon (2) -> adus & seragam (4) -> sarapan (1) -> pamit mangkat sekolah (3).",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-5-1-pg-19",
+      "indikator": "Membedakan krama kanggo awake dhewe vs wong tuwa (makan)",
+      "soal": "Pilih ukara sing unggah-ungguh basane paling BENER miturut aturan Basa Jawa!",
+      "pilihan": {
+        "A": "Kula nembe dhahar, Bapak nembe nedha.",
+        "B": "Kula nembe sare, Ibu nembe tilem.",
+        "C": "Bapak nembe dhahar soto, dene kula nembe nedha roti.",
+        "D": "Bapak nembe nedha, kula nembe tindak kantor."
+      },
+      "kunci": "C",
+      "pembahasan": "Wong tuwa nganggo krama inggil (dhahar, sare, tindak), dene awake dhewe nganggo krama lugu (nedha, tilem, kesah).",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-5-1-pg-20",
+      "indikator": "Nyimpulake manfaat cathetan padinan lan kerja bakti",
+      "soal": "Ing kampung Porong ana warga mbuwang larahan menyang kalen cilik nganti banyune mampet. Miturut piwulang Wulangan 5, tumindak apik warga supaya urip tetep sehat yaiku ....",
+      "pilihan": {
+        "A": "nambah mbuwang sampah plastik ing kalen",
+        "B": "meneng wae nganti banyu mbludak banjir",
+        "C": "ngajak bocah-bocah dolanan ing kalen reged",
+        "D": "nganakake kerja bakti reresik kalen bareng-bareng lan nyedhiyakake pawuhan ing saben omah"
+      },
+      "kunci": "D",
+      "pembahasan": "Kerja bakti ngresiki kalen lan mbuwang sampah ing pawuhan njaga lingkungan sehat bebas banjir.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-5-1-ur-1",
+      "indikator": "Nulis maneh tegese cathetan padinan",
+      "soal": "Tulisen maneh apa tegese cathetan padinan lan sebutna rong perkara sing kudu ana ing dhuwure cathetan padinan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Cathetan padinan yaiku buku harian kanggo nyathet kedadeyan penting saben dina. Perkara sing kudu ana yaiku dina lan tanggal kedadeyan.",
+      "pedoman": "Tegese buku harian (6) + dina lan tanggal (4)."
+    },
+    {
+      "id": "bjawa-5-1-ur-2",
+      "indikator": "Ngartekake tembung karesikan Basa Jawa",
+      "soal": "Tulisen tegese patang tembung Basa Jawa iki ing Basa Indonesia: (a) resik, (b) reged, (c) larahan, (d) pawuhan!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "(a) resik = bersih, (b) reged = kotor, (c) larahan = sampah, (d) pawuhan = tempat sampah.",
+      "pedoman": "Saben siji bener = 2,5 poin (total 10)."
+    },
+    {
+      "id": "bjawa-5-1-ur-3",
+      "indikator": "Nyebutake 4 piranti reresik lan gunane",
+      "soal": "Sebutna patang piranti reresik omah utawa kelas ing Basa Jawa beserta kegunaane!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Sapu duk kanggo nyaponi lantai, 2) Sapu sada kanggo nyaponi latar, 3) Cikrak kanggo njupuk sampah, 4) Sulak kanggo ngresiki bledug.",
+      "pedoman": "Patang piranti + guna bener = skor 10."
+    },
+    {
+      "id": "bjawa-5-1-ur-4",
+      "indikator": "Mbedakake Basa Ngoko lan Basa Krama",
+      "soal": "Tulisen maneh marang sapa kita nggunakake Basa Ngoko lan marang sapa nggunakake Basa Krama!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Basa Ngoko dienggo ngomong karo kanca sakpantaran utawa adhik; Basa Krama dienggo matur marang wong sing luwih tuwa kayata Bapak, Ibu, Simbah, lan Guru.",
+      "pedoman": "Ngoko (5) + Krama (5)."
+    },
+    {
+      "id": "bjawa-5-1-ur-5",
+      "indikator": "Ngowahi ukara ngoko menyang basa krama kanggo wong tuwa",
+      "soal": "Owahi tembung sing dikurung nganggo Basa Krama Alus kanggo wong tuwa: \"Bapak lagi (turu) lan Ibu lagi (ngombe) teh.\"",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Bapak nembe sare lan Ibu nembe ngunjuk teh.",
+      "pedoman": "Sare (5) + ngunjuk (5)."
+    },
+    {
+      "id": "bjawa-5-1-ur-6",
+      "indikator": "Nulis telung ukara cathetan padinan cekak",
+      "soal": "Tulisen telung ukara cekak cathetan padinan babagan kegiatanmu njaga karesikan ing omah nalika dina Minggu!",
+      "tulisKembali": false,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Tuladha: \"Dina Minggu esuk aku tangi jam lima lan nata paturon. Banjur aku nyaponi latar omah nganggo sapu sada. Aku seneng amarga omahku dadi resik lan sehat.\"",
+      "pedoman": "3 ukara runtut bab karesikan = skor 10."
+    },
+    {
+      "id": "bjawa-5-1-ur-7",
+      "indikator": "Nyebutake akibat yen latar omah reged",
+      "soal": "Apa akibate yen latar omah lan kalen ing kampung diumbar reged akeh larahane?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mambu ora enak, dadi panggonane laler lan lemut penyebar penyakit, sarta bisa njalari banjir nalika udan.",
+      "pedoman": "Penyakit / lemut / banjir = skor 10."
+    },
+    {
+      "id": "bjawa-5-1-ur-8",
+      "indikator": "Ngartekake tembung krama tindak, rawuh, kondur",
+      "soal": "Tulisen tegese tembung krama inggil iki ing Basa Indonesia: (a) tindak, (b) rawuh, (c) kondur!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) tindak = pergi/berangkat, (b) rawuh = datang/tiba, (c) kondur = pulang.",
+      "pedoman": "Tindak (3), rawuh (3), kondur (4)."
+    },
+    {
+      "id": "bjawa-5-1-ur-9",
+      "indikator": "Nulis ukara pamit menyang sekolah nganggo basa krama",
+      "soal": "Kepriye ucapan pamitmu nganggo Basa Krama sing sopan marang Ibu sadurunge budhal sekolah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "\"Bu, kula nyuwun pamit badhe kesah/bidhal dhateng sekolah. Nyuwun pangestunipun, Bu.\"",
+      "pedoman": "Kula nyuwun pamit sopan = skor 10."
+    },
+    {
+      "id": "bjawa-5-1-ur-10",
+      "indikator": "Nyebutake rong kebiasaan urip sehat saben dina",
+      "soal": "Sebutna rong tuladha pakulinan urip resik lan sehat sing saben dina koklakoni sadurunge mlebu kelas!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Adus esuk lan sikatan untu, nganggo seragam resik, sarapan sehat, lan wijik (cuci tangan) sadurunge mangan.",
+      "pedoman": "Rong pakulinan bener = skor 10."
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "id": "pai-7-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 7,
+  "babJudul": "Mari Mengenal Malaikat Allah",
+  "subBabNo": 1,
+  "subBabJudul": "Sepuluh Malaikat Allah dan Tugasnya",
+  "verifikasi": true,
+  "agama": "islam",
+  "cp": [
+    "Elemen Akidah Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan pengertian malaikat dan kedudukannya dalam Rukun Iman kedua.",
+    "Menyebutkan sifat-sifat mulia malaikat Allah Swt.",
+    "Menghafalkan 10 nama malaikat Allah Swt. yang wajib diketahui beserta tugasnya masing-masing.",
+    "Menunjukkan sikap jujur dan hati-hati karena meyakini amal dicatat malaikat Raqib dan Atid."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "A. Zainal Abidin & Siti Kusrini",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 7 (Hal. 155–176)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Malaikat",
+      "arti": "Makhluk gaib ciptaan Allah Swt. dari cahaya (nur) yang selalu taat kepada-Nya.",
+      "contohKalimat": "Malaikat tidak pernah membantah perintah Allah Swt."
+    },
+    {
+      "istilah": "Nur",
+      "arti": "Cahaya yang digunakan Allah Swt. untuk menciptakan malaikat.",
+      "contohKalimat": "Berbeda dari manusia yang berasal dari tanah, malaikat diciptakan dari nur."
+    },
+    {
+      "istilah": "Gaib",
+      "arti": "Sesuatu yang tidak dapat dilihat oleh mata manusia, tetapi wajib diyakini adanya.",
+      "contohKalimat": "Malaikat termasuk makhluk gaib yang selalu mengawasi perbuatan kita."
+    },
+    {
+      "istilah": "Wahyu",
+      "arti": "Firman atau petunjuk Allah Swt. yang disampaikan kepada nabi dan rasul.",
+      "contohKalimat": "Malaikat Jibril bertugas menyampaikan wahyu kepada para nabi."
+    },
+    {
+      "istilah": "Sangkakala",
+      "arti": "Terompet besar yang akan ditiup Malaikat Israfil pada hari kiamat.",
+      "contohKalimat": "Malaikat Israfil menunggu perintah Allah untuk meniup sangkakala."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa perbedaan makhluk yang terlihat mata dengan makhluk gaib seperti malaikat?",
+    "Jika kamu yakin Malaikat Raqib dan Atid mencatat semua perbuatanmu, bagaimana sikapmu saat ujian di kelas?"
+  ],
+  "pengertian": "Malaikat adalah makhluk gaib ciptaan Allah Swt. dari cahaya (nur) yang selalu patuh, tidak pernah berbuat dosa, dan tidak pernah lelah beribadah. Beriman kepada malaikat Allah merupakan Rukun Iman yang kedua.",
+  "contohNyata": [
+    "Budi di SDN Porong tidak mau menyontek saat ulangan karena yakin Malaikat Atid mencatat perbuatan curang.",
+    "Siti menyisihkan uang sakunya untuk kotak infak masjid karena percaya Malaikat Raqib mencatat amal kebaikan.",
+    "Ketika hujan turun menyirami sawah di Sidoarjo, kita bersyukur atas rezeki yang Allah atur melalui Malaikat Mikail.",
+    "Siswa kelas 2 menghafalkan 10 nama malaikat bersama-sama sebelum pelajaran PAI dimulai."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Siapakah Malaikat Allah Swt.?"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Iman kepada malaikat Allah termasuk Rukun Iman yang ke-2. Jumlah malaikat Allah sangat banyak dan hanya Allah yang mengetahuinya, namun umat Islam wajib mengetahui 10 nama malaikat beserta tugasnya. Malaikat diciptakan dari cahaya (nur), tidak makan, tidak minum, tidak tidur, tidak berjenis kelamin, serta selalu taat melaksanakan perintah Allah."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Daftar 10 Malaikat Allah dan Tugasnya"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tabel Hafalan SIBER: 10 Malaikat Allah Swt.",
+      "header": [
+        "No",
+        "Nama Malaikat",
+        "Tugas Utama"
+      ],
+      "rows": [
+        [
+          "1",
+          "Jibril",
+          "Menyampaikan wahyu Allah Swt. kepada nabi dan rasul"
+        ],
+        [
+          "2",
+          "Mikail",
+          "Mengatur pembagian rezeki, hujan, dan tumbuhnya tanaman"
+        ],
+        [
+          "3",
+          "Israfil",
+          "Meniup terompet sangkakala pada hari kiamat"
+        ],
+        [
+          "4",
+          "Izrail",
+          "Mencabut nyawa seluruh makhluk hidup atas izin Allah"
+        ],
+        [
+          "5",
+          "Munkar",
+          "Menanyai amal perbuatan manusia di alam kubur"
+        ],
+        [
+          "6",
+          "Nakir",
+          "Menanyai amal perbuatan manusia di alam kubur bersama Munkar"
+        ],
+        [
+          "7",
+          "Raqib",
+          "Mencatat segala amal perbuatan baik manusia"
+        ],
+        [
+          "8",
+          "Atid",
+          "Mencatat segala amal perbuatan buruk manusia"
+        ],
+        [
+          "9",
+          "Malik",
+          "Menjaga pintu neraka"
+        ],
+        [
+          "10",
+          "Ridwan",
+          "Menjaga pintu surga"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Meneladani Ketaatan Malaikat dalam Hidup Sehari-hari"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Hikmah Beriman kepada Malaikat",
+      "isi": "Anak yang beriman kepada malaikat selalu bersikap jujur meski tidak dilihat guru atau orang tua. Ia semangat berbuat baik agar dicatat Malaikat Raqib dan menjauhi ucapan kasar maupun bohong agar tidak dicatat Malaikat Atid."
+    }
+  ],
+  "hafalkan": [
+    "Beriman kepada malaikat Allah Swt. adalah Rukun Iman yang ke-2.",
+    "Malaikat diciptakan Allah Swt. dari cahaya (nur), bersifat gaib, tidak makan/minum, dan selalu taat.",
+    "Jibril menyampaikan wahyu; Mikail membagi rezeki & menurunkan hujan.",
+    "Israfil meniup sangkakala hari kiamat; Izrail mencabut nyawa.",
+    "Munkar & Nakir menanyai di alam kubur; Raqib mencatat amal baik & Atid mencatat amal buruk; Malik menjaga neraka & Ridwan menjaga surga."
+  ],
+  "tahukahKamu": "Dalam beberapa riwayat hadis, malaikat juga mendoakan orang-orang yang menuntut ilmu dengan ikhlas dan orang yang bersedekah di pagi hari!",
+  "rangkuman": [
+    "Malaikat adalah makhluk gaib ciptaan Allah dari cahaya (nur) yang selalu taat.",
+    "Ada 10 nama malaikat yang wajib kita kenal mulai dari Jibril sampai Ridwan.",
+    "Menyadari pengawasan Malaikat Raqib dan Atid melatih kita selalu jujur dan berbuat baik."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pai_doa_salat_1796984351013.jpg",
+      "caption": "Anak-anak SD belajar mengaji, berzikir, dan berdoa dengan tertib sesuai ajaran Islam.",
+      "alt": "Ilustrasi anak muslim Indonesia membaca Al-Quran, berzikir, dan berdoa dengan khusyuk",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 Muslim boy and girl praying and reading Quran neatly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-7-1-pg-1",
+      "indikator": "Menyebutkan urutan Rukun Iman kepada malaikat",
+      "soal": "Beriman kepada malaikat-malaikat Allah Swt. merupakan Rukun Iman yang ke- ....",
+      "pilihan": {
+        "A": "dua",
+        "B": "satu",
+        "C": "tiga",
+        "D": "empat"
+      },
+      "kunci": "A",
+      "pembahasan": "Rukun Iman ke-1 adalah iman kepada Allah, dan ke-2 adalah iman kepada malaikat Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-2",
+      "indikator": "Menyebutkan asal penciptaan malaikat",
+      "soal": "Allah Swt. menciptakan seluruh malaikat dari ....",
+      "pilihan": {
+        "A": "api yang menyala",
+        "B": "cahaya (nur)",
+        "C": "tanah liat",
+        "D": "air laut"
+      },
+      "kunci": "B",
+      "pembahasan": "Malaikat diciptakan dari cahaya (nur), sedangkan manusia dari tanah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-3",
+      "indikator": "Menyebutkan tugas Malaikat Jibril",
+      "soal": "Malaikat yang bertugas menyampaikan wahyu kepada para nabi dan rasul adalah Malaikat ....",
+      "pilihan": {
+        "A": "Mikail",
+        "B": "Israfil",
+        "C": "Jibril",
+        "D": "Ridwan"
+      },
+      "kunci": "C",
+      "pembahasan": "Malaikat Jibril bertugas menyampaikan wahyu Allah kepada nabi dan rasul.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-4",
+      "indikator": "Menyebutkan tugas Malaikat Mikail",
+      "soal": "Hujan yang menyuburkan tanaman serta rezeki yang kita terima diatur oleh Malaikat ....",
+      "pilihan": {
+        "A": "Izrail",
+        "B": "Malik",
+        "C": "Atid",
+        "D": "Mikail"
+      },
+      "kunci": "D",
+      "pembahasan": "Malaikat Mikail bertugas mengatur pembagian rezeki dan menurunkan hujan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-5",
+      "indikator": "Menyebutkan tugas Malaikat Israfil",
+      "soal": "Malaikat yang kelak bertugas meniup terompet sangkakala pada hari kiamat adalah ....",
+      "pilihan": {
+        "A": "Israfil",
+        "B": "Jibril",
+        "C": "Munkar",
+        "D": "Raqib"
+      },
+      "kunci": "A",
+      "pembahasan": "Malaikat Israfil mendapat tugas meniup sangkakala saat hari kiamat tiba.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-6",
+      "indikator": "Menyebutkan tugas Malaikat Izrail",
+      "soal": "Malaikat yang bertugas mencabut nyawa makhluk hidup atas izin Allah Swt. adalah ....",
+      "pilihan": {
+        "A": "Israfil",
+        "B": "Izrail",
+        "C": "Nakir",
+        "D": "Malik"
+      },
+      "kunci": "B",
+      "pembahasan": "Malaikat Izrail bertugas mencabut nyawa setiap makhluk yang telah tiba ajalnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-7",
+      "indikator": "Menyebutkan tugas Malaikat Raqib",
+      "soal": "Malaikat yang bertugas mencatat setiap perbuatan baik manusia disebut Malaikat ....",
+      "pilihan": {
+        "A": "Atid",
+        "B": "Munkar",
+        "C": "Raqib",
+        "D": "Mikail"
+      },
+      "kunci": "C",
+      "pembahasan": "Malaikat Raqib mencatat amal baik, sedangkan Malaikat Atid mencatat amal buruk.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-8",
+      "indikator": "Menyebutkan tugas Malaikat Ridwan",
+      "soal": "Penjaga pintu surga yang ramah menyambut orang-orang beriman adalah Malaikat ....",
+      "pilihan": {
+        "A": "Malik",
+        "B": "Izrail",
+        "C": "Atid",
+        "D": "Ridwan"
+      },
+      "kunci": "D",
+      "pembahasan": "Malaikat Ridwan bertugas menjaga pintu surga.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-7-1-pg-9",
+      "indikator": "Menyebutkan pasangan malaikat penanya kubur",
+      "soal": "Dua malaikat yang bertugas menanyai manusia di alam kubur adalah ....",
+      "pilihan": {
+        "A": "Munkar dan Nakir",
+        "B": "Raqib dan Atid",
+        "C": "Jibril dan Mikail",
+        "D": "Malik dan Ridwan"
+      },
+      "kunci": "A",
+      "pembahasan": "Malaikat Munkar dan Malaikat Nakir bertugas menanyai amal manusia di alam kubur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-10",
+      "indikator": "Menyebutkan tugas Malaikat Malik",
+      "soal": "Malaikat yang mendapat amanah menjaga pintu neraka adalah Malaikat ....",
+      "pilihan": {
+        "A": "Ridwan",
+        "B": "Malik",
+        "C": "Jibril",
+        "D": "Israfil"
+      },
+      "kunci": "B",
+      "pembahasan": "Malaikat Malik bertugas menjaga pintu neraka.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-11",
+      "indikator": "Mengidentifikasi sifat malaikat",
+      "soal": "Manakah sifat-sifat berikut yang benar dimiliki oleh malaikat Allah Swt.?",
+      "pilihan": {
+        "A": "Memerlukan makan dan minum setiap hari",
+        "B": "Memiliki sifat sombong dan suka tidur",
+        "C": "Selalu taat kepada Allah dan tidak pernah berdosa",
+        "D": "Berjenis kelamin laki-laki atau perempuan"
+      },
+      "kunci": "C",
+      "pembahasan": "Malaikat selalu taat, tidak makan atau minum, tidak tidur, dan tidak pernah berdosa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-12",
+      "indikator": "Memahami pengertian makhluk gaib",
+      "soal": "Malaikat disebut makhluk gaib karena ....",
+      "pilihan": {
+        "A": "tinggal di rumah-rumah warga",
+        "B": "berwujud seperti burung raksasa",
+        "C": "sangat takut kepada manusia",
+        "D": "tidak dapat dilihat oleh mata biasa tetapi wajib diimani"
+      },
+      "kunci": "D",
+      "pembahasan": "Makhluk gaib tidak tampak oleh indra penglihatan manusia, namun keberadaannya wajib kita yakini.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-13",
+      "indikator": "Menghubungkan perbuatan buruk dengan Malaikat Atid",
+      "soal": "Jika seorang anak berbohong kepada orang tuanya, perbuatan itu akan dicatat oleh Malaikat ....",
+      "pilihan": {
+        "A": "Atid",
+        "B": "Raqib",
+        "C": "Mikail",
+        "D": "Ridwan"
+      },
+      "kunci": "A",
+      "pembahasan": "Setiap amal perbuatan buruk manusia dicatat dengan teliti oleh Malaikat Atid.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-14",
+      "indikator": "Menyebutkan jumlah malaikat wajib diketahui",
+      "soal": "Jumlah malaikat yang wajib diketahui nama dan tugasnya oleh setiap muslim ada ....",
+      "pilihan": {
+        "A": "5 malaikat",
+        "B": "10 malaikat",
+        "C": "15 malaikat",
+        "D": "25 malaikat"
+      },
+      "kunci": "B",
+      "pembahasan": "Ada 10 malaikat wajib diketahui (Jibril sampai Ridwan), sedangkan 25 adalah jumlah nabi dan rasul wajib diketahui.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-15",
+      "indikator": "Mengurutkan pasangan pencatat amal",
+      "soal": "Pasangan malaikat yang tugasnya mencatat amal baik dan amal buruk manusia adalah ....",
+      "pilihan": {
+        "A": "Jibril dan Israfil",
+        "B": "Munkar dan Nakir",
+        "C": "Raqib dan Atid",
+        "D": "Mikail dan Izrail"
+      },
+      "kunci": "C",
+      "pembahasan": "Raqib mencatat kebaikan dan Atid mencatat keburukan manusia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-16",
+      "indikator": "Membedakan penciptaan manusia dan malaikat",
+      "soal": "Manusia diciptakan oleh Allah Swt. dari tanah, sedangkan malaikat diciptakan dari ....",
+      "pilihan": {
+        "A": "angin",
+        "B": "api",
+        "C": "batu",
+        "D": "cahaya"
+      },
+      "kunci": "D",
+      "pembahasan": "Manusia dari tanah, jin dari api, dan malaikat dari cahaya (nur).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-7-1-pg-17",
+      "indikator": "Menerapkan iman kepada malaikat saat menemukan barang hilang",
+      "soal": "Dina menemukan penghapus milik temannya jatuh di kolong bangku. Karena beriman kepada Malaikat Raqib dan Atid, Dina sebaiknya ....",
+      "pilihan": {
+        "A": "mengembalikan penghapus itu kepada pemiliknya dengan jujur",
+        "B": "menyembunyikan penghapus itu di dalam tasnya sendiri",
+        "C": "membuang penghapus itu ke luar kelas",
+        "D": "memberikannya kepada siswa kelas lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Meyakini pengawasan Malaikat Raqib dan Atid mendorong sikap jujur meski sedang sendirian.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-7-1-pg-18",
+      "indikator": "Menunjukkan sikap syukur terhadap tugas Malaikat Mikail",
+      "soal": "Pak tani bersyukur hujan turun menyirami tanaman padinya. Perilaku anak kelas 2 yang meneladani syukur atas tugas Malaikat Mikail adalah ....",
+      "pilihan": {
+        "A": "membuang nasi di piring sampai tersisa banyak",
+        "B": "menghabiskan makanan tanpa menyisakannya dan tidak bermain air bersih",
+        "C": "mengeluh setiap kali turun hujan",
+        "D": "merusak tanaman di halaman sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Rezeki makanan dan air bersih diatur atas izin Allah; kita mensyukurinya dengan tidak mubazir.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-7-1-pg-19",
+      "indikator": "Membedakan sifat malaikat dan manusia",
+      "soal": "Mengapa manusia bisa berbuat salah sedangkan malaikat tidak pernah berbuat dosa?",
+      "pilihan": {
+        "A": "Karena malaikat tinggal di dasar lautan",
+        "B": "Karena manusia lebih tua daripada malaikat",
+        "C": "Karena malaikat tidak diberi hawa nafsu dan selalu taat kepada Allah Swt.",
+        "D": "Karena malaikat selalu makan makanan surga"
+      },
+      "kunci": "C",
+      "pembahasan": "Malaikat tidak memiliki hawa nafsu sehingga selalu patuh kepada perintah Allah Swt.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-7-1-pg-20",
+      "indikator": "Menerapkan hikmah mengenal Malaikat Ridwan",
+      "soal": "Siswa yang rajin beramal saleh dan berbakti kepada orang tua berharap kelak bertemu Malaikat Ridwan di ....",
+      "pilihan": {
+        "A": "alam kubur",
+        "B": "taman bermain",
+        "C": "pintu neraka",
+        "D": "pintu surga"
+      },
+      "kunci": "D",
+      "pembahasan": "Malaikat Ridwan bertugas menjaga pintu surga bagi hamba-hamba yang beriman dan beramal saleh.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-7-1-ur-1",
+      "indikator": "Menulis kembali pengertian malaikat",
+      "soal": "Tuliskan kembali pengertian malaikat dan Rukun Iman urutan keberapakah iman kepada malaikat!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Malaikat adalah makhluk gaib ciptaan Allah Swt. dari cahaya (nur) yang selalu taat kepada-Nya. Beriman kepada malaikat adalah Rukun Iman yang kedua.",
+      "pedoman": "Pengertian lengkap (6) + Rukun Iman ke-2 (4)."
+    },
+    {
+      "id": "pai-7-1-ur-2",
+      "indikator": "Menyebutkan 4 sifat malaikat",
+      "soal": "Tuliskan empat sifat mulia malaikat Allah Swt. yang membedakannya dengan manusia!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Diciptakan dari cahaya (nur), 2) Selalu taat dan tidak pernah berdosa, 3) Tidak makan, tidak minum, dan tidak tidur, 4) Tidak berjenis kelamin.",
+      "pedoman": "Empat sifat benar = skor 10."
+    },
+    {
+      "id": "pai-7-1-ur-3",
+      "indikator": "Menulis nama dan tugas malaikat 1-5",
+      "soal": "Tuliskan lima nama malaikat pertama (Jibril, Mikail, Israfil, Izrail, Munkar) beserta tugasnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "skor": 10,
+      "kunci": "Jibril menyampaikan wahyu; Mikail mengatur rezeki dan hujan; Israfil meniup sangkakala; Izrail mencabut nyawa; Munkar menanyai di alam kubur.",
+      "pedoman": "Satu pasang nama & tugas benar = 2 poin (total 10)."
+    },
+    {
+      "id": "pai-7-1-ur-4",
+      "indikator": "Menulis nama dan tugas malaikat 6-10",
+      "soal": "Tuliskan lima nama malaikat berikutnya (Nakir, Raqib, Atid, Malik, Ridwan) beserta tugasnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "skor": 10,
+      "kunci": "Nakir menanyai di alam kubur; Raqib mencatat amal baik; Atid mencatat amal buruk; Malik menjaga pintu neraka; Ridwan menjaga pintu surga.",
+      "pedoman": "Satu pasang nama & tugas benar = 2 poin (total 10)."
+    },
+    {
+      "id": "pai-7-1-ur-5",
+      "indikator": "Membedakan tugas Raqib dan Atid",
+      "soal": "Jelaskan perbedaan tugas Malaikat Raqib dan Malaikat Atid!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Malaikat Raqib mencatat semua amal perbuatan baik manusia, sedangkan Malaikat Atid mencatat semua amal perbuatan buruk manusia.",
+      "pedoman": "Raqib baik (5) + Atid buruk (5)."
+    },
+    {
+      "id": "pai-7-1-ur-6",
+      "indikator": "Membedakan tugas Malik dan Ridwan",
+      "soal": "Sebutkan perbedaan tugas Malaikat Malik dan Malaikat Ridwan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Malaikat Malik bertugas menjaga pintu neraka, sedangkan Malaikat Ridwan bertugas menjaga pintu surga.",
+      "pedoman": "Malik neraka (5) + Ridwan surga (5)."
+    },
+    {
+      "id": "pai-7-1-ur-7",
+      "indikator": "Menyebutkan hikmah iman kepada malaikat",
+      "soal": "Bagaimana sikapmu di kelas jika kamu yakin Malaikat Raqib dan Atid selalu mencatat perbuatanmu?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Selalu bersikap jujur, tidak menyontek saat ujian, rajin belajar, dan berkata sopan kepada guru serta teman.",
+      "pedoman": "Sikap jujur dan berbuat baik = skor 10."
+    },
+    {
+      "id": "pai-7-1-ur-8",
+      "indikator": "Memahami asal penciptaan makhluk",
+      "soal": "Dari apakah Allah Swt. menciptakan malaikat dan dari apakah Allah menciptakan manusia?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Malaikat diciptakan Allah Swt. dari cahaya (nur), sedangkan manusia diciptakan dari tanah.",
+      "pedoman": "Cahaya/nur (5) + tanah (5)."
+    },
+    {
+      "id": "pai-7-1-ur-9",
+      "indikator": "Menyebutkan contoh amal baik yang dicatat Raqib",
+      "soal": "Berikan dua contoh perbuatan baik di rumah yang akan dicatat oleh Malaikat Raqib!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Membantu ibu membersihkan rumah, salat lima waktu tepat waktu, membaca Al-Qur'an, dan berkata jujur.",
+      "pedoman": "Dua contoh kebaikan di rumah = skor 10."
+    },
+    {
+      "id": "pai-7-1-ur-10",
+      "indikator": "Menghindari perbuatan buruk",
+      "soal": "Berikan dua contoh perbuatan buruk yang harus kita jauhi agar tidak dicatat oleh Malaikat Atid!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Berbohong kepada orang tua, mengejek teman, mengambil barang milik orang lain, atau menyontek saat ulangan.",
+      "pedoman": "Dua contoh perbuatan tercela yang dijauhi = skor 10."
+    }
+  ]
+}

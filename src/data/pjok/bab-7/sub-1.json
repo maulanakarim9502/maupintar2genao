@@ -1,0 +1,521 @@
+{
+  "id": "pjok-7-1",
+  "mapelId": "pjok",
+  "mapel": "PJOK (Olahraga & Kesehatan)",
+  "babNo": 7,
+  "babJudul": "Aktivitas Kebugaran untuk Kesehatan",
+  "subBabNo": 1,
+  "subBabJudul": "Latihan Kekuatan, Kelenturan, dan Keseimbangan",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Pemanfaatan Gerak / Kebugaran Jasmani Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan pengertian kebugaran jasmani dan manfaatnya bagi kesehatan anak.",
+    "Mempraktikkan latihan kekuatan otot lengan dan tungkai secara sederhana (gerak mendorong, lompat tali, berjalan seperti kepiting).",
+    "Mempraktikkan latihan kelenturan sendi (mencium lutut) dan keseimbangan tubuh (sikap kapal terbang/berdiri satu kaki)."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas II",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 7 (Hal. 205–232)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kebugaran Jasmani",
+      "arti": "Kemampuan tubuh melakukan aktivitas sehari-hari tanpa mudah merasa kelelahan berlebihan.",
+      "contohKalimat": "Anak yang bugar tetap segar belajar sampai siang dan masih bersemangat membantu orang tua."
+    },
+    {
+      "istilah": "Kekuatan Otot",
+      "arti": "Kemampuan otot lengan, bahu, perut, atau kaki untuk menahan atau mendorong beban ringan.",
+      "contohKalimat": "Berjalan dengan tangan berpasangan (gerobak dorong) melatih kekuatan otot lengan."
+    },
+    {
+      "istilah": "Kelenturan (Fleksibilitas)",
+      "arti": "Kemampuan persendian dan otot untuk bergerak leluasa dan membungkuk tanpa terasa nyeri atau kaku.",
+      "contohKalimat": "Duduk selunjur lalu membungkuk mencium lutut melatih kelenturan otot punggung dan paha."
+    },
+    {
+      "istilah": "Keseimbangan",
+      "arti": "Kemampuan mempertahankan posisi tubuh agar tetap tegak dan tidak mudah jatuh baik diam maupun bergerak.",
+      "contohKalimat": "Sikap kapal terbang menumpu satu kaki melatih keseimbangan tubuh."
+    },
+    {
+      "istilah": "Daya Tahan",
+      "arti": "Kemampuan jantung, paru-paru, dan otot untuk beraktivitas dalam waktu cukup lama secara konsisten.",
+      "contohKalimat": "Lari pelan (jogging) keliling lapangan sekolah melatih daya tahan tubuh."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Berapa lama kamu bisa berdiri dengan satu kaki menyerupai kapal terbang tanpa goyang?",
+    "Apakah kamu pernah berlatih mendorong tembok atau duduk selunjur mencium lutut saat PJOK?"
+  ],
+  "pengertian": "Kebugaran jasmani adalah kondisi tubuh yang sehat, kuat, lentur, dan seimbang sehingga sanggup belajar serta bermain tanpa cepat lelah. Untuk mencapainya, anak kelas 2 melatih empat unsur utama: kekuatan otot, kelenturan sendi, keseimbangan tubuh, dan daya tahan.",
+  "contohNyata": [
+    "Budi dan Raka bermain lomba mendorong telapak tangan atau mendorong dinding kelas selama 10 detik untuk melatih kekuatan lengan.",
+    "Siti duduk berselunjur di matras lalu pelan-pelan meraih ujung kaki (mencium lutut) untuk menjaga kelenturan.",
+    "Anak-anak kelas 2 SDN di Porong berdiri satu kaki sambil merentangkan kedua tangan (sikap kapal terbang) selama 10 hitungan.",
+    "Siswa berlari santai (jogging) mengitari lapangan pagi hari dan bermain lompat tali."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Empat Komponen Latihan Kebugaran Jasmani Kelas 2"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: Jenis Latihan Kebugaran Sederhana",
+      "header": [
+        "Komponen Kebugaran",
+        "Contoh Gerakan Kelas 2",
+        "Otot / Bagian yang Dilatih"
+      ],
+      "rows": [
+        [
+          "Kekuatan Otot",
+          "Mendorong dinding, gerobak dorong berpasangan, lompat di tempat",
+          "Otot lengan, bahu, dan otot tungkai kaki"
+        ],
+        [
+          "Kelenturan",
+          "Duduk selunjur mencium lutut, memutar pinggang & lengan, gerak kobra",
+          "Sendi punggung, pinggang, bahu, dan paha belakang"
+        ],
+        [
+          "Keseimbangan",
+          "Sikap kapal terbang (berdiri 1 kaki), berjalan di atas garis lurus",
+          "Keseimbangan tubuh statis maupun dinamis"
+        ],
+        [
+          "Daya Tahan",
+          "Jogging (lari pelan) santai, naik turun bangku rendah, lompat tali",
+          "Jantung, paru-paru, dan stamina tubuh"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Melakukan Sikap Kapal Terbang dan Mencium Lutut dengan Aman"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Panduan Praktik Aman Anak Kelas 2",
+      "isi": "1) Sikap Kapal Terbang: berdiri tegak, angkat satu kaki lurus ke belakang sambil mencondongkan badan sedikit ke depan, rentangkan kedua lengan ke samping, dan tahan 8–10 hitungan. 2) Mencium Lutut: duduk dengan kedua kaki lurus rapat di lantai/matras, perlahan bungkukkan badan meraih ujung jari kaki tanpa memaksa secara kasar agar otot tidak tertarik."
+    }
+  ],
+  "hafalkan": [
+    "Kebugaran jasmani adalah kemampuan tubuh beraktivitas tanpa cepat merasa kelelahan berlebihan.",
+    "Latihan kekuatan lengan: mendorong dinding, berjalan kepiting, atau gerobak dorong ringan bersama teman.",
+    "Latihan kelenturan tubuh: duduk selunjur mencium lutut, memutar bahu, dan meliukkan badan.",
+    "Latihan keseimbangan: berdiri satu kaki, sikap kapal terbang, dan berjalan meniti garis lurus.",
+    "Latihan daya tahan jantung-paru: lari santai (jogging) dan bermain lompat tali secara teratur."
+  ],
+  "tahukahKamu": "Gerak olahraga teratur yang dilakukan minimal 30 menit setiap hari membantu tulang anak kelas 2 tumbuh lebih kuat dan tinggi maksimal!",
+  "rangkuman": [
+    "Tubuh bugar didapatkan melalui latihan seimbang: kekuatan, kelenturan, keseimbangan, dan daya tahan.",
+    "Melatih kelenturan dilakukan perlahan dan tidak menyentak secara paksa agar sendi tetap aman.",
+    "Sikap kapal terbang dan berjalan di garis lurus melatih fokus dan keseimbangan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pjok_senam_kebugaran_1796563867099.jpg",
+      "caption": "Siswa SD berolahraga menjaga kebugaran jasmani serta membiasakan pola hidup sehat.",
+      "alt": "Ilustrasi anak SD melakukan aktivitas kebugaran jasmani di lapangan sekolah",
+      "prompt": "Clean flat vector illustration on white background of Indonesian elementary children stretching and doing fitness exercises happily",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-7-1-pg-1",
+      "indikator": "Menyebutkan arti kebugaran jasmani",
+      "soal": "Kemampuan tubuh melakukan kegiatan belajar dan bermain sepanjang hari tanpa merasa cepat kelelahan disebut ....",
+      "pilihan": {
+        "A": "kebugaran jasmani",
+        "B": "rasa kantuk",
+        "C": "kelemahan otot",
+        "D": "kebersihan meja"
+      },
+      "kunci": "A",
+      "pembahasan": "Tubuh yang bugar mampu beraktivitas dengan semangat dan memiliki sisa tenaga untuk beristirahat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-2",
+      "indikator": "Menentukan komponen yang dilatih sikap kapal terbang",
+      "soal": "Berdiri menggunakan satu kaki sambil kedua tangan direntangkan membentuk sikap kapal terbang bertujuan melatih ....",
+      "pilihan": {
+        "A": "kecepatan mengunyah",
+        "B": "keseimbangan tubuh",
+        "C": "kekuatan gigi",
+        "D": "panjang rambut"
+      },
+      "kunci": "B",
+      "pembahasan": "Menahan berat badan dengan satu kaki tanpa jatuh melatih keseimbangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-3",
+      "indikator": "Menentukan latihan kekuatan lengan",
+      "soal": "Latihan sederhana yang paling baik untuk menguatkan otot lengan dan bahu siswa kelas 2 adalah ....",
+      "pilihan": {
+        "A": "tidur miring di kasur",
+        "B": "duduk bersila menonton TV",
+        "C": "mendorong dinding atau bermain gerobak dorong bersama teman di atas matras/rumput",
+        "D": "memejamkan mata di kursi"
+      },
+      "kunci": "C",
+      "pembahasan": "Dorongan ringan memakai kedua telapak tangan langsung melatih otot lengan dan bahu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-4",
+      "indikator": "Menentukan latihan kelenturan tubuh",
+      "soal": "Duduk berselunjur dengan kedua kaki lurus ke depan lalu membungkuk meraih ujung kaki (mencium lutut) melatih ....",
+      "pilihan": {
+        "A": "pendengaran",
+        "B": "daya ingat angka",
+        "C": "kekuatan jari kaki saja",
+        "D": "kelenturan otot punggung, pinggang, dan paha"
+      },
+      "kunci": "D",
+      "pembahasan": "Gerakan mencium lutut tanpa menekuk lutut meregangkan serta melenturkan punggung dan tungkai.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-5",
+      "indikator": "Menyebutkan latihan daya tahan jantung-paru",
+      "soal": "Berikut ini latihan yang paling efektif melatih daya tahan jantung dan paru-paru adalah ....",
+      "pilihan": {
+        "A": "lari pelan (jogging) dan bermain lompat tali",
+        "B": "duduk diam selama tiga jam",
+        "C": "berdiri kaku di pojok ruang",
+        "D": "berkedip cepat sepuluh kali"
+      },
+      "kunci": "A",
+      "pembahasan": "Jogging dan lompat tali menjaga detak jantung bekerja ritmis sehingga meningkatkan stamina dan daya tahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-6",
+      "indikator": "Menentukan alat pengaman gerakan lantai",
+      "soal": "Saat melakukan latihan duduk mencium lutut atau berguling ringan di ruang olahraga, alas empuk yang digunakan adalah ....",
+      "pilihan": {
+        "A": "batu kerikil",
+        "B": "matras senam yang empuk dan bersih",
+        "C": "lantai keramik basah",
+        "D": "kayu berduri"
+      },
+      "kunci": "B",
+      "pembahasan": "Matras melindungi punggung, lutut, dan siku dari benturan langsung dengan lantai keras.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-7",
+      "indikator": "Menyebutkan posisi kaki saat sikap kapal terbang",
+      "soal": "Ketika melakukan sikap kapal terbang dengan tumpuan kaki kanan, maka posisi kaki kiri adalah ....",
+      "pilihan": {
+        "A": "ditekuk duduk di tanah",
+        "B": "menjejak ke samping keras",
+        "C": "diangkat lurus ke arah belakang sejajar punggung",
+        "D": "melompat-lompat tinggi"
+      },
+      "kunci": "C",
+      "pembahasan": "Satu kaki menjadi tumpuan dan kaki lainnya diangkat lurus ke belakang membentuk badan mirip pesawat terbang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-8",
+      "indikator": "Menentukan akibat jarang berolahraga",
+      "soal": "Anak yang sangat jarang bergerak dan berolahraga kebugaran biasanya mudah merasa ....",
+      "pilihan": {
+        "A": "selalu berstamina tinggi",
+        "B": "ototnya sangat lentur",
+        "C": "berlari paling cepat",
+        "D": "cepat lelah, lesu, dan badan terasa kaku"
+      },
+      "kunci": "D",
+      "pembahasan": "Kurang aktivitas fisik membuat daya tahan tubuh lemah dan persendian kaku.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-7-1-pg-9",
+      "indikator": "Menjelaskan berjalan meniti garis lurus",
+      "soal": "Latihan berjalan pelan mengikuti garis lurus atau balok titian rendah sambil merentangkan tangan merupakan contoh keseimbangan ....",
+      "pilihan": {
+        "A": "dinamis (keseimbangan sambil berpindah bergerak)",
+        "B": "berbaring tidur",
+        "C": "kelenturan leher",
+        "D": "kecepatan lari sprint"
+      },
+      "kunci": "A",
+      "pembahasan": "Berjalan di garis lurus melatih keseimbangan dinamis karena tubuh tetap seimbang sembari bergerak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-10",
+      "indikator": "Menentukan cara aman peregangan mencium lutut",
+      "soal": "Hal yang HARUS diperhatikan saat berlatih membungkuk mencium lutut agar tidak cedera otot adalah ....",
+      "pilihan": {
+        "A": "membungkuk dengan menyentak keras tiba-tiba",
+        "B": "melakukannya pelan-pelan bertahap tanpa menekuk lutut dan tidak memaksa berlebihan",
+        "C": "meminta teman menekan punggung kita sekuat tenaga",
+        "D": "menahan napas sampai wajah merah"
+      },
+      "kunci": "B",
+      "pembahasan": "Peregangan paksa atau ditekan keras berisiko membuat otot paha belakang cedera/tertarik.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-11",
+      "indikator": "Menghubungkan permainan lompat tali dengan otot tungkai",
+      "soal": "Permainan tradisional lompat tali yang dimainkan bersama teman di halaman sekolah sangat bagus untuk melatih ....",
+      "pilihan": {
+        "A": "ketajaman penglihatan membaca",
+        "B": "kekuatan rahang mulut",
+        "C": "kekuatan otot kaki (tungkai) serta kelincahan dan daya tahan",
+        "D": "kelenturan jari kaki saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Tolakan berulang saat lompat tali melatih kekuatan betis, paha, kelincahan, dan jantung-paru.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-12",
+      "indikator": "Mengidentifikasi gerakan seperti kepiting",
+      "soal": "Berjalan menyamping menggunakan kedua tangan dan kedua kaki sebagai tumpuan dengan perut menghadap ke atas disebut gerak ....",
+      "pilihan": {
+        "A": "berjalan seperti bebek",
+        "B": "melompat seperti katak",
+        "C": "sikap lilin lurus",
+        "D": "berjalan seperti kepiting untuk kekuatan tangan dan kaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Jalan kepiting menumpu pada tangan dan kaki sehingga melatih kekuatan lengan, perut, dan tungkai sekaligus.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-13",
+      "indikator": "Menentukan manfaat berlatih gerakan berpasangan dengan jujur",
+      "soal": "Saat bermain lomba saling mendorong telapak tangan berpasangan dengan teman, sikap sportif yang benar adalah ....",
+      "pilihan": {
+        "A": "mendorong telapak tangan saja dengan jujur dan menjaga teman jangan sampai jatuh cedera",
+        "B": "menarik baju teman agar terjatuh ke lantai",
+        "C": "mendorong leher teman dengan kasar",
+        "D": "berlari meninggalkan teman sebelum aba-aba selesai"
+      },
+      "kunci": "A",
+      "pembahasan": "Sportivitas dan keamanan tetap dijaga pada latihan berpasangan dengan hanya mendorong telapak tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-14",
+      "indikator": "Mengenal latihan kekuatan otot perut ringan",
+      "soal": "Duduk menekuk lutut lalu memegang kedua lutut seimbang tanpa ujung kaki menyentuh lantai dalam beberapa detik melatih kekuatan ....",
+      "pilihan": {
+        "A": "otot telinga",
+        "B": "otot perut dan keseimbangan duduk",
+        "C": "jari kelingking tangan",
+        "D": "tumit belakang"
+      },
+      "kunci": "B",
+      "pembahasan": "Menahan posisi duduk membentuk huruf V menguatkan otot perut dan keseimbangan tubuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-15",
+      "indikator": "Menentukan ciri anak memiliki daya tahan baik",
+      "soal": "Setelah berolahraga lari santai dua keliling lapangan sekolah, Dika bernapas agak cepat tetapi cepat kembali normal dan tetap semangat belajar. Artinya Dika punya ....",
+      "pilihan": {
+        "A": "penyakit kelelahan",
+        "B": "kelenturan yang hilang",
+        "C": "daya tahan tubuh dan kebugaran jasmani yang baik",
+        "D": "kekuatan suara yang keras"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemulihan napas yang cepat dan tidak loyo menandakan kebugaran serta daya tahan jantung-paru yang bagus.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-16",
+      "indikator": "Memilih waktu tepat melatih kebugaran di luar ruang",
+      "soal": "Waktu paling segar dan nyaman berolahraga lari santai atau senam kebugaran di halaman sekolah adalah pada ....",
+      "pilihan": {
+        "A": "tengah hari terik jam 13.00",
+        "B": "larut malam jam 22.00",
+        "C": "saat hujan petir lebat",
+        "D": "pagi hari saat udara masih sejuk dan sinar matahari pagi sehat"
+      },
+      "kunci": "D",
+      "pembahasan": "Udara pagi masih bersih dan sinar matahari pagi membantu pembentukan vitamin D bagi tulang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-7-1-pg-17",
+      "indikator": "Mengevaluasi penyebab goyah saat berdiri satu kaki",
+      "soal": "Sinta mencoba berdiri satu kaki sikap kapal terbang, tetapi langsung terjatuh di detik kedua. Cara membantu Sinta agar seimbang lebih lama adalah ....",
+      "pilihan": {
+        "A": "merentangkan kedua lengan lebar ke samping, melihat fokus satu titik ke depan, dan menguatkan otot kaki tumpu",
+        "B": "memejamkan kedua mata dan melipat tangan di belakang punggung",
+        "C": "melompat-lompat sambil menoleh ke kanan dan kiri",
+        "D": "menahan napas sekuat-kuatnya lalu membungkuk penuh"
+      },
+      "kunci": "A",
+      "pembahasan": "Rentangan tangan memperluas titik keseimbangan dan pandangan fokus ke satu titik menjaga keseimbangan tubuh.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-7-1-pg-18",
+      "indikator": "Memilih aktivitas tepat setelah latihan kekuatan otot",
+      "soal": "Rani habis bermain gerobak dorong dan mendorong dinding selama 15 menit. Keesokan harinya otot lengannya terasa agak pegal wajar. Sikap yang tepat dilakukan Rani adalah ....",
+      "pilihan": {
+        "A": "berhenti berolahraga selama satu tahun penuh",
+        "B": "melakukan peregangan ringan, minum air putih cukup, makan bergizi, dan tidur teratur untuk pemulihan otot",
+        "C": "memukul-mukul lengannya memakai benda keras",
+        "D": "tidak mau menggerakkan tangan sama sekali saat belajar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pegal ringan setelah latihan otot pulih lebih cepat dengan peregangan lembut, hidrasi, protein bergizi, dan istirahat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-7-1-pg-19",
+      "indikator": "Membedakan tujuan 3 jenis latihan kebugaran sekaligus",
+      "soal": "Pasangan latihan dan manfaat kebugaran jasmani yang PALING TEPAT adalah ....",
+      "pilihan": {
+        "A": "Mencium lutut -> kecepatan lari; Kapal terbang -> kekuatan gigi",
+        "B": "Jogging -> kelenturan leher; Mendorong dinding -> keseimbangan mata",
+        "C": "Mendorong dinding -> kekuatan lengan; Mencium lutut -> kelenturan; Kapal terbang -> keseimbangan",
+        "D": "Lompat tali -> tidur nyenyak saja; Berjalan kepiting -> melemaskan leher"
+      },
+      "kunci": "C",
+      "pembahasan": "Ketiga pasangan tepat: mendorong dinding (kekuatan), mencium lutut (kelenturan), kapal terbang (keseimbangan).",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-7-1-pg-20",
+      "indikator": "Menyimpulkan cara menjaga kebugaran di rumah setiap hari",
+      "soal": "Selain mengikuti pelajaran PJOK satu kali seminggu di sekolah, agar tubuh tetap bugar sepanjang semester, anak kelas 2 di rumah sebaiknya ....",
+      "pilihan": {
+        "A": "duduk bermain gawai empat jam setiap hari tanpa keluar kamar",
+        "B": "minum minuman bersoda menggantikan air putih",
+        "C": "tidur siang dari jam dua sampai pagi",
+        "D": "aktif bermain gerak di sore hari (sepeda/lompat tali), makan gizi seimbang, dan tidur cukup"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebugaran terjaga melalui kebiasaan aktif bergerak rutin, makanan bergizi, dan istirahat cukup.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-7-1-ur-1",
+      "indikator": "Menulis kembali arti kebugaran jasmani",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan kebugaran jasmani!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kebugaran jasmani adalah kemampuan tubuh melakukan kegiatan sehari-hari dengan semangat tanpa cepat merasa lelah berlebihan.",
+      "pedoman": "Aktivitas lancar tanpa mudah lelah = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-2",
+      "indikator": "Menyebutkan 4 unsur latihan kebugaran kelas 2",
+      "soal": "Tuliskan kembali empat unsur latihan kebugaran jasmani beserta masing-masing satu contoh gerakannya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Kekuatan: mendorong dinding/gerobak dorong, 2) Kelenturan: duduk mencium lutut, 3) Keseimbangan: sikap kapal terbang, 4) Daya tahan: lari pelan (jogging)/lompat tali.",
+      "pedoman": "Empat unsur beserta contoh tepat = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-3",
+      "indikator": "Menjelaskan langkah sikap kapal terbang",
+      "soal": "Tuliskan langkah-langkah melakukan gerakan keseimbangan sikap kapal terbang dengan benar!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Berdiri tegak pandangan fokus ke depan, rentangkan kedua tangan ke samping, angkat satu kaki lurus ke belakang, dan condongkan badan sedikit ke depan selama 8–10 hitungan.",
+      "pedoman": "Tumpuan 1 kaki + tangan direntangkan + tahan hitungan = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-4",
+      "indikator": "Menjelaskan cara aman duduk selunjur mencium lutut",
+      "soal": "Bagaimana cara melakukan latihan kelenturan duduk selunjur mencium lutut agar tidak cedera?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Duduk di matras dengan kedua kaki lurus rapat, bungkukkan badan pelan-pelan meraih ujung jari kaki tanpa menyentak atau memaksa terlalu keras.",
+      "pedoman": "Kaki lurus + pelan bertahap tanpa memaksa = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-5",
+      "indikator": "Menyebutkan latihan kekuatan otot lengan dan kaki",
+      "soal": "Tuliskan dua contoh latihan untuk melatih kekuatan otot lengan dan dua contoh untuk otot kaki!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Otot lengan: mendorong dinding dan gerak gerobak dorong/berjalan kepiting. Otot kaki: lompat tali dan jalan jongkok ringan/naik turun tangga rendah.",
+      "pedoman": "2 contoh lengan (5) + 2 contoh kaki (5)."
+    },
+    {
+      "id": "pjok-7-1-ur-6",
+      "indikator": "Menjelaskan manfaat memiliki tubuh bugar bagi pelajar",
+      "soal": "Apa manfaat yang kamu rasakan di sekolah jika tubuhmu sehat dan bugar?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tidak mudah mengantuk atau sakit saat belajar, bersemangat mengikuti pelajaran sampai pulang, serta ceria bermain bersama teman.",
+      "pedoman": "Fokus belajar + tidak mudah sakit/lelah = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-7",
+      "indikator": "Membedakan keseimbangan statis dan dinamis",
+      "soal": "Berikan satu contoh latihan keseimbangan di tempat dan satu contoh keseimbangan sambil berjalan!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Di tempat (statis): berdiri satu kaki sikap kapal terbang. Sambil berjalan (dinamis): berjalan pelan di atas garis lurus atau balok titian rendah.",
+      "pedoman": "Statis (5) + dinamis (5)."
+    },
+    {
+      "id": "pjok-7-1-ur-8",
+      "indikator": "Menyebutkan fungsi matras senam",
+      "soal": "Mengapa saat latihan kebugaran di lantai kita sebaiknya memakai alas matras?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Untuk melindungi tubuh (punggung, lutut, siku, atau kepala) agar empuk dan terhindar dari cedera benturan lantai keras.",
+      "pedoman": "Empuk + mencegah cedera benturan = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-9",
+      "indikator": "Menjelaskan aturan bermain mendorong telapak tangan berpasangan",
+      "soal": "Apa aturan keamanan yang harus ditaati saat berlatih mendorong telapak tangan bersama teman sebaya?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Carilah pasangan yang berat dan tingginya seimbang, hanya mendorong bagian telapak tangan dengan jujur tanpa menarik baju atau mendorong badan kasar.",
+      "pedoman": "Seimbang + jujur + aman tidak kasar = skor 10."
+    },
+    {
+      "id": "pjok-7-1-ur-10",
+      "indikator": "Menyebutkan kebiasaan sehat pendukung kebugaran",
+      "soal": "Selain berolahraga rutin, sebutkan dua kebiasaan baik di rumah yang membuat kebugaran tubuh tetap terjaga!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Makan makanan bergizi seimbang, minum cukup air putih, serta tidur malam yang cukup (tidak begadang).",
+      "pedoman": "Dua kebiasaan pendukung kebugaran = skor 10."
+    }
+  ]
+}

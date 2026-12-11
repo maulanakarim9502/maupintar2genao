@@ -1,0 +1,528 @@
+{
+  "id": "pai-8-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 8,
+  "babJudul": "Aku Senang Bisa Berakhlak Terpuji",
+  "subBabNo": 1,
+  "subBabJudul": "Gaya Hidup Bersih, Rapi, dan Teratur",
+  "verifikasi": true,
+  "agama": "islam",
+  "cp": [
+    "Elemen Akhlak Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan pengertian gaya hidup bersih, rapi, dan teratur dalam ajaran Islam.",
+    "Menyebutkan contoh penerapan hidup bersih di badan, pakaian, dan lingkungan sekitar.",
+    "Menunjukkan perilaku rapi menata alat belajar dan teratur mengikuti jadwal harian."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "A. Zainal Abidin & Siti Kusrini",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 8 (Hal. 177–196)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Akhlak Terpuji",
+      "arti": "Perilaku atau budi pekerti yang baik dan disukai Allah Swt.",
+      "contohKalimat": "Menjaga kebersihan dan kerapian adalah contoh akhlak terpuji."
+    },
+    {
+      "istilah": "Gaya Hidup Bersih",
+      "arti": "Kebiasaan menjaga tubuh, pakaian, dan tempat tinggal agar bebas dari kotoran dan najis.",
+      "contohKalimat": "Mandi dua kali sehari dan mencuci tangan adalah gaya hidup bersih."
+    },
+    {
+      "istilah": "Gaya Hidup Rapi",
+      "arti": "Kebiasaan menata dan meletakkan barang-barang di tempatnya semula dengan tertata.",
+      "contohKalimat": "Sepulang sekolah, Ali menata sepatu di rak dengan rapi."
+    },
+    {
+      "istilah": "Gaya Hidup Teratur",
+      "arti": "Kebiasaan menjalankan kegiatan sehari-hari sesuai jadwal dan aturan secara disiplin.",
+      "contohKalimat": "Anak yang teratur selalu bangun pagi, salat Subuh, dan belajar tepat waktu."
+    },
+    {
+      "istilah": "Thaharah",
+      "arti": "Bersuci dari hadas dan najis menurut ajaran agama Islam.",
+      "contohKalimat": "Sebelum salat, umat Islam melakukan thaharah dengan berwudu."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana perasaanmu belajar di ruang kelas yang bersih, wangi, dan bangkunya rapi?",
+    "Mengapa kita perlu meletakkan buku pelajaran dan seragam sekolah di tempatnya setiap hari?"
+  ],
+  "pengertian": "Gaya hidup bersih, rapi, dan teratur adalah akhlak terpuji dalam Islam. Hidup bersih berarti bebas kotoran, hidup rapi berarti menata barang di tempatnya, dan hidup teratur berarti disiplin melakukan kegiatan sesuai waktunya.",
+  "contohNyata": [
+    "Sebelum berangkat ke SDN di Porong, Aisyah mandi pagi, menggosok gigi, dan memakai seragam bersih.",
+    "Setelah selesai mengerjakan PR, Budi memasukkan kembali pensil, penghapus, dan buku ke dalam tas.",
+    "Setiap pagi siswa melaksanakan piket menyapu lantai kelas dan membuang sampah ke tempat sampah.",
+    "Siti memiliki jadwal kegiatan harian: bangun jam 04.30 untuk Subuh, belajar jam 19.00, dan tidur jam 21.00."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Gaya Hidup Bersih"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Agama Islam sangat mencintai kebersihan, sebagaimana sabda Nabi Muhammad saw. bahwa kebersihan adalah sebagian dari iman. Hidup bersih meliputi kebersihan badan (mandi, keramas, gosok gigi, memotong kuku), kebersihan pakaian agar bebas dari najis saat salat, serta kebersihan rumah dan kelas."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Gaya Hidup Rapi"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Hidup rapi artinya segala barang ditata tertib dan tidak berserakan. Sepatu diletakkan berpasangan di rak sepatu, tempat tidur dirapikan setelah bangun pagi, dan rambut disisir sebelum berangkat sekolah. Barang yang rapi membuat kita mudah menemukannya saat diperlukan."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Gaya Hidup Teratur"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Hidup teratur artinya melaksanakan tugas harian secara tertib dan tepat waktu. Ada waktu untuk beribadah, waktu belajar, waktu membantu orang tua, waktu bermain, dan waktu beristirahat. Kebiasaan hidup teratur menjadikan hidup kita tenang, sehat, dan tidak terburu-buru."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: Kebiasaan Bersih, Rapi, dan Teratur",
+      "header": [
+        "Pilar Akhlak",
+        "Contoh Sikap di Rumah",
+        "Contoh Sikap di Sekolah"
+      ],
+      "rows": [
+        [
+          "Bersih",
+          "Mandi 2 kali sehari, mencuci piring sendiri",
+          "Melaksanakan piket kelas, cuci tangan pakai sabun"
+        ],
+        [
+          "Rapi",
+          "Melipat selimut, meletakkan sepatu di rak",
+          "Memasukkan baju seragam rapi, meja tidak berantakan"
+        ],
+        [
+          "Teratur",
+          "Bangun pagi tepat waktu, belajar setiap malam",
+          "Datang ke sekolah sebelum bel berbunyi, antre tertib"
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Gaya hidup bersih, rapi, dan teratur adalah akhlak terpuji yang dicintai Allah Swt.",
+    "Kebersihan merupakan sebagian dari iman (An-nazhafatu minal iman).",
+    "Hidup bersih mencakup kebersihan badan, pakaian, makanan, dan lingkungan sekitar.",
+    "Hidup rapi berarti menata buku, mainan, seragam, dan sepatu kembali ke tempatnya.",
+    "Hidup teratur berarti disiplin melakukan ibadah, belajar, bermain, dan istirahat sesuai jadwal."
+  ],
+  "tahukahKamu": "Allah Swt. berfirman dalam Al-Qur'an Surah Al-Baqarah ayat 222 bahwa Allah mencintai orang-orang yang bertobat dan menyukai orang-orang yang menyucikan (membersihkan) diri.",
+  "rangkuman": [
+    "Hidup bersih menjauhkan tubuh kita dari kuman dan penyakit serta membuat ibadah sah.",
+    "Hidup rapi melatih tanggung jawab dan membuat rumah maupun kelas nyaman dipandang.",
+    "Hidup teratur melatih kedisiplinan waktu sejak kelas 2 SD."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pai_doa_salat_1796984351013.jpg",
+      "caption": "Anak-anak SD belajar mengaji, berzikir, dan berdoa dengan tertib sesuai ajaran Islam.",
+      "alt": "Ilustrasi anak muslim Indonesia membaca Al-Quran, berzikir, dan berdoa dengan khusyuk",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 Muslim boy and girl praying and reading Quran neatly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-8-1-pg-1",
+      "indikator": "Memahami kedudukan kebersihan dalam Islam",
+      "soal": "Menurut ajaran Islam, menjaga kebersihan merupakan sebagian dari ....",
+      "pilihan": {
+        "A": "iman",
+        "B": "hobi",
+        "C": "permainan",
+        "D": "kekayaan"
+      },
+      "kunci": "A",
+      "pembahasan": "Sesuai sabda Nabi Muhammad saw., kebersihan adalah sebagian dari iman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-2",
+      "indikator": "Mengidentifikasi contoh hidup bersih badan",
+      "soal": "Contoh membiasakan gaya hidup bersih pada tubuh kita adalah ....",
+      "pilihan": {
+        "A": "membiarkan kuku tangan panjang dan hitam",
+        "B": "mandi dua kali sehari dan menggosok gigi secara teratur",
+        "C": "tidak pernah mencuci rambut selama seminggu",
+        "D": "makan kue tanpa mencuci tangan setelah bermain tanah"
+      },
+      "kunci": "B",
+      "pembahasan": "Mandi dan menggosok gigi secara rutin menjaga kebersihan serta kesehatan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-3",
+      "indikator": "Menyebutkan contoh hidup rapi",
+      "soal": "Setelah bangun tidur di pagi hari, sikap anak yang rapi adalah ....",
+      "pilihan": {
+        "A": "langsung bermain ke halaman luar",
+        "B": "meninggalkan selimut berserakan di lantai",
+        "C": "merapikan bantal dan melipat selimut di kasur",
+        "D": "menyembunyikan mainan di bawah bantal"
+      },
+      "kunci": "C",
+      "pembahasan": "Merapikan bantal dan selimut merupakan kebiasaan gaya hidup rapi setiap pagi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-4",
+      "indikator": "Mengidentifikasi contoh hidup teratur",
+      "soal": "Berikut ini yang merupakan contoh gaya hidup teratur di rumah adalah ....",
+      "pilihan": {
+        "A": "menonton televisi sampai larut tengah malam",
+        "B": "mengerjakan PR saat bel sekolah hampir berbunyi",
+        "C": "tidur siang sepanjang hari tanpa mengaji",
+        "D": "memiliki jadwal belajar, mengaji, bermain, dan tidur yang tepat waktu"
+      },
+      "kunci": "D",
+      "pembahasan": "Hidup teratur berarti melakukan kegiatan sesuai jadwal yang disiplin setiap hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-5",
+      "indikator": "Memahami hubungan pakaian bersih dengan salat",
+      "soal": "Saat hendak melaksanakan salat fardu, pakaian yang kita kenakan harus ....",
+      "pilihan": {
+        "A": "suci dan bersih dari najis",
+        "B": "selalu baru dan sangat mahal",
+        "C": "berwarna merah menyala",
+        "D": "kotor terkena lumpur bermain"
+      },
+      "kunci": "A",
+      "pembahasan": "Syarat sah salat salah satunya adalah badan, pakaian, dan tempat harus suci dari najis.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-6",
+      "indikator": "Menunjukkan sikap rapi terhadap sepatu sekolah",
+      "soal": "Ketika baru pulang dari sekolah, sepatu sebaiknya diletakkan di ....",
+      "pilihan": {
+        "A": "depan pintu agar terinjak orang",
+        "B": "rak sepatu dengan posisi berpasangan rapi",
+        "C": "atas meja belajar",
+        "D": "bawah tempat tidur sambil dilempar"
+      },
+      "kunci": "B",
+      "pembahasan": "Meletakkan sepatu di rak sepatu melatih kerapian dan mempermudah mencarinya esok hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-7",
+      "indikator": "Menyebutkan manfaat lingkungan sekolah bersih",
+      "soal": "Ruang kelas yang bersih dan rapi membuat seluruh siswa dapat belajar dengan ....",
+      "pilihan": {
+        "A": "gelisah dan mengantuk",
+        "B": "takut dan bising",
+        "C": "nyaman, sehat, dan bersemangat",
+        "D": "sedih dan terburu-buru pulang"
+      },
+      "kunci": "C",
+      "pembahasan": "Kelas yang bersih dan rapi menciptakan suasana belajar yang sehat dan nyaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-8",
+      "indikator": "Menentukan sifat akhlak terpuji",
+      "soal": "Kebiasaan hidup bersih, rapi, dan teratur termasuk perilaku ....",
+      "pilihan": {
+        "A": "akhlak tercela",
+        "B": "pemborosan",
+        "C": "kemalasan",
+        "D": "akhlak terpuji"
+      },
+      "kunci": "D",
+      "pembahasan": "Perilaku baik yang disukai Allah Swt. dan sesama disebut akhlak terpuji.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-8-1-pg-9",
+      "indikator": "Memilih alat kebersihan yang tepat",
+      "soal": "Untuk membersihkan debu di meja guru dan kaca jendela kelas, siswa piket sebaiknya menggunakan ....",
+      "pilihan": {
+        "A": "kemoceng dan kain lap bersih",
+        "B": "ember berisi pasir",
+        "C": "daun kering dan ranting",
+        "D": "sepatu olahraga"
+      },
+      "kunci": "A",
+      "pembahasan": "Kemoceng dan kain lap digunakan untuk membersihkan debu pada meja dan jendela.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-10",
+      "indikator": "Membedakan rapi dan berantakan pada alat tulis",
+      "soal": "Setelah menggambar di kelas, sisa rautan pensil warna sebaiknya dibuang ke ....",
+      "pilihan": {
+        "A": "kolong meja teman",
+        "B": "tempat sampah kelas",
+        "C": "halaman depan gerbang",
+        "D": "dalam tas buku pelajaran"
+      },
+      "kunci": "B",
+      "pembahasan": "Sisa rautan pensil harus dibuang ke tempat sampah agar meja dan lantai tetap bersih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-11",
+      "indikator": "Menunjukkan kerapian berpakaian ke sekolah",
+      "soal": "Contoh penampilan siswa kelas 2 yang rapi saat berangkat ke sekolah adalah ....",
+      "pilihan": {
+        "A": "kemeja tidak dikancingkan dan tali sepatu lepas",
+        "B": "rambut acak-acakan dan kaus kaki sebelah saja",
+        "C": "seragam dimasukkan rapi, berikat pinggang, dan rambut tersisir",
+        "D": "memakai sandal jepit saat upacara bendera"
+      },
+      "kunci": "C",
+      "pembahasan": "Seragam rapi, ikat pinggang terpasang, dan rambut disisir menunjukkan kerapian pelajar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-12",
+      "indikator": "Menjelaskan manfaat menyiapkan buku di malam hari",
+      "soal": "Agar besok pagi tidak ada buku pelajaran yang tertinggal di rumah, tindakan hidup teratur yang dilakukan malam sebelumnya adalah ....",
+      "pilihan": {
+        "A": "bermain gim hingga mengantuk",
+        "B": "membiarkan semua buku di atas karpet",
+        "C": "tidur pagi-pagi tanpa melihat jadwal pelajaran",
+        "D": "menyiapkan buku dan alat tulis sesuai jadwal pelajaran esok hari"
+      },
+      "kunci": "D",
+      "pembahasan": "Menata tas malam hari sesuai jadwal pelajaran membuat pagi lebih tenang dan teratur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-13",
+      "indikator": "Memahami akibat tidak menjaga kebersihan gigi",
+      "soal": "Malas menggosok gigi setelah makan manis dan sebelum tidur dapat menyebabkan ....",
+      "pilihan": {
+        "A": "gigi berlubang dan sakit gigi",
+        "B": "gigi menjadi makin putih berkilau",
+        "C": "tubuh menjadi sangat tinggi",
+        "D": "suara menjadi sangat merdu"
+      },
+      "kunci": "A",
+      "pembahasan": "Sisa makanan yang menumpuk di gigi dapat menimbulkan bakteri dan gigi berlubang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-14",
+      "indikator": "Memahami aturan antre sebagai hidup teratur",
+      "soal": "Saat membeli makanan di kantin sekolah, contoh sikap hidup teratur adalah ....",
+      "pilihan": {
+        "A": "menerobos antrean teman yang datang lebih dulu",
+        "B": "mengantre dengan sabar sesuai urutan kedatangan",
+        "C": "berlari dan mendorong teman di depan",
+        "D": "berteriak agar dilayani paling pertama"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengantre dengan tertib menunjukkan keteraturan dan menghormati hak teman lain.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-15",
+      "indikator": "Mengidentifikasi waktu memotong kuku",
+      "soal": "Kuku jari tangan yang panjang dapat menyimpan kotoran. Di dalam Islam, kuku sebaiknya dipotong secara rutin setiap ....",
+      "pilihan": {
+        "A": "setahun sekali saja",
+        "B": "saat kuku sudah patah",
+        "C": "seminggu sekali, misalnya pada hari Jumat",
+        "D": "setiap jam sebelum tidur"
+      },
+      "kunci": "C",
+      "pembahasan": "Memotong kuku secara rutin (sunah pada hari Jumat) menjaga tangan tetap bersih dan sehat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-16",
+      "indikator": "Menentukan cara menjaga kebersihan lingkungan rumah",
+      "soal": "Agar nyamuk demam berdarah tidak bersarang di halaman rumah, kita harus ....",
+      "pilihan": {
+        "A": "membiarkan kaleng bekas terisi air hujan",
+        "B": "menumpuk plastik di selokan",
+        "C": "menutup seluruh jendela rumah selamanya",
+        "D": "menguras bak mandi dan mengubur barang bekas penampung air"
+      },
+      "kunci": "D",
+      "pembahasan": "Menguras bak mandi, menutup penampungan air, dan mendaur ulang barang bekas mencegah sarang nyamuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-8-1-pg-17",
+      "indikator": "Memecahkan masalah kebiasaan tidak teratur",
+      "soal": "Andi sering terlambat bangun pagi sehingga hampir ketinggalan salat Subuh dan terlambat ke sekolah. Nasihat hidup teratur untuk Andi adalah ....",
+      "pilihan": {
+        "A": "tidur malam lebih awal jam 21.00 dan menyalakan alarm bangun pagi",
+        "B": "terus bermain ponsel sampai jam sebelas malam",
+        "C": "meminta ibunya memarahi guru di sekolah",
+        "D": "tidak usah mandi pagi agar cepat sampai sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Tidur cukup lebih awal adalah cara hidup teratur agar bisa bangun pagi tepat waktu.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-8-1-pg-18",
+      "indikator": "Menunjukkan sikap tepat melihat sampah di musala",
+      "soal": "Di teras musala sekolah ada bungkus permen berserakan padahal hari ini bukan jadwal piketmu. Sikap anak berakhlak terpuji adalah ....",
+      "pilihan": {
+        "A": "membiarkannya karena bukan tugas piketmu",
+        "B": "langsung memungut dan membuangnya ke tempat sampah",
+        "C": "menendang bungkus itu ke luar teras",
+        "D": "melaporkan semua siswa ke kepala sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Menjaga kebersihan tempat ibadah tidak perlu menunggu jadwal piket, melainkan kepedulian bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-8-1-pg-19",
+      "indikator": "Menghubungkan kebersihan dan kekhusyukan ibadah",
+      "soal": "Mengapa seseorang merasa lebih tenang dan nyaman beribadah ketika sajadah, mukena, atau sarungnya bersih dan harum?",
+      "pilihan": {
+        "A": "Karena teman-teman akan memberi banyak uang",
+        "B": "Karena tidak perlu membaca doa lagi",
+        "C": "Karena kebersihan merupakan syarat sah salat serta membuat hati khusyuk",
+        "D": "Karena salat menjadi lebih cepat selesai dalam satu detik"
+      },
+      "kunci": "C",
+      "pembahasan": "Kebersihan dari najis merupakan syarat sah salat, sedangkan rapi dan harum membantu hati khusyuk.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-8-1-pg-20",
+      "indikator": "Mengevaluasi manfaat hidup rapi di kelas",
+      "soal": "Jika semua buku cerita di pojok baca kelas dikembalikan ke rak sesuai jenisnya setelah dibaca, manfaat yang dirasakan kelas adalah ....",
+      "pilihan": {
+        "A": "tidak ada anak yang boleh meminjam buku",
+        "B": "rak buku cepat rusak dan penuh debu",
+        "C": "guru harus membeli buku baru setiap minggu",
+        "D": "buku tetap awet, ruang tampak rapi, dan mudah dicari teman berikutnya"
+      },
+      "kunci": "D",
+      "pembahasan": "Merapikan kembali buku setelah dibaca menjaga keawetan buku serta memudahkan pembaca berikutnya.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-8-1-ur-1",
+      "indikator": "Menulis kembali pengertian hidup bersih, rapi, dan teratur",
+      "soal": "Tuliskan kembali arti perbedaan gaya hidup bersih, gaya hidup rapi, dan gaya hidup teratur!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Hidup bersih adalah menjaga diri dan lingkungan dari kotoran/najis; hidup rapi adalah menata barang di tempatnya semula; hidup teratur adalah menjalankan kegiatan sesuai jadwal tepat waktu.",
+      "pedoman": "Bersih (3), rapi (3), teratur (4)."
+    },
+    {
+      "id": "pai-8-1-ur-2",
+      "indikator": "Menuliskan hadis kebersihan",
+      "soal": "Tuliskan kembali arti sabda Nabi Muhammad saw. tentang hubungan kebersihan dan iman!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kebersihan adalah sebagian dari iman (An-nazhafatu minal iman).",
+      "pedoman": "Isi pesan tepat = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-3",
+      "indikator": "Menyebutkan cara menjaga kebersihan tubuh",
+      "soal": "Tuliskan empat cara menjaga kebersihan badan setiap hari!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Mandi dua kali sehari pakai sabun, 2) Menggosok gigi setelah makan dan sebelum tidur, 3) Mencuci rambut (keramas), 4) Memotong kuku dan mencuci tangan pakai sabun.",
+      "pedoman": "Empat kebiasaan bersih badan = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-4",
+      "indikator": "Menyebutkan contoh hidup rapi di rumah",
+      "soal": "Sebutkan tiga contoh perilaku hidup rapi yang kamu lakukan di kamar dan ruang tamu!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Merapikan tempat tidur dan melipat selimut, 2) Meletakkan buku di rak meja belajar, 3) Merapikan mainan dan sepatu di tempatnya.",
+      "pedoman": "Tiga contoh rapi di rumah = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-5",
+      "indikator": "Menuliskan contoh hidup teratur harian",
+      "soal": "Tuliskan urutan jadwal hidup teraturmu mulai dari bangun tidur hingga berangkat ke sekolah!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Bangun pagi, berdoa dan merapikan tempat tidur, salat Subuh, mandi dan memakai seragam rapi, sarapan, berpamitan, lalu berangkat tepat waktu.",
+      "pedoman": "Urutan logis dan teratur = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-6",
+      "indikator": "Menjelaskan tujuan menjaga kebersihan pakaian saat salat",
+      "soal": "Mengapa pakaian yang kita pakai untuk salat wajib bersih dan suci dari najis?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena suci badan, pakaian, dan tempat dari najis adalah salah satu syarat sah salat serta wujud penghormatan kepada Allah Swt.",
+      "pedoman": "Menyebutkan syarat sah salat = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-7",
+      "indikator": "Memberi contoh hidup teratur di sekolah",
+      "soal": "Tuliskan dua contoh gaya hidup teratur yang wajib dilakukan siswa di sekolah!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Datang sebelum bel masuk berbunyi, antre dengan tertib saat membeli jajanan atau cuci tangan, serta mengerjakan piket sesuai jadwal.",
+      "pedoman": "Dua contoh tepat = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-8",
+      "indikator": "Menyebutkan manfaat lingkungan bersih",
+      "soal": "Sebutkan dua manfaat jika halaman rumah dan sekolah selalu bersih dari sampah dan genangan air!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Lingkungan menjadi indah dan nyaman dipandang serta terhindar dari nyamuk, lalat, dan penyakit.",
+      "pedoman": "Nyaman/indah (5) + sehat bebas penyakit (5)."
+    },
+    {
+      "id": "pai-8-1-ur-9",
+      "indikator": "Menjelaskan sikap terhadap barang setelah dipakai",
+      "soal": "Apa yang harus kamu lakukan segera setelah selesai membaca buku cerita atau bermain?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mengembalikan buku ke rak buku atau menyimpan mainan kembali ke kotaknya dengan rapi.",
+      "pedoman": "Mengembalikan ke tempatnya = skor 10."
+    },
+    {
+      "id": "pai-8-1-ur-10",
+      "indikator": "Menghubungkan tidur cukup dengan kedisiplinan",
+      "soal": "Mengapa tidur malam tidak boleh terlalu larut bagi anak kelas 2 SD?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar badan tetap sehat, cukup istirahat, bisa bangun pagi untuk salat Subuh, dan tidak mengantuk saat belajar di sekolah.",
+      "pedoman": "Kesehatan (5) + bangun tepat waktu/fokus belajar (5)."
+    }
+  ]
+}

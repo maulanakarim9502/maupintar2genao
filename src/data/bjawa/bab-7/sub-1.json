@@ -1,0 +1,526 @@
+{
+  "id": "bjawa-7-1",
+  "mapelId": "bjawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 7,
+  "babJudul": "Karang Kitri",
+  "subBabNo": 1,
+  "subBabJudul": "Tanduran Karang Kitri, Tembang Dolanan & Geguritan",
+  "verifikasi": true,
+  "cp": [
+    "CP Muatan Lokal Bahasa Jawa Fase A (Pergub Jatim No. 19 Tahun 2014)"
+  ],
+  "atp": [
+    "Menjelaskan pengertian karang kitri dan mengelompokkan jenis tanaman pekarangan (woh-wohan, sayuran, kembang, apotek urip/toga).",
+    "Mengenal cara merawat tanaman karang kitri serta manfaatnya bagi keluarga.",
+    "Mengenal tembang dolanan anak Jawa (Kodhok Ngorek, Mentok-Mentok, Cublak-Cublak Suweng) lan dasar maca geguritan (4W)."
+  ],
+  "modulPorong": "Disusun sesuai Tantri Basa Jawa Timur Kelas 2 Wulangan 7, ATP Sidoarjo, lan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 2 SD/MI",
+      "penulis": "Tim Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 7 (Hal. 123–146)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Karang Kitri",
+      "arti": "Pekarangan omah sing ditanduri maneka warna tanduran sing ana paedahe (woh-wohan, sayuran, obat, kembang).",
+      "contohKalimat": "Pekarangan omahe Pak Budi dadi karang kitri amarga kebak wit pelem, gedhang, lan jahe."
+    },
+    {
+      "istilah": "Apotek Urip (TOGA)",
+      "arti": "Tanduran obat kulawarga sing ditandur ing pekarangan, kayata jahe, kunir, kencur, lan godhong sirih.",
+      "contohKalimat": "Kunir lan jahe ing karang kitri kalebu apotek urip kanggo njaga kesehatan."
+    },
+    {
+      "istilah": "Woh-wohan & Sayuran",
+      "arti": "Woh-wohan tegese buah-buahan (pelem, gedhang, kates); sayuran tuladhane bayem, kangkung, lan terong.",
+      "contohKalimat": "Wit pelem lan gedhang ngasilake woh-wohan sing manis rasane."
+    },
+    {
+      "istilah": "Tembang Dolanan",
+      "arti": "Lagu bocah tradisional Jawa sing ditembangake karo dolanan bebarengan kanthi ati seneng.",
+      "contohKalimat": "Bocah-bocah nembang dolanan \"Mentok-Mentok\" lan \"Kodhok Ngorek\" ing latar."
+    },
+    {
+      "istilah": "Geguritan (Puisi Jawa)",
+      "arti": "Puisi Basa Jawa gagrag anyar; maca geguritan kudu nggatekake 4W (Wicara, Wirama, Wirasa, Wiraga).",
+      "contohKalimat": "Siti maca geguritan babagan tanduran karang kitri kanthi swara cetha."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Tanduran apa wae sing ditandur ing pekarangan omah utawa pot ing sekitarmu?",
+    "Tembang dolanan Jawa apa sing paling disenengi lan sering dinyanyekake bareng kanca?"
+  ],
+  "pengertian": "Karang kitri yaiku tanduran maneka warna sing ditandur ing pekarangan kiwa-tengene omah kanggo kaperluan kulawarga (woh-wohan, sayuran, apotek urip/obat, lan kembang hias). Ing Wulangan 7 iki uga sinau tembang dolanan lan cara maca geguritan (4W).",
+  "contohNyata": [
+    "Ing pekarangan warga Porong, ana wit gedhang (pisang), wit pelem (mangga), kates (pepaya), lan tanduran apotek urip jahe sarta kunir.",
+    "Saben esuk lan sore, Rini nyirami tanduran cabe lan bayem ing pot polybag sarta nyabuti suket liar.",
+    "Kanca-kanca kelas 2 nembang \"Kodhok Ngorek\" lan \"Mentok-Mentok\" ing lapangan nalika ngaso.",
+    "Nalika lomba maca geguritan, Bima nggatekake ucapan cetha (Wicara) lan gerakan awak sing luwes (Wiraga)."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Kelompok Tanduran ing Karang Kitri"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: 4 Jenis Tanduran Karang Kitri",
+      "header": [
+        "Kelompok Tanduran",
+        "Tuladha ing Basa Jawa & Indonesia",
+        "Kegunaane"
+      ],
+      "rows": [
+        [
+          "Woh-wohan (Buah)",
+          "Pelem (mangga), gedhang (pisang), kates (pepaya), blimbing, jambu",
+          "Dipangan minangka sumber vitamin lan bisa didol"
+        ],
+        [
+          "Sayuran",
+          "Bayem, kangkung, terong, lombok (cabai), tomat, kacang dawa",
+          "Dimasak ibu kanggo lawuh saben dina sing irit lan sehat"
+        ],
+        [
+          "Apotek Urip (TOGA)",
+          "Jahe, kunir (kunyit), kencur, laos, sereh, suruh (sirih)",
+          "Obat alami lan bumbu pawon (jamu tradisional)"
+        ],
+        [
+          "Kembang / Pasren",
+          "Mlathi (melati), mawar, kamboja, soka",
+          "Nggawe pekarangan asri, endah, lan wangi"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tembang Dolanan lan Teknik Maca Geguritan (4W)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Patokan 4W Nalika Maca Geguritan (Puisi Jawa):",
+      "items": [
+        "Wicara: lafal utawa pangucape tembung kudu cetha (fasih) lan gampang dirungokake.",
+        "Wirama: lagune swara, dhuwur-cendheke intonasi, lan cepet-alonne maca kudu pas.",
+        "Wirasa: pangrasane (ekspresi ati seneng, sedhih, utawa semangat) kudu cocog karo isine geguritan.",
+        "Wiraga: solah bawa awak (polatan rai lan gerakan tangan) kudu luwes alami ora kaku."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Karang kitri yaiku tanduran warna-warna ing pekarangan omah (woh-wohan, sayuran, apotek urip, lan kembang).",
+    "Tuladha tanduran apotek urip (obat): jahe, kunir, kencur, laos, lan godhong suruh.",
+    "Cara ngopeni karang kitri: disirami saben esuk/sore, diwenehi rabuk (pupuk) kompos, lan dibubuti suket liare.",
+    "Tuladha tembang dolanan Jawa: Kodhok Ngorek, Mentok-Mentok, Cublak-Cublak Suweng, Gajah-Gajah.",
+    "Patokan maca geguritan (4W): Wicara (ucapan cetha), Wirama (lagu swara), Wirasa (penghayatan), Wiraga (gerak awak)."
+  ],
+  "tahukahKamu": "Basa Jawa duwe jeneng kembang sing unik banget! Kembang gedhang diarani ontong/tuntut, kembang pari diarani tepus, dene kembang krambil (kelapa) diarani manggar!",
+  "rangkuman": [
+    "Nandur karang kitri ing pekarangan utawa pot njaga ketersediaan pangan sehat lan ngirit blanja ibu.",
+    "Apotek urip kayata jahe lan kunir banget migunani kanggo obat tradisional kulawarga.",
+    "Tembang dolanan lan geguritan nguri-uri kabudayan Jawa wiwit kelas 2 SD."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bjawa_karang_kitri_1796984352785.jpg",
+      "caption": "Suasana pekarangan karang kitri ing Jawa Timur sing resik, asri, lan akeh tanduran woh-wohan.",
+      "alt": "Ilustrasi pekarangan rumah Jawa asri berisi tanaman karang kitri dan anak menyapu halaman",
+      "prompt": "Clean flat vector illustration on pure white background of an Indonesian Javanese tidy yard with banana, mango trees, medicinal plants, and child sweeping cleanly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjawa-7-1-pg-1",
+      "indikator": "Menyebutkan pengertian karang kitri",
+      "soal": "Pekarangan omah sing ditanduri maneka warna tanduran sing migunani kayata woh-wohan, sayuran, lan obat kulawarga diarani ....",
+      "pilihan": {
+        "A": "karang kitri",
+        "B": "lapangan bal-balan",
+        "C": "pasar kewan",
+        "D": "gedhong sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Karang kitri tegese pekarangan sing ditanduri tanduran produktif lan migunani.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-2",
+      "indikator": "Mengartekake jeneng woh-wohan ing Basa Jawa",
+      "soal": "Jeneng woh-wohan ing Basa Jawa: \"pelem\", \"gedhang\", lan \"kates\" ing Basa Indonesia yaiku ....",
+      "pilihan": {
+        "A": "apel, jeruk, lan semangka",
+        "B": "mangga, pisang, lan pepaya",
+        "C": "nanas, anggur, lan salak",
+        "D": "durian, rambutan, lan duku"
+      },
+      "kunci": "B",
+      "pembahasan": "Pelem = mangga, gedhang = pisang, kates = pepaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-3",
+      "indikator": "Menentukan kelompok tanduran apotek urip",
+      "soal": "Tanduran jahe, kunir, kencur, lan godhong suruh ing karang kitri kalebu kelompok tanduran ....",
+      "pilihan": {
+        "A": "wit kayu gedhe",
+        "B": "kembang hias",
+        "C": "apotek urip (tanduran obat kulawarga)",
+        "D": "suket liar"
+      },
+      "kunci": "C",
+      "pembahasan": "Jahe, kunir, kencur, lan suruh migunani kanggo jamu/obat alami saengga diarani apotek urip.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-4",
+      "indikator": "Mengetahui arti tembung rabuk",
+      "soal": "Supaya tanduran ing karang kitri subur lan cepet awoh, saliyane disirami banyu uga diwenehi ....",
+      "pilihan": {
+        "A": "limbah plastik",
+        "B": "pasir panas",
+        "C": "banyu sabun",
+        "D": "rabuk (pupuk kompos/kandang)"
+      },
+      "kunci": "D",
+      "pembahasan": "Rabuk (pupuk) nyedhiyakake nutrisi kanggo pertumbuhan tanduran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-5",
+      "indikator": "Menyebutkan contoh tembang dolanan Jawa",
+      "soal": "Lagu ing ngisor iki sing kalebu tembang dolanan bocah Jawa yaiku ....",
+      "pilihan": {
+        "A": "Kodhok Ngorek, Mentok-Mentok, lan Cublak-Cublak Suweng",
+        "B": "Indonesia Raya lan Garuda Pancasila",
+        "C": "Balonku Ada Lima lan Naik Delman",
+        "D": "Ampar-Ampar Pisang lan Apuse"
+      },
+      "kunci": "A",
+      "pembahasan": "Kodhok Ngorek, Mentok-Mentok, lan Cublak-Cublak Suweng minangka tembang dolanan Jawa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-6",
+      "indikator": "Mengetahui arti tembung geguritan",
+      "soal": "Karya sastra wujud puisi ing Basa Jawa modern (bebas ora kaiket aturan guru wilangan kaya tembang macapat) diarani ....",
+      "pilihan": {
+        "A": "pawarta",
+        "B": "geguritan",
+        "C": "paribasan",
+        "D": "cathetan padinan"
+      },
+      "kunci": "B",
+      "pembahasan": "Geguritan iku puisi Basa Jawa gagrag anyar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-7",
+      "indikator": "Menentukan tegese Wicara ing 4W maca geguritan",
+      "soal": "Nalika maca geguritan kudu nggatekake 4W. Sing diarani \"Wicara\" tegese yaiku ....",
+      "pilihan": {
+        "A": "gerakan tangan lan mlaku",
+        "B": "sandhangan sing dienggo",
+        "C": "pangucape tembung lan vokal kudu cetha (jelas)",
+        "D": "kertas geguritan sing dicetak"
+      },
+      "kunci": "C",
+      "pembahasan": "Wicara tegese kejelasan lafal lan pangucapan tembung nalika maca.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-8",
+      "indikator": "Menentukan cara ngopeni suket ing pot tanduran",
+      "soal": "Yen ing sakubenge tanduran lombok lan bayem tuwuh suket liar (gulma), mula kudu ....",
+      "pilihan": {
+        "A": "disirami rabuk sing akeh",
+        "B": "ditutupi plastik ireng",
+        "C": "diumbar nganti nutupi lombok",
+        "D": "dibubuti (dicabuti) supaya ora ngrebut panganan tanduran"
+      },
+      "kunci": "D",
+      "pembahasan": "Suket liar ngrebut banyu lan rabuk tanduran utama saengga kudu dibubuti.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-7-1-pg-9",
+      "indikator": "Mengetahui arti jeneng kembang gedhang",
+      "soal": "Kembang saka wit gedhang sing asring bisa dimasak dadi jangan enak ing Jawa Timur diarani ....",
+      "pilihan": {
+        "A": "ontong (tuntut / jantung pisang)",
+        "B": "manggar",
+        "C": "bluluk",
+        "D": "dami"
+      },
+      "kunci": "A",
+      "pembahasan": "Kembang wit gedhang diarani ontong utawa jantung pisang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-10",
+      "indikator": "Menentukan unsur Wiraga lan Wirasa ing geguritan",
+      "soal": "Polatan rai (ekspresi wajah) lan obahing awak utawa tangan sing selaras karo isine geguritan diarani ....",
+      "pilihan": {
+        "A": "Wicara",
+        "B": "Wiraga",
+        "C": "Wirama",
+        "D": "Wiyaga"
+      },
+      "kunci": "B",
+      "pembahasan": "Wiraga tegese gerak awak lan mimik raga sing nyengkuyung isi geguritan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-11",
+      "indikator": "Menentukan wektu paling becik nyirami tanduran",
+      "soal": "Wektu sing paling tepat kanggo nyirami tanduran karang kitri supaya banyune ora langsung nguap dening panas yaiku ing ....",
+      "pilihan": {
+        "A": "tengah awan jam 12.00 pas panas banget",
+        "B": "saben jam siji awan",
+        "C": "wayah esuk utawa wayah sore",
+        "D": "tengah wengi jam 01.00"
+      },
+      "kunci": "C",
+      "pembahasan": "Nyirami ing wayah esuk lan sore njaga banyu gampang diserep oyot tanduran.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-12",
+      "indikator": "Mengidentifikasi tembung tanduran bumbu pawon",
+      "soal": "Ibu butuh lombok, tomat, lan terong kanggo gawe sambel. Katelu tanduran kasebut kalebu kelompok ....",
+      "pilihan": {
+        "A": "kembang hias",
+        "B": "wit kayu keras",
+        "C": "pakan iwak",
+        "D": "sayuran lan bumbu pawon"
+      },
+      "kunci": "D",
+      "pembahasan": "Lombok (cabai), tomat, lan terong kalebu tanduran sayuran/bumbu sing gampang ditandur ing pot.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-13",
+      "indikator": "Memahami isi tembang dolanan Mentok-Mentok",
+      "soal": "Tembang dolanan \"Mentok-Mentok tak kandhani, mung solahmu angisin-isini...\" ngelingake bocah supaya ora nduweni sifat ....",
+      "pilihan": {
+        "A": "kesed (malas) lan mung turu ing kandhang wae",
+        "B": "sregep nyambut gawe",
+        "C": "seneng mbantu kanca",
+        "D": "jujur lan pinter"
+      },
+      "kunci": "A",
+      "pembahasan": "Tembang Mentok-Mentok nyindir sifat kesed lan seneng turu-turuan supaya bocah sregep obah lan nyambut gawe.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-14",
+      "indikator": "Menentukan cara nandur yen ora duwe lemah jembar",
+      "soal": "Yen omahe ing tengah kutha ora duwe latar lemah sing jembar, carane tetep nandur karang kitri yaiku ....",
+      "pilihan": {
+        "A": "nandur ing njero lemari klambi",
+        "B": "nggunakake pot, polybag, utawa botol bekas gantung ing teras",
+        "C": "nandur ing dalan aspal umum",
+        "D": "ora usah ngopeni tanduran babar pisan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pot, polybag, lan botol bekas gantung bisa nandur sayuran lan apotek urip ing latar sempit.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-15",
+      "indikator": "Menentukan arti Wirama ing geguritan",
+      "soal": "Dhuwur-cendheke intonasi swara lan cepet-alonne nalika maca geguritan diarani ....",
+      "pilihan": {
+        "A": "Wiraga",
+        "B": "Wicara",
+        "C": "Wirama",
+        "D": "Wiyata"
+      },
+      "kunci": "C",
+      "pembahasan": "Wirama gegandhengan karo irama, jeda, lan intonasi swara nalika maca geguritan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-16",
+      "indikator": "Mengetahui paedah tembang dolanan kanggo bocah",
+      "soal": "Kejaba nggawe ati gembira, dolanan karo nembang tembang dolanan bareng kanca ing latar uga nglatih ....",
+      "pilihan": {
+        "A": "sikap tukaran lan nesu",
+        "B": "rasa wedi metu omah",
+        "C": "awake dhewe dadi kesed sinau",
+        "D": "kerukunan, kekompakan, lan rasa tresna marang budaya Jawa"
+      },
+      "kunci": "D",
+      "pembahasan": "Tembang dolanan ndhidhik bocah rukun, kompak, lan nguri-uri budaya Jawa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-7-1-pg-17",
+      "indikator": "Memecahkan masalah tanduran karang kitri sing alum",
+      "soal": "Tanduran kates lan bayeme Siti ing pot godhonge katon alum (layu) lan lemahe pecah garing banget ing mangsa ketiga. Pitulungan pisanan sing kudu dilakoni Siti yaiku ....",
+      "pilihan": {
+        "A": "nyirami banyu sakcukupe ing wayah sore/esuk lan mindhah pot menyang panggonan rada eyup sementara",
+        "B": "nyiram banyu panas umob menyang oyote",
+        "C": "nggunting kabeh oyote tanduran",
+        "D": "nyemprot nganggo lenga goreng"
+      },
+      "kunci": "A",
+      "pembahasan": "Tanduran alum amarga kurang banyu lan kepanasen; kudu disirami banyu biasa kanthi alon ing esuk/sore.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-7-1-pg-18",
+      "indikator": "Menganalisis manfaat ekonomi lan kesehatan karang kitri",
+      "soal": "Kulawarga Pak Hasan tansah nandur bayem, terong, kates, lan kunir ing karang kitri. Manfaat paling gedhe kanggo kulawarga saben dina yaiku ....",
+      "pilihan": {
+        "A": "kudu tuku kabeh sayuran saben dina menyang kutha adoh",
+        "B": "bisa metik sayuran, woh, lan jamu alami sing seger bebas pestisida sekaligus ngirit dhuwit blanja",
+        "C": "latar omah dadi sempit ora bisa disaponi",
+        "D": "lemut tambah akeh ing jero kamar"
+      },
+      "kunci": "B",
+      "pembahasan": "Karang kitri ngasilake pangan seger sehat ing omah dhewe sarta mbantu ngirit biaya kulawarga.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-7-1-pg-19",
+      "indikator": "Mengevaluasi pembacaan geguritan nganggo 4W",
+      "soal": "Budi maca geguritan babagan sedhihe wit-witan sing ditebangi kanthi swara banter ngguyu-ngguyu lan mlumpat seneng. Unsur 4W sing paling durung pas yaiku ....",
+      "pilihan": {
+        "A": "kalungguhan panggunge",
+        "B": "kertas cathetane",
+        "C": "Wirasa (penghayatan rasa sedhih ora cocog karo ekspresi ngguyu)",
+        "D": "jeneng pangarange"
+      },
+      "kunci": "C",
+      "pembahasan": "Wirasa iku nyocogake penghayatan ati lan mimik karo swasana isi geguritan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-7-1-pg-20",
+      "indikator": "Nyusun pituduh pangopenan wit woh-wohan supaya awoh akeh",
+      "soal": "Urutan tumindak ngopeni tanduran lombok saka wiji nganti awoh sing bener yaiku: (1) Nyirami saben esuk/sore lan mbubuti suket liar, (2) Nyiyapake lemah subur campur rabuk ing pot, (3) Nandur wiji lombok lan diselehake ing panggonan kena srengenge esuk, (4) Metik woh lombok sing wis abang mateng. Urutane yaiku ....",
+      "pilihan": {
+        "A": "(1) - (2) - (3) - (4)",
+        "B": "(3) - (1) - (2) - (4)",
+        "C": "(2) - (1) - (3) - (4)",
+        "D": "(2) - (3) - (1) - (4)"
+      },
+      "kunci": "D",
+      "pembahasan": "Nyiyapake lemah & rabuk (2) -> nandur wiji ing panggonan cukup srengenge (3) -> nyirami & bubut suket (1) -> panen woh mateng (4).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-7-1-ur-1",
+      "indikator": "Nulis maneh tegese karang kitri",
+      "soal": "Tulisen maneh apa tegese karang kitri ing Basa Jawa!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karang kitri yaiku pekarangan omah sing ditanduri maneka warna tanduran sing migunani kayata woh-wohan, sayuran, apotek urip, lan kembang.",
+      "pedoman": "Pekarangan ditanduri maneka tanduran migunani = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-2",
+      "indikator": "Nyebutake patang kelompok tanduran karang kitri",
+      "soal": "Tulisen patang kelompok tanduran karang kitri beserta saben siji tuladhane!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Woh-wohan (pelem/gedhang), 2) Sayuran (bayem/lombok), 3) Apotek urip/TOGA (jahe/kunir), 4) Kembang hias (mlathi/mawar).",
+      "pedoman": "Patang kelompok + tuladha bener = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-3",
+      "indikator": "Nulis maneh patang patokan 4W maca geguritan",
+      "soal": "Tulisen maneh kepanjangan lan tegese 4W nalika maca geguritan!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Wicara = kejelasan ucapan/lafal, 2) Wirama = intonasi lan cepet-alonne swara, 3) Wirasa = penghayatan rasa ati, 4) Wiraga = gerakan awak lan ekspresi rai.",
+      "pedoman": "4W lengkap karo tegese = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-4",
+      "indikator": "Nulis maneh telung cara ngopeni karang kitri",
+      "soal": "Tulisen telung cara ngopeni tanduran ing karang kitri supaya tuwuh subur!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Disirami banyu saben esuk utawa sore, 2) Diwenehi rabuk (pupuk) kompos, 3) Dibubuti suket liare lan diseleh panggonan kena srengenge.",
+      "pedoman": "Telung cara perawatan bener = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-5",
+      "indikator": "Nyebutake 3 tuladha apotek urip lan gunane",
+      "soal": "Tulisen telung jeneng tanduran apotek urip ing karang kitri lan apa gunane kanggo kulawarga!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Jahe, kunir, lan kencur. Gunane kanggo nggawe jamu tradisional, obat alami masuk angin/watuk, lan bumbu masak pawon.",
+      "pedoman": "3 tanduran obat (6) + guna obat/jamu/bumbu (4)."
+    },
+    {
+      "id": "bjawa-7-1-ur-6",
+      "indikator": "Nyebutake telung judhul tembang dolanan Jawa",
+      "soal": "Tulisen maneh telung judhul tembang dolanan bocah Jawa sing kokngerteni!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kodhok Ngorek, Mentok-Mentok, Cublak-Cublak Suweng, Gajah-Gajah, utawa Padhang Bulan.",
+      "pedoman": "Telung judhul tembang dolanan Jawa = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-7",
+      "indikator": "Ngartekake jeneng woh-wohan lan sayuran Jawa",
+      "soal": "Artikna menyang Basa Indonesia: (a) pelem, (b) gedhang, (c) kates, (d) lombok!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) mangga, (b) pisang, (c) pepaya, (d) cabai.",
+      "pedoman": "Saben siji bener = 2,5 poin (total 10)."
+    },
+    {
+      "id": "bjawa-7-1-ur-8",
+      "indikator": "Njelasake nandur ing latar sempit nganggo pot",
+      "soal": "Kepriye carane supaya kulawarga sing omahe ora duwe pekarangan lemah amba tetep bisa nandur karang kitri?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Nandur sayuran utawa obat ing pot, polybag, utawa botol bekas sing digantung ing pager lan teras omah.",
+      "pedoman": "Pot/polybag/wadah gantung = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-9",
+      "indikator": "Nyebutake piwulang apik saka tembang Mentok-Mentok",
+      "soal": "Apa piwulang (pesan) apik kanggo bocah kelas 2 saka tembang dolanan \"Mentok-Mentok\"?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Bocah aja nganti kesed lan mung turu wae kaya mentok ing kandhang, nanging kudu sregep sinau lan nyambut gawe.",
+      "pedoman": "Aja kesed + kudu sregep = skor 10."
+    },
+    {
+      "id": "bjawa-7-1-ur-10",
+      "indikator": "Njelasake manfaat karang kitri kanggo kahanan lingkungan",
+      "soal": "Apa paedahe pekarangan karang kitri kanggo hawa (udara) ing sekitar omah kita?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Hawa ing omah dadi luwih seger, adhem (eyup), asri dipandang, lan kebak oksigen saka tanduran ijo.",
+      "pedoman": "Hawa seger/adhem/oksigen = skor 10."
+    }
+  ]
+}

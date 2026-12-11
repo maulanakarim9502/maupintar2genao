@@ -1,0 +1,529 @@
+{
+  "id": "pancasila-4-1",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Aku Peduli Lingkungan",
+  "subBabNo": 1,
+  "subBabJudul": "Peduli Kebersihan dan Kerja Sama di Sekitar",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Negara Kesatuan Republik Indonesia (NKRI) Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengidentifikasi bagian-bagian lingkungan rumah, sekolah, dan fasilitas umum di sekitar.",
+    "Menyebutkan cara menjaga kebersihan lingkungan rumah, sekolah, dan tempat umum.",
+    "Mempraktikkan kerja sama (gotong royong) menjaga kelestarian lingkungan bersama keluarga dan warga sekitar."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas II",
+      "penulis": "Resha Hadi Sucipto, dkk.",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 4 (Hal. 117–156)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Lingkungan",
+      "arti": "Segala sesuatu yang ada di sekitar manusia, seperti rumah, sekolah, jalan, taman, dan sungai.",
+      "contohKalimat": "Lingkungan yang bersih membuat warga Desa Porong terhindar dari penyakit."
+    },
+    {
+      "istilah": "Gotong Royong",
+      "arti": "Bekerja bersama-sama dengan sukarela demi kepentingan dan kebaikan bersama.",
+      "contohKalimat": "Warga bergotong royong membersihkan selokan sebelum musim hujan tiba."
+    },
+    {
+      "istilah": "Fasilitas Umum",
+      "arti": "Tempat atau sarana yang disediakan untuk digunakan bersama oleh masyarakat, seperti taman, puskesmas, dan masjid.",
+      "contohKalimat": "Kita tidak boleh mencoret-coret dinding taman bermain sebagai fasilitas umum."
+    },
+    {
+      "istilah": "Sampah Organik & Anorganik",
+      "arti": "Organik berasal dari makhluk hidup (daun, sisa makanan) mudah membusuk; anorganik sulit terurai (plastik, kaleng).",
+      "contohKalimat": "Daun mangga kering dimasukkan ke tempat sampah organik."
+    },
+    {
+      "istilah": "Reboisasi / Penghijauan",
+      "arti": "Kegiatan menanam kembali pohon atau tanaman agar udara sejuk dan rindang.",
+      "contohKalimat": "Siswa kelas 2 ikut penghijauan dengan menanam bunga di pot halaman sekolah."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa perbedaan kondisi sungai yang bersih dengan sungai yang dipenuhi sampah plastik?",
+    "Mengapa membersihkan halaman sekolah terasa lebih ringan jika dilakukan bersama-sama?"
+  ],
+  "pengertian": "Peduli lingkungan adalah sikap menjaga kebersihan, kerapian, dan kelestarian alam di rumah, sekolah, dan lingkungan sekitar. Kerja sama atau gotong royong bersama tetangga serta teman membuat lingkungan tetap asri, sehat, dan bebas banjir.",
+  "contohNyata": [
+    "Setiap Minggu pagi, warga Porong Sidoarjo mengadakan kerja bakti membersihkan selokan agar tidak banjir saat hujan.",
+    "Siswa kelas 2 merawat tanaman apotek hidup dan menyirami bunga di depan kelas setiap pagi secara bergiliran.",
+    "Saat berkunjung ke Alun-Alun Sidoarjo, keluarga Rafi selalu membuang bungkus jajanan ke tempat sampah.",
+    "Di rumah, ayah memotong rumput halaman, ibu menyapu teras, dan anak-anak membantu mengelap kaca serta menyiram pot."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Menjaga Kebersihan Rumah dan Sekolah"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Lingkungan tempat tinggal dan belajar harus kita rawat setiap hari. Di rumah, kita membantu orang tua menyapu lantai, membuang sampah pada tempatnya, dan menutup keran air setelah dipakai. Di sekolah, setiap siswa wajib melaksanakan tugas piket kelas, menjaga kebersihan toilet sekolah, serta tidak mencoret meja atau tembok."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Bekerja Sama (Gotong Royong) Menjaga Lingkungan Sekitar"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Manfaat Gotong Royong Membersihkan Lingkungan:",
+      "items": [
+        "Pekerjaan berat menjadi terasa ringan dan cepat selesai.",
+        "Mempererat persaudaraan dan kerukunan antarwarga atau antarteman.",
+        "Menghemat tenaga serta biaya karena dikerjakan bersama.",
+        "Menciptakan lingkungan sehat, sejuk, indah, dan bebas sarang nyamuk maupun banjir."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Mengenal Lingkungan Alami dan Lingkungan Buatan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Contoh Lingkungan Alam dan Lingkungan Buatan di Sekitar Kita",
+      "header": [
+        "Jenis Lingkungan",
+        "Pengertian Singkat",
+        "Contoh di Sidoarjo & Sekitarnya"
+      ],
+      "rows": [
+        [
+          "Lingkungan Alam",
+          "Terbentuk secara alami oleh ciptaan Tuhan",
+          "Sungai Brantas/Porong, laut selat Madura, sawah, pepohonan"
+        ],
+        [
+          "Lingkungan Buatan",
+          "Dibuat oleh tangan manusia untuk kebutuhan hidup",
+          "Rumah, gedung sekolah, jembatan, jalan raya, taman bermain, pasar"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aturan Emas Peduli Fasilitas Umum",
+      "isi": "Ketika berada di taman kota, posyandu, stasiun, atau halte bus, jagalah agar fasilitas umum tetap utuh: jangan merusak bangku taman, jangan menginjak tanaman hias, dan jangan membuang sampah ke saluran air atau sungai."
+    }
+  ],
+  "hafalkan": [
+    "Peduli lingkungan artinya ikut menjaga kebersihan, merawat tanaman, dan tidak merusak fasilitas sekitar.",
+    "Gotong royong adalah bekerja bersama-sama dengan sukarela demi kebaikan bersama.",
+    "Manfaat kerja sama: pekerjaan berat jadi ringan, cepat selesai, dan mempererat persaudaraan.",
+    "Lingkungan alam diciptakan Tuhan (sungai, laut, hutan); lingkungan buatan dibuat manusia (sekolah, rumah, jembatan, taman).",
+    "Cara mencegah banjir dan nyamuk: buang sampah pada tempatnya, bersihkan selokan, dan tanam pohon penghijauan."
+  ],
+  "tahukahKamu": "Setiap tanggal 5 Juni diperingati sebagai Hari Lingkungan Hidup Sedunia. Menanam satu pohon di halaman rumah membantu menghasilkan udara segar (oksigen) bagi kita semua!",
+  "rangkuman": [
+    "Menjaga kebersihan rumah, sekolah, dan fasilitas umum merupakan tanggung jawab kita semua.",
+    "Gotong royong merupakan ciri khas bangsa Indonesia sesuai nilai Pancasila.",
+    "Merawat tanaman dan tidak membuang sampah ke sungai membuat lingkungan tetap indah dan aman dari banjir."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pancasila_gotong_royong_1796563862110.jpg",
+      "caption": "Siswa SD berbeda suku dan agama bekerja sama merawat taman sekolah dengan rukun.",
+      "alt": "Ilustrasi anak SD Indonesia gotong royong dan hidup rukun di sekolah",
+      "prompt": "Clean flat vector educational illustration on white background of diverse Indonesian elementary school children working together happily cleaning and watering the school garden",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pancasila-4-1-pg-1",
+      "indikator": "Menyebutkan arti gotong royong",
+      "soal": "Kegiatan mengerjakan sesuatu secara bersama-sama dengan sukarela demi kebaikan bersama disebut ....",
+      "pilihan": {
+        "A": "gotong royong",
+        "B": "persaingan bebas",
+        "C": "bermalas-malasan",
+        "D": "bekerja sendiri"
+      },
+      "kunci": "A",
+      "pembahasan": "Gotong royong berarti bekerja bersama secara sukarela demi kepentingan bersama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-2",
+      "indikator": "Menentukan kewajiban siswa dalam piket kelas",
+      "soal": "Agar lantai ruang kelas selalu bersih dan nyaman dipakai belajar, siswa secara bergiliran melaksanakan ....",
+      "pilihan": {
+        "A": "upacara bendera",
+        "B": "piket kebersihan kelas",
+        "C": "lomba lari cepat",
+        "D": "tidur siang"
+      },
+      "kunci": "B",
+      "pembahasan": "Piket kelas adalah jadwal bergilir siswa untuk menjaga kebersihan ruang kelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-3",
+      "indikator": "Menentukan tempat membuang sampah yang benar",
+      "soal": "Setelah selesai minum es dalam kemasan gelas plastik di taman, sampahnya harus dibuang ke ....",
+      "pilihan": {
+        "A": "selokan air depan taman",
+        "B": "bawah kursi taman",
+        "C": "tempat sampah yang tersedia",
+        "D": "tengah jalan raya"
+      },
+      "kunci": "C",
+      "pembahasan": "Membuang sampah ke tempat sampah mencegah lingkungan kotor dan selokan tersumbat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-4",
+      "indikator": "Menyebutkan contoh lingkungan alam",
+      "soal": "Berikut ini yang termasuk contoh lingkungan alam ciptaan Tuhan adalah ....",
+      "pilihan": {
+        "A": "gedung sekolah",
+        "B": "jembatan layang",
+        "C": "pasar tradisional",
+        "D": "sungai dan pegunungan"
+      },
+      "kunci": "D",
+      "pembahasan": "Sungai dan pegunungan terbentuk secara alami sebagai lingkungan alam ciptaan Tuhan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-5",
+      "indikator": "Menyebutkan contoh lingkungan buatan",
+      "soal": "Berikut ini yang termasuk lingkungan buatan manusia adalah ....",
+      "pilihan": {
+        "A": "taman bermain, jembatan, dan rumah tinggal",
+        "B": "samudra luas dan awan",
+        "C": "gunung berapi dan air terjun",
+        "D": "hutan belantara alami"
+      },
+      "kunci": "A",
+      "pembahasan": "Taman bermain, jembatan, dan rumah dibuat oleh manusia sehingga disebut lingkungan buatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-6",
+      "indikator": "Menjelaskan manfaat menyiram tanaman sekolah",
+      "soal": "Tanaman bunga di depan kelas sebaiknya disiram secara rutin agar ....",
+      "pilihan": {
+        "A": "cepat layu dan kering",
+        "B": "tumbuh subur, berbunga indah, dan udara terasa sejuk",
+        "C": "daunnya berubah menjadi batu",
+        "D": "banyak sampah berterbangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Menyiram tanaman membuatnya tumbuh subur serta membuat lingkungan sekolah asri dan sejuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-7",
+      "indikator": "Menyebutkan akibat membuang sampah ke sungai",
+      "soal": "Kebiasaan buruk membuang sampah plastik ke selokan atau sungai dapat menyebabkan bencana ....",
+      "pilihan": {
+        "A": "kekeringan di gunung",
+        "B": "gempa bumi",
+        "C": "banjir saat hujan deras tiba",
+        "D": "gerhana matahari"
+      },
+      "kunci": "C",
+      "pembahasan": "Sampah menyumbat aliran sungai dan selokan sehingga air meluap menyebabkan banjir.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-8",
+      "indikator": "Menyebutkan sikap menjaga fasilitas umum",
+      "soal": "Ketika bermain di taman kota, sikap anak yang peduli fasilitas umum adalah ....",
+      "pilihan": {
+        "A": "mencoret tembok taman memakai spidol",
+        "B": "memetik seluruh bunga di pot",
+        "C": "menginjak-injak rumput hias yang diberi papan larangan",
+        "D": "menggunakan ayunan dengan tertib dan menjaga kebersihan taman"
+      },
+      "kunci": "D",
+      "pembahasan": "Menjaga alat permainan tetap utuh dan taman tetap bersih merupakan tanggung jawab bersama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-4-1-pg-9",
+      "indikator": "Menyebutkan manfaat gotong royong",
+      "soal": "Salah satu manfaat utama bekerja sama membersihkan halaman sekolah adalah ....",
+      "pilihan": {
+        "A": "pekerjaan terasa lebih ringan dan selesai lebih cepat",
+        "B": "teman-teman menjadi saling bermusuhan",
+        "C": "sampah bertambah menumpuk",
+        "D": "halaman menjadi semakin kotor"
+      },
+      "kunci": "A",
+      "pembahasan": "Kerja sama membagi tugas sehingga pekerjaan berat menjadi ringan dan cepat tuntas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-10",
+      "indikator": "Membedakan sampah organik dan anorganik",
+      "soal": "Contoh sampah organik yang berasal dari tumbuhan dan mudah membusuk adalah ....",
+      "pilihan": {
+        "A": "botol plastik bekas",
+        "B": "daun kering dan kulit buah pisang",
+        "C": "kaleng minuman bekas",
+        "D": "pecahan kaca jendela"
+      },
+      "kunci": "B",
+      "pembahasan": "Daun kering dan sisa buah adalah sampah organik yang dapat dijadikan pupuk kompos.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-11",
+      "indikator": "Mengidentifikasi peran anak dalam kerja bakti keluarga",
+      "soal": "Pada hari Minggu keluarga Pak Andi membersihkan rumah. Tugas yang paling sesuai dikerjakan anak kelas 2 SD adalah ....",
+      "pilihan": {
+        "A": "memanjat atap genteng rumah yang tinggi",
+        "B": "memperbaiki tiang listrik di jalan raya",
+        "C": "menyapu lantai teras, merapikan mainan, dan menyirami tanaman pot",
+        "D": "mengangkat lemari kayu yang sangat berat sendirian"
+      },
+      "kunci": "C",
+      "pembahasan": "Anak kelas 2 dapat membantu pekerjaan aman sesuai usianya seperti menyapu teras dan menyiram pot.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-12",
+      "indikator": "Menghemat penggunaan air bersih",
+      "soal": "Setelah selesai mencuci tangan di wastafel sekolah, perbuatan peduli lingkungan yang benar adalah ....",
+      "pilihan": {
+        "A": "membiarkan air keran mengalir terus",
+        "B": "memainkan selang air untuk menyiram dinding",
+        "C": "membuang tisu bekas ke dalam bak wastafel",
+        "D": "segera memutar keran air hingga tertutup rapat"
+      },
+      "kunci": "D",
+      "pembahasan": "Menutup keran rapat setelah dipakai menghemat persediaan air bersih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-13",
+      "indikator": "Mengenal manfaat pohon di sekitar sekolah",
+      "soal": "Pepohonan hijau yang tumbuh rindang di halaman sekolah sangat berguna karena menghasilkan ....",
+      "pilihan": {
+        "A": "oksigen untuk udara segar dan tempat berteduh yang sejuk",
+        "B": "asap tebal yang membuat sesak napas",
+        "C": "suara bising sepanjang hari",
+        "D": "genangan lumpur di lantai kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Tumbuhan hijau menghasilkan oksigen yang membuat udara bersih dan teduh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-14",
+      "indikator": "Menjaga kebersihan toilet sekolah",
+      "soal": "Sesudah menggunakan toilet (kamar mandi) di sekolah, siswa wajib ....",
+      "pilihan": {
+        "A": "langsung keluar tanpa menyiram",
+        "B": "menyiram hingga bersih dan memastikan keran tertutup",
+        "C": "membuang plastik ke dalam lubang toilet",
+        "D": "menggambar di balik pintu kamar mandi"
+      },
+      "kunci": "B",
+      "pembahasan": "Menyiram bersih setelah memakai toilet menjaga kesehatan bersama seluruh warga sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-15",
+      "indikator": "Memahami tanggung jawab terhadap kebersihan kelas",
+      "soal": "Jika meja belajarmu di kelas kotor terkena tumpahan air minum, tindakan bertanggung jawab adalah ....",
+      "pilihan": {
+        "A": "membiarkannya lalu pindah ke meja teman",
+        "B": "menuduh teman sebelah yang menumpahkan",
+        "C": "segera mengambil kain lap dan mengeringkan meja",
+        "D": "menyobek buku untuk menutupi air"
+      },
+      "kunci": "C",
+      "pembahasan": "Segera membersihkan tumpahan sendiri melatih tanggung jawab dan kepedulian lingkungan kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-16",
+      "indikator": "Menentukan contoh penghijauan sederhana",
+      "soal": "Jika halaman rumah sempit dan tidak memiliki tanah luas, cara tetap melakukan penghijauan adalah ....",
+      "pilihan": {
+        "A": "menebang seluruh tanaman tetangga",
+        "B": "menutupi seluruh teras dengan sampah plastik",
+        "C": "tidak menanam tanaman sama sekali",
+        "D": "menanam bunga atau tanaman obat dalam pot gantung dan polybag"
+      },
+      "kunci": "D",
+      "pembahasan": "Pot dan polybag memudahkan kita menanam meski halaman rumah tidak luas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-4-1-pg-17",
+      "indikator": "Memecahkan masalah pembagian tugas piket",
+      "soal": "Saat jadwal kerja bakti kelas, empat siswa saling berebut ingin memakai sapu yang sama sehingga tidak ada yang membersihkan papan tulis dan meja. Solusi terbaik adalah ....",
+      "pilihan": {
+        "A": "membagi tugas adil melalui kesepakatan: ada yang menyapu, menghapus papan, dan mengelap meja",
+        "B": "membatalkan kegiatan piket agar semua pulang cepat",
+        "C": "bertengkar memperebutkan sapu sampai rusak",
+        "D": "menyuruh satu anak saja mengerjakan semuanya"
+      },
+      "kunci": "A",
+      "pembahasan": "Pembagian tugas yang adil membuat kerja sama berjalan lancar dan setiap sudut kelas bersih.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-18",
+      "indikator": "Menilai dampak lingkungan kotor terhadap kesehatan",
+      "soal": "Mengapa menumpuk kaleng bekas dan membiarkan sampah berceceran di halaman sekolah berbahaya bagi siswa?",
+      "pilihan": {
+        "A": "Karena dapat mengundang lalat, tikus, dan nyamuk penyebab penyakit seperti demam berdarah",
+        "B": "Karena kaleng bekas akan berubah menjadi pohon besar",
+        "C": "Karena membuat nilai pelajaran matematika menjadi turun otomatis",
+        "D": "Karena sampah bisa membuat bangunan sekolah terbang"
+      },
+      "kunci": "A",
+      "pembahasan": "Tumpukan sampah dan genangan air pada kaleng bekas menjadi sarang kuman dan nyamuk Aedes aegypti.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-19",
+      "indikator": "Menerapkan kepedulian lingkungan saat wisata daerah",
+      "soal": "Saat berwisata ke kolam atau sungai di Sidoarjo, Budi melihat pengunjung meninggalkan kantong plastik di pinggir sungai. Sikap peduli Budi adalah ....",
+      "pilihan": {
+        "A": "menambah membuang bungkus jajannya di tempat yang sama",
+        "B": "memungut sampah tersebut jika aman dan memasukkannya ke tempat sampah terdekat",
+        "C": "mendorong plastik itu masuk ke dalam air sungai",
+        "D": "berlari menjauh sambil tertawa"
+      },
+      "kunci": "B",
+      "pembahasan": "Memungut sampah ke tempat sampah menjaga kebersihan lingkungan sungai agar tetap asri.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-4-1-pg-20",
+      "indikator": "Menganalisis nilai Pancasila dalam gotong royong lingkungan",
+      "soal": "Warga satu kampung dari berbagai suku dan agama kompak membersihkan selokan tanpa menerima bayaran. Perilaku tersebut mencerminkan nilai luhur ....",
+      "pilihan": {
+        "A": "persaingan antar tetangga",
+        "B": "sikap mementingkan diri sendiri",
+        "C": "rasa malas bekerja",
+        "D": "gotong royong dan kepedulian sosial demi kepentingan bersama"
+      },
+      "kunci": "D",
+      "pembahasan": "Kerja bakti sukarela tanpa membeda-bedakan latar belakang adalah wujud nyata gotong royong Pancasila.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-4-1-ur-1",
+      "indikator": "Menulis kembali pengertian peduli lingkungan",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan sikap peduli lingkungan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Peduli lingkungan adalah sikap menjaga kebersihan, kerapian, dan kelestarian alam di rumah, sekolah, serta fasilitas umum di sekitar kita.",
+      "pedoman": "Pengertian jelas mencakup kebersihan dan pelestarian = skor 10."
+    },
+    {
+      "id": "pancasila-4-1-ur-2",
+      "indikator": "Menulis kembali pengertian gotong royong",
+      "soal": "Tuliskan kembali arti dari gotong royong dan sebutkan tiga manfaatnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Gotong royong adalah bekerja bersama-sama dengan sukarela demi kebaikan bersama. Manfaatnya: pekerjaan berat menjadi ringan, cepat selesai, dan mempererat persaudaraan.",
+      "pedoman": "Arti (4) + 3 manfaat (6)."
+    },
+    {
+      "id": "pancasila-4-1-ur-3",
+      "indikator": "Membedakan lingkungan alam dan lingkungan buatan",
+      "soal": "Jelaskan perbedaan lingkungan alam dan lingkungan buatan beserta masing-masing dua contohnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Lingkungan alam terbentuk alami ciptaan Tuhan, contohnya sungai dan laut. Lingkungan buatan dibuat oleh manusia, contohnya sekolah dan jembatan.",
+      "pedoman": "Alam + 2 contoh (5), Buatan + 2 contoh (5)."
+    },
+    {
+      "id": "pancasila-4-1-ur-4",
+      "indikator": "Menuliskan cara menjaga kebersihan sekolah",
+      "soal": "Tuliskan empat cara siswa kelas 2 menjaga kebersihan dan kerapian lingkungan sekolah!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Membuang sampah di tempat sampah, 2) Melaksanakan piket kelas sesuai jadwal, 3) Menyiram tanaman di pot halaman, 4) Tidak mencoret meja, kursi, dan dinding.",
+      "pedoman": "Empat cara benar = skor 10."
+    },
+    {
+      "id": "pancasila-4-1-ur-5",
+      "indikator": "Membedakan sampah organik dan anorganik",
+      "soal": "Tuliskan kembali perbedaan sampah organik dan sampah anorganik beserta contohnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Sampah organik berasal dari makhluk hidup dan mudah membusuk (contoh: daun kering, sisa makanan). Sampah anorganik sulit membusuk/terurai (contoh: botol plastik, kaleng).",
+      "pedoman": "Organik + contoh (5), Anorganik + contoh (5)."
+    },
+    {
+      "id": "pancasila-4-1-ur-6",
+      "indikator": "Menjelaskan bahaya membuang sampah di selokan",
+      "soal": "Apa yang dapat terjadi apabila warga sering membuang sampah plastik ke dalam selokan atau sungai?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Aliran air tersumbat sehingga air meluap menyebabkan banjir, lingkungan berbau busuk, dan menjadi sarang nyamuk penyebab penyakit.",
+      "pedoman": "Banjir + bau/penyakit = skor 10."
+    },
+    {
+      "id": "pancasila-4-1-ur-7",
+      "indikator": "Menyebutkan peran anak dalam kerja bakti rumah",
+      "soal": "Berikan dua contoh pekerjaan bersih-bersih rumah yang aman dilakukan anak kelas 2 saat membantu orang tua!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menyapu teras, mengelap meja, merapikan rak sepatu, atau menyirami tanaman bunga di halaman.",
+      "pedoman": "Dua pekerjaan aman anak kelas 2 = skor 10."
+    },
+    {
+      "id": "pancasila-4-1-ur-8",
+      "indikator": "Menjaga kelestarian fasilitas umum",
+      "soal": "Tuliskan dua contoh sikap baik saat kamu berkunjung ke taman bermain atau alun-alun kota!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Membuang sampah ke tempat sampah, tidak menginjak bunga taman, dan bermain ayunan secara bergantian dengan tertib.",
+      "pedoman": "Dua sikap baik di fasilitas umum = skor 10."
+    },
+    {
+      "id": "pancasila-4-1-ur-9",
+      "indikator": "Menjelaskan manfaat menanam pohon",
+      "soal": "Mengapa menanam tanaman atau pohon di sekitar rumah dan sekolah sangat bermanfaat bagi manusia?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena tumbuhan menghasilkan udara segar (oksigen), membuat lingkungan teduh dan indah, serta membantu menyerap air hujan.",
+      "pedoman": "Oksigen/udara segar (5) + teduh/serap air (5)."
+    },
+    {
+      "id": "pancasila-4-1-ur-10",
+      "indikator": "Mengajak teman peduli kebersihan",
+      "soal": "Bagaimana ucapan ajakan yang sopan jika kamu melihat temanmu hendak membuang bungkus jajan di halaman sekolah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: \"Teman, ayo kita buang bungkus jajannya ke tempat sampah bersama supaya halaman sekolah kita tetap bersih!\"",
+      "pedoman": "Kalimat ajakan santun dan jelas = skor 10."
+    }
+  ]
+}

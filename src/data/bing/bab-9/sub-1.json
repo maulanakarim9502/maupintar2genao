@@ -1,0 +1,542 @@
+{
+  "id": "bing-9-1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris (Opsional)",
+  "babNo": 9,
+  "babJudul": "The Giraffe Is Tall",
+  "subBabNo": 1,
+  "subBabJudul": "Animal Body Parts (Bagian Tubuh Hewan)",
+  "verifikasi": true,
+  "cp": [
+    "CP Bahasa Inggris Fase A (Membaca–Memirsa dan Menulis–Mempresentasikan)"
+  ],
+  "atp": [
+    "Menyebutkan kosakata bagian tubuh hewan dalam Bahasa Inggris (long neck, trunk, tail, legs, wings, big ears, fur, feather).",
+    "Menggunakan kalimat \"It has...\" untuk menyebutkan bagian tubuh yang dimiliki satu hewan.",
+    "Membedakan ciri fisik hewan seperti jerapah, gajah, monyet, burung, dan ikan."
+  ],
+  "modulPorong": "Disusun sesuai My Next Words Grade 2 Unit 9, ATP Sidoarjo, dan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 2 – Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 9: The Giraffe Is Tall (Hal. 99–110)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Giraffe & Long Neck",
+      "arti": "Giraffe = jerapah; Long neck = leher panjang.",
+      "contohKalimat": "The giraffe is tall. It has a long neck."
+    },
+    {
+      "istilah": "Trunk & Big Ears",
+      "arti": "Trunk = belalai (pada gajah); Big ears = telinga lebar/besar.",
+      "contohKalimat": "An elephant has a long trunk and big ears."
+    },
+    {
+      "istilah": "Tail & Four Legs",
+      "arti": "Tail = ekor; Four legs = empat kaki.",
+      "contohKalimat": "The monkey has a long tail. The goat has four legs."
+    },
+    {
+      "istilah": "Wings & Feather",
+      "arti": "Wings = sayap; Feather = bulu burung/unggas.",
+      "contohKalimat": "A bird has two wings and colorful feathers."
+    },
+    {
+      "istilah": "Fins & Fur",
+      "arti": "Fins = sirip ikan; Fur = bulu halus mamalia (kucing/kelinci).",
+      "contohKalimat": "A fish has fins to swim. A cat has soft fur."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa jerapah dapat memakan daun di pucuk pohon yang tinggi?",
+    "Bagian tubuh apa yang membedakan burung dan ikan saat bergerak?"
+  ],
+  "pengertian": "Pada Unit 9 \"The Giraffe Is Tall\", kita belajar mengenali bagian tubuh hewan (animal body parts) seperti leher panjang (long neck), belalai (trunk), ekor (tail), kaki (legs), dan sayap (wings) menggunakan pola kalimat \"It has...\" (Ia mempunyai...).",
+  "contohNyata": [
+    "Mengamati gambar jerapah di kelas: \"The giraffe is tall. It has a long neck and four legs.\"",
+    "Menjelaskan ciri gajah: \"The elephant is big. It has a long trunk and two big ears.\"",
+    "Mengamati burung merpati di halaman sekolah Porong: \"The bird is small. It has two wings to fly.\"",
+    "Mengamati ikan bandeng khas Sidoarjo di tambak: \"A fish lives in water. It has fins and a tail.\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Bagian Tubuh Hewan (Animal Body Parts)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setiap hewan dianugerahi bagian tubuh khusus sesuai tempat hidup dan caranya mencari makan. Jerapah berleher panjang, gajah berbelalai, burung bersayap, dan ikan memiliki sirip untuk berenang."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Hewan dan Bagian Tubuh Khususnya",
+      "header": [
+        "Hewan",
+        "Bagian Tubuh Khas",
+        "Arti Indonesia",
+        "Kalimat \"It has...\""
+      ],
+      "rows": [
+        [
+          "Giraffe (Jerapah)",
+          "Long neck",
+          "Leher panjang",
+          "It has a long neck."
+        ],
+        [
+          "Elephant (Gajah)",
+          "Long trunk & big ears",
+          "Belalai & telinga besar",
+          "It has a long trunk."
+        ],
+        [
+          "Monkey (Monyet)",
+          "Long tail",
+          "Ekor panjang",
+          "It has a long tail."
+        ],
+        [
+          "Bird / Duck",
+          "Two wings & beak",
+          "Dua sayap & paruh",
+          "It has two wings."
+        ],
+        [
+          "Fish (Ikan)",
+          "Fins & scales",
+          "Sirip & sisik",
+          "It has fins to swim."
+        ],
+        [
+          "Cat / Rabbit",
+          "Soft fur & four legs",
+          "Bulu halus & 4 kaki",
+          "It has four legs."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat Kepemilikan Hewan: \"It has...\""
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Mengapa Memakai \"has\", Bukan \"have\"?",
+      "isi": "• Untuk satu ekor hewan (subjek tunggal: It / The giraffe / A cat), kita wajib memakai \"has\" (mempunyai), bukan \"have\".\n• Contoh benar: \"The giraffe has a long neck.\" atau \"It has four legs.\"\n• Untuk bentuk jamak atau \"I / You / We / They\", barulah memakai \"have\" (contoh: Cats have four legs)."
+    }
+  ],
+  "hafalkan": [
+    "Neck = leher, Long neck = leher panjang (ciri jerapah / giraffe).",
+    "Trunk = belalai (ciri gajah / elephant), Tail = ekor (ciri monyet/kucing).",
+    "Leg = kaki, Wing = sayap (untuk terbang), Beak = paruh burung.",
+    "Fins = sirip ikan (untuk berenang), Fur = bulu halus kucing/kelinci.",
+    "Untuk satu hewan dipakai \"It has...\" (contoh: It has a long tail)."
+  ],
+  "tahukahKamu": "Walaupun leher jerapah (giraffe) sangat panjang hingga hampir 2 meter, ternyata jumlah tulang lehernya sama dengan manusia, yaitu hanya 7 ruas tulang yang berukuran sangat panjang!",
+  "rangkuman": [
+    "Bagian tubuh hewan meliputi neck, trunk, tail, legs, wings, beak, fins, dan fur.",
+    "Untuk mendeskripsikan bagian tubuh satu hewan digunakan pola \"The [animal] has...\" atau \"It has...\".",
+    "Setiap bagian tubuh memiliki fungsi, misalnya sayap (wings) untuk terbang dan sirip (fins) untuk berenang."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bing_keluarga_hewan_1796984352390.jpg",
+      "caption": "Ilustrasi anggota keluarga ramah dan berbagai hewan dengan ciri ukuran tubuhnya.",
+      "alt": "Ilustrasi keluarga Indonesia dan hewan seperti gajah, jerapah, dan kucing",
+      "prompt": "Clean flat vector illustration on pure white background showing a cheerful family and friendly animals like an elephant, giraffe, and cat for Grade 2 English learning",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-9-1-pg-1",
+      "indikator": "Menyebutkan arti kata giraffe",
+      "soal": "\"The giraffe is tall.\" Hewan yang dimaksud dengan \"giraffe\" adalah ....",
+      "pilihan": {
+        "A": "jerapah",
+        "B": "monyet",
+        "C": "gajah",
+        "D": "ikan"
+      },
+      "kunci": "A",
+      "pembahasan": "Giraffe dalam Bahasa Indonesia berarti jerapah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-2",
+      "indikator": "Menentukan bagian tubuh khas jerapah",
+      "soal": "Bagian tubuh yang membuat jerapah tampak sangat tinggi adalah ....",
+      "pilihan": {
+        "A": "big ears",
+        "B": "a long neck",
+        "C": "two wings",
+        "D": "fins"
+      },
+      "kunci": "B",
+      "pembahasan": "Jerapah memiliki leher yang panjang (a long neck).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-3",
+      "indikator": "Menentukan arti kata trunk",
+      "soal": "Gajah menggunakan belalainya untuk mengambil makanan dan menyemprotkan air. Kata \"belalai\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "tail",
+        "B": "wing",
+        "C": "trunk",
+        "D": "leg"
+      },
+      "kunci": "C",
+      "pembahasan": "Trunk adalah belalai gajah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-4",
+      "indikator": "Menyebutkan arti kata tail",
+      "soal": "\"A monkey has a long tail.\" Arti kata \"tail\" adalah ....",
+      "pilihan": {
+        "A": "telinga",
+        "B": "sayap",
+        "C": "hidung",
+        "D": "ekor"
+      },
+      "kunci": "D",
+      "pembahasan": "Tail artinya ekor.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-5",
+      "indikator": "Menentukan bagian tubuh untuk terbang",
+      "soal": "Burung bisa terbang tinggi di langit karena mempunyai dua sayap. Bahasa Inggris dari \"sayap\" adalah ....",
+      "pilihan": {
+        "A": "wings",
+        "B": "legs",
+        "C": "ears",
+        "D": "tails"
+      },
+      "kunci": "A",
+      "pembahasan": "Wings artinya sayap.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-6",
+      "indikator": "Menentukan jumlah kaki kucing atau kambing",
+      "soal": "Kucing, sapi, dan kambing berjalan menggunakan ....",
+      "pilihan": {
+        "A": "two wings",
+        "B": "four legs",
+        "C": "long trunk",
+        "D": "fins"
+      },
+      "kunci": "B",
+      "pembahasan": "Kucing, sapi, dan kambing berkaki empat (four legs).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-7",
+      "indikator": "Menentukan bagian tubuh ikan untuk berenang",
+      "soal": "Ikan bandeng berenang di tambak menggunakan ....",
+      "pilihan": {
+        "A": "trunk",
+        "B": "beak",
+        "C": "fins",
+        "D": "fur"
+      },
+      "kunci": "C",
+      "pembahasan": "Fins artinya sirip, digunakan ikan untuk berenang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-8",
+      "indikator": "Menyebutkan arti big ears",
+      "soal": "\"The elephant has big ears.\" Arti kata \"big ears\" adalah ....",
+      "pilihan": {
+        "A": "mata besar",
+        "B": "kaki kuat",
+        "C": "leher panjang",
+        "D": "telinga besar"
+      },
+      "kunci": "D",
+      "pembahasan": "Big = besar, ears = telinga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-9-1-pg-9",
+      "indikator": "Menggunakan kata has dengan tepat untuk satu hewan",
+      "soal": "Lengkapi kalimat berikut: \"The cat ... soft fur and a long tail.\"",
+      "pilihan": {
+        "A": "has",
+        "B": "have",
+        "C": "are",
+        "D": "were"
+      },
+      "kunci": "A",
+      "pembahasan": "Subjek tunggal \"The cat\" memakai kata kerja \"has\" (mempunyai).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-10",
+      "indikator": "Menentukan hewan berdasarkan deskripsi bagian tubuh",
+      "soal": "\"It is small. It has two wings and a beak. It can fly.\" Hewan apakah itu?",
+      "pilihan": {
+        "A": "A rabbit",
+        "B": "A bird",
+        "C": "A goat",
+        "D": "A fish"
+      },
+      "kunci": "B",
+      "pembahasan": "Hewan kecil yang memiliki dua sayap (wings), paruh (beak), dan bisa terbang adalah burung (bird).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-11",
+      "indikator": "Menyusun kalimat tentang jerapah",
+      "soal": "Susunlah kata berikut menjadi kalimat benar: \"has - The - giraffe - a long neck\".",
+      "pilihan": {
+        "A": "Has the giraffe a long neck.",
+        "B": "A long neck has the giraffe.",
+        "C": "The giraffe has a long neck.",
+        "D": "Giraffe the a long neck has."
+      },
+      "kunci": "C",
+      "pembahasan": "Urutan kalimat berita yang tepat adalah: The giraffe has a long neck.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-12",
+      "indikator": "Membedakan kata fur dan feather",
+      "soal": "Bulu halus pada tubuh kelinci disebut \"fur\", sedangkan bulu pada sayap burung disebut ....",
+      "pilihan": {
+        "A": "trunk",
+        "B": "fins",
+        "C": "tail",
+        "D": "feathers"
+      },
+      "kunci": "D",
+      "pembahasan": "Feathers adalah bulu burung/unggas, sedangkan fur adalah bulu mamalia seperti kucing dan kelinci.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-13",
+      "indikator": "Menghubungkan hewan dengan ciri telinga panjang",
+      "soal": "Lengkapi kalimat: \"The ... has two long ears and likes to eat carrots.\"",
+      "pilihan": {
+        "A": "rabbit",
+        "B": "fish",
+        "C": "elephant",
+        "D": "tiger"
+      },
+      "kunci": "A",
+      "pembahasan": "Hewan yang bertelinga panjang (long ears) dan suka makan wortel adalah kelinci (rabbit).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-14",
+      "indikator": "Menjawab pertanyaan Yes/No dengan does/has",
+      "soal": "Dito: \"Does a fish have legs?\"\nLani: \"No, it does not. A fish has ....\"",
+      "pilihan": {
+        "A": "wings",
+        "B": "fins",
+        "C": "a trunk",
+        "D": "fur"
+      },
+      "kunci": "B",
+      "pembahasan": "Ikan tidak memiliki kaki, melainkan memiliki sirip (fins).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-15",
+      "indikator": "Menentukan nama hewan dalam teka-teki bergambar/deskripsi",
+      "soal": "\"I am brown. I like bananas. I can climb trees. I have a long tail.\" Siapakah aku?",
+      "pilihan": {
+        "A": "An elephant",
+        "B": "A giraffe",
+        "C": "A monkey",
+        "D": "A duck"
+      },
+      "kunci": "C",
+      "pembahasan": "Hewan yang suka pisang, memanjat pohon, dan berekor panjang adalah monyet (monkey).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-16",
+      "indikator": "Menerjemahkan kalimat bagian tubuh hewan",
+      "soal": "Terjemahan kalimat \"It has four strong legs\" ke dalam Bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "Ia mempunyai dua sayap lebar.",
+        "B": "Ia mempunyai leher yang panjang.",
+        "C": "Ia mempunyai ekor yang pendek.",
+        "D": "Ia mempunyai empat kaki yang kuat."
+      },
+      "kunci": "D",
+      "pembahasan": "Four = empat, strong = kuat, legs = kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-9-1-pg-17",
+      "indikator": "Memahami bacaan pendek tentang dua hewan",
+      "soal": "Bacalah teks singkat:\n\"A giraffe is tall. It has a long neck to eat leaves. An elephant is big. It has a long trunk to drink water.\"\nMengapa jerapah mempunyai leher panjang menurut teks?",
+      "pilihan": {
+        "A": "Untuk memakan daun di pohon.",
+        "B": "Untuk berenang di sungai.",
+        "C": "Untuk terbang bersama burung.",
+        "D": "Untuk minum air dengan belalai."
+      },
+      "kunci": "A",
+      "pembahasan": "Teks menuliskan \"It has a long neck to eat leaves\" (untuk memakan daun).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-9-1-pg-18",
+      "indikator": "Memilih kalimat dengan tata bahasa has/have yang tepat",
+      "soal": "Manakah kalimat berikut yang TATA BAHASANYA PALING BENAR?",
+      "pilihan": {
+        "A": "The elephant have a long trunk.",
+        "B": "The elephant has a long trunk.",
+        "C": "An giraffe is have long neck.",
+        "D": "It have four legs."
+      },
+      "kunci": "B",
+      "pembahasan": "Subjek tunggal \"The elephant\" harus memakai \"has\", bukan \"have\".",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-9-1-pg-19",
+      "indikator": "Membedakan ciri fisik dua hewan sekaligus",
+      "soal": "Perbedaan ciri tubuh antara burung (bird) dan kucing (cat) yang tepat adalah ....",
+      "pilihan": {
+        "A": "Both the bird and the cat have wings.",
+        "B": "The cat has a beak, and the bird has four legs.",
+        "C": "The bird has two wings, while the cat has four legs.",
+        "D": "The bird has fins, while the cat has a trunk."
+      },
+      "kunci": "C",
+      "pembahasan": "Burung bersayap dua (two wings), sedangkan kucing berkaki empat (four legs).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-9-1-pg-20",
+      "indikator": "Menulis deskripsi lengkap untuk monyet",
+      "soal": "Kalimat manakah yang paling sesuai untuk mendeskripsikan monyet dalam Bahasa Inggris?",
+      "pilihan": {
+        "A": "It is big and has a long trunk.",
+        "B": "It is tall and has a very long neck.",
+        "C": "It lives in the sea and has fins.",
+        "D": "It has a long tail and likes bananas."
+      },
+      "kunci": "D",
+      "pembahasan": "Monyet memiliki ekor panjang (long tail) dan menyukai pisang.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-9-1-ur-1",
+      "indikator": "Menulis kembali lima bagian tubuh hewan dalam Bahasa Inggris",
+      "soal": "Tuliskan kembali lima kosakata bagian tubuh hewan dalam Bahasa Inggris beserta artinya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Neck = leher, 2) Trunk = belalai, 3) Tail = ekor, 4) Wings = sayap, 5) Legs = kaki (atau fins/beak/fur).",
+      "pedoman": "Lima kosakata + arti tepat = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-2",
+      "indikator": "Menulis kembali dua kalimat tentang jerapah",
+      "soal": "Tuliskan kembali dua kalimat dalam Bahasa Inggris untuk mendeskripsikan jerapah (giraffe)!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The giraffe is tall. It has a long neck and four legs.",
+      "pedoman": "Dua kalimat dengan struktur tepat = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-3",
+      "indikator": "Menulis kembali dua kalimat tentang gajah",
+      "soal": "Tuliskan kembali dua kalimat dalam Bahasa Inggris tentang bagian tubuh gajah (elephant)!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The elephant is big. It has a long trunk and two big ears.",
+      "pedoman": "Dua kalimat lengkap dan tepat = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-4",
+      "indikator": "Menulis kembali aturan pemakaian has untuk satu hewan",
+      "soal": "Tuliskan kembali mengapa pada kalimat \"It has four legs\" dipakai kata \"has\" dan bukan \"have\"!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena subjeknya tunggal (satu ekor hewan / \"It\"), sehingga kata kerja kepemilikan yang tepat adalah \"has\".",
+      "pedoman": "Alasan subjek tunggal/It = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-5",
+      "indikator": "Menyusun kembali kata acak menjadi kalimat benar",
+      "soal": "Susunlah dan tuliskan kembali: \"two - The - bird - has - wings\".",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The bird has two wings.",
+      "pedoman": "Urutan kalimat benar = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-6",
+      "indikator": "Menulis kembali arti kalimat deskripsi monyet",
+      "soal": "Salin dan tuliskan artinya dalam Bahasa Indonesia: \"The monkey has a long tail.\"",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Monyet itu mempunyai ekor yang panjang.",
+      "pedoman": "Arti kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-7",
+      "indikator": "Melengkapi kalimat dengan has atau have",
+      "soal": "Lengkapi kalimat: (a) A giraffe ... a long neck. (b) An elephant ... big ears.",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) has, (b) has.",
+      "pedoman": "Keduanya diisi \"has\" = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-8",
+      "indikator": "Menebak hewan dari petunjuk Bahasa Inggris",
+      "soal": "Guess the animal: \"It lives in water. It has fins and scales. It can swim.\" What animal is it?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "A fish (ikan).",
+      "pedoman": "Fish = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-9",
+      "indikator": "Menerjemahkan kalimat Bahasa Indonesia ke Bahasa Inggris",
+      "soal": "Terjemahkan ke dalam Bahasa Inggris: \"Kelinci itu mempunyai telinga panjang.\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The rabbit has long ears.",
+      "pedoman": "Kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-9-1-ur-10",
+      "indikator": "Menyebutkan fungsi sayap dan sirip",
+      "soal": "Jelaskan dalam bahasa sederhana: apa kegunaan \"wings\" pada burung dan \"fins\" pada ikan?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Wings (sayap) digunakan burung untuk terbang (to fly), sedangkan fins (sirip) digunakan ikan untuk berenang (to swim).",
+      "pedoman": "Dua fungsi benar = skor 10."
+    }
+  ]
+}

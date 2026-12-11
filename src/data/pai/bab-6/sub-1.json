@@ -1,0 +1,550 @@
+{
+  "id": "pai-6-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 6,
+  "babJudul": "Senang Bisa Membaca Al-Qur'an",
+  "subBabNo": 1,
+  "subBabJudul": "Mengenal Surah Al-Falaq dan Al-Kautsar",
+  "verifikasi": true,
+  "agama": "islam",
+  "cp": [
+    "Elemen Al-Qur'an dan Hadis Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menyebutkan arti, jumlah ayat, urutan surah, dan tempat turun Surah Al-Falaq dan Surah Al-Kautsar.",
+    "Menjelaskan pesan pokok Surah Al-Falaq tentang memohon perlindungan hanya kepada Allah Swt.",
+    "Menjelaskan pesan pokok Surah Al-Kautsar tentang bersyukur dengan salat dan berkurban.",
+    "Mengenal dasar hukum bacaan Mad Thabi'i (panjang 2 harakat) dan Ghunnah (dengung)."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "A. Zainal Abidin & Siti Kusrini",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 6 (Hal. 129–154)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Al-Falaq",
+      "arti": "Waktu subuh (pagi hari saat fajar menyingsing).",
+      "contohKalimat": "Kita membaca Surah Al-Falaq agar Allah Swt. melindungi kita sepanjang waktu."
+    },
+    {
+      "istilah": "Al-Kautsar",
+      "arti": "Nikmat yang banyak dari Allah Swt.",
+      "contohKalimat": "Surah Al-Kautsar mengingatkan kita bersyukur atas nikmat kesehatan dan rezeki."
+    },
+    {
+      "istilah": "Makkiyah",
+      "arti": "Golongan surah yang diturunkan di Kota Makkah sebelum Nabi Muhammad saw. hijrah.",
+      "contohKalimat": "Surah Al-Falaq dan Al-Kautsar termasuk surah Makkiyah."
+    },
+    {
+      "istilah": "Hasad (Dengki)",
+      "arti": "Sifat tidak senang melihat orang lain memperoleh nikmat atau kebaikan.",
+      "contohKalimat": "Kita berlindung kepada Allah Swt. dari kejahatan orang yang hasad."
+    },
+    {
+      "istilah": "Mad Thabi'i & Ghunnah",
+      "arti": "Mad Thabi'i dibaca panjang 2 harakat; Ghunnah dibaca mendengung pada huruf نّ atau مّ.",
+      "contohKalimat": "Saat membaca \"Inna a'thaina\", huruf nun bertasydid dibaca mendengung (ghunnah)."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kapan saja kamu membaca surah pendek Al-Qur'an di rumah atau sekolah?",
+    "Bagaimana cara kita berterima kasih kepada Allah Swt. atas nikmat sehat, keluarga, dan rezeki?"
+  ],
+  "pengertian": "Surah Al-Falaq dan Surah Al-Kautsar adalah dua surah pendek golongan Makkiyah dalam Al-Qur'an. Surah Al-Falaq (5 ayat) mengajarkan kita memohon perlindungan hanya kepada Allah Swt., sedangkan Surah Al-Kautsar (3 ayat) mengajarkan bersyukur dengan cara salat dan berkurban.",
+  "contohNyata": [
+    "Rafi di Porong membaca Surah Al-Falaq bersama ayah sebelum tidur malam agar dilindungi Allah Swt.",
+    "Siti bersyukur masih diberi kesehatan untuk sekolah dengan melaksanakan salat fardu lima waktu tepat waktu.",
+    "Warga musala menyembelih kambing dan sapi saat Iduladha lalu membagikan daging kurban kepada tetangga.",
+    "Anak-anak kelas 2 TPQ di Sidoarjo membaca huruf nun bertasydid pada ayat \"Inna a'thaina\" dengan dengung yang benar."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Surah Al-Falaq (Waktu Subuh)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Al-Falaq artinya waktu subuh. Surah Al-Falaq adalah surah ke-113 dalam Al-Qur'an yang terdiri dari 5 ayat dan turun di Kota Makkah (surah Makkiyah). Surah ini diawali bacaan \"Qul a'udzu birabbil falaq\" yang mengajak kita selalu berlindung kepada Allah Swt."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Empat Hal yang Kita Mintai Perlindungan dalam Surah Al-Falaq:",
+      "items": [
+        "Dari kejahatan seluruh makhluk ciptaan Allah Swt.",
+        "Dari kejahatan malam apabila telah gelap gulita.",
+        "Dari kejahatan tukang-tukang sihir yang mengembus pada buhul-buhul (tali).",
+        "Dari kejahatan orang yang dengki (hasad) apabila ia sedang mendengki."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Surah Al-Kautsar (Nikmat yang Banyak)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Al-Kautsar artinya nikmat yang banyak. Surah Al-Kautsar adalah surah ke-108 dan merupakan surah terpendek di dalam Al-Qur'an karena hanya terdiri dari 3 ayat. Allah Swt. menurunkan surah ini di Kota Makkah sebagai penghibur hati Nabi Muhammad saw. serta pengingat bagi umat Islam."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: Perbandingan Surah Al-Falaq dan Al-Kautsar",
+      "header": [
+        "Aspek",
+        "Surah Al-Falaq",
+        "Surah Al-Kautsar"
+      ],
+      "rows": [
+        [
+          "Arti Nama Surah",
+          "Waktu subuh",
+          "Nikmat yang banyak"
+        ],
+        [
+          "Jumlah Ayat",
+          "5 ayat",
+          "3 ayat (surah terpendek)"
+        ],
+        [
+          "Urutan dalam Al-Qur'an",
+          "Surah ke-113",
+          "Surah ke-108"
+        ],
+        [
+          "Tempat Turun / Golongan",
+          "Kota Makkah (Makkiyah)",
+          "Kota Makkah (Makkiyah)"
+        ],
+        [
+          "Pesan Pokok Utama",
+          "Memohon perlindungan hanya kepada Allah Swt.",
+          "Bersyukur dengan melaksanakan salat dan berkurban"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Dasar Tajwid Kelas 2: Mad Thabi'i dan Ghunnah"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Aturan Bacaan Panjang dan Dengung",
+      "isi": "1) Mad Thabi'i dibaca panjang 2 harakat apabila ada huruf alif didahului fathah, wau sukun didahului dammah, atau ya sukun didahului kasrah. 2) Ghunnah dibaca mendengung melalui hidung selama 2–3 harakat apabila bertemu huruf nun bertasydid (نّ) atau mim bertasydid (مّ), contohnya pada kata \"Inna\" di awal Surah Al-Kautsar."
+    }
+  ],
+  "hafalkan": [
+    "Al-Falaq artinya waktu subuh, terdiri dari 5 ayat, dan urutan surah ke-113 (Makkiyah).",
+    "Pesan Surah Al-Falaq: kita wajib memohon perlindungan hanya kepada Allah Swt. dari kejahatan makhluk, malam gelap, sihir, dan orang dengki.",
+    "Al-Kautsar artinya nikmat yang banyak, terdiri dari 3 ayat (surah terpendek), dan urutan ke-108 (Makkiyah).",
+    "Pesan Surah Al-Kautsar: Allah memberi nikmat sangat banyak, maka kita harus bersyukur dengan salat karena Allah dan berkurban.",
+    "Mad Thabi'i dibaca panjang 2 harakat; Ghunnah dibaca mendengung saat bertemu nun bertasydid (نّ) atau mim bertasydid (مّ)."
+  ],
+  "tahukahKamu": "Surah Al-Falaq bersama Surah An-Nas sering disebut Al-Mu'awwidzatain, yaitu dua surah yang dibaca Nabi Muhammad saw. sebelum tidur untuk memohon penjagaan Allah Swt.",
+  "rangkuman": [
+    "Surah Al-Falaq (5 ayat, waktu subuh) mengajarkan doa perlindungan hanya kepada Allah Swt.",
+    "Surah Al-Kautsar (3 ayat, nikmat yang banyak) mengajarkan syukur dengan salat dan berkurban.",
+    "Membaca Al-Qur'an harus tartil dengan memperhatikan panjang pendek (Mad Thabi'i) dan dengung (Ghunnah)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pai_doa_salat_1796984351013.jpg",
+      "caption": "Anak-anak SD belajar mengaji, berzikir, dan berdoa dengan tertib sesuai ajaran Islam.",
+      "alt": "Ilustrasi anak muslim Indonesia membaca Al-Quran, berzikir, dan berdoa dengan khusyuk",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 Muslim boy and girl praying and reading Quran neatly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-6-1-pg-1",
+      "indikator": "Menyebutkan arti nama Surah Al-Falaq",
+      "soal": "Arti dari nama Surah Al-Falaq adalah ....",
+      "pilihan": {
+        "A": "waktu subuh",
+        "B": "nikmat yang banyak",
+        "C": "waktu asar",
+        "D": "pertolongan Allah"
+      },
+      "kunci": "A",
+      "pembahasan": "Al-Falaq berarti waktu subuh atau terbelahnya fajar pagi hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-2",
+      "indikator": "Menyebutkan jumlah ayat Surah Al-Falaq",
+      "soal": "Surah Al-Falaq dalam Al-Qur'an terdiri dari ....",
+      "pilihan": {
+        "A": "3 ayat",
+        "B": "5 ayat",
+        "C": "4 ayat",
+        "D": "7 ayat"
+      },
+      "kunci": "B",
+      "pembahasan": "Surah Al-Falaq memiliki tepat 5 ayat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-3",
+      "indikator": "Menyebutkan arti nama Surah Al-Kautsar",
+      "soal": "Nama Surah Al-Kautsar memiliki arti ....",
+      "pilihan": {
+        "A": "manusia yang beruntung",
+        "B": "waktu malam yang gelap",
+        "C": "nikmat yang banyak",
+        "D": "hewan kurban"
+      },
+      "kunci": "C",
+      "pembahasan": "Al-Kautsar berarti nikmat yang banyak dari Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-4",
+      "indikator": "Menyebutkan surah terpendek di Al-Qur'an",
+      "soal": "Surah terpendek di dalam Al-Qur'an karena hanya berisi 3 ayat adalah ....",
+      "pilihan": {
+        "A": "Surah Al-Fatihah",
+        "B": "Surah Al-Falaq",
+        "C": "Surah Al-Ikhlas",
+        "D": "Surah Al-Kautsar"
+      },
+      "kunci": "D",
+      "pembahasan": "Surah Al-Kautsar hanya terdiri dari 3 ayat dan menjadi surah terpendek di Al-Qur'an.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-5",
+      "indikator": "Menentukan golongan surah Makkiyah",
+      "soal": "Surah Al-Falaq dan Al-Kautsar turun di Kota Makkah sehingga keduanya disebut surah ....",
+      "pilihan": {
+        "A": "Makkiyah",
+        "B": "Madaniyah",
+        "C": "Syamiyah",
+        "D": "Yamaniyah"
+      },
+      "kunci": "A",
+      "pembahasan": "Surah yang diturunkan di Kota Makkah sebelum hijrah disebut surah Makkiyah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-6",
+      "indikator": "Menentukan tempat memohon perlindungan yang benar",
+      "soal": "Menurut Surah Al-Falaq, umat Islam hanya boleh memohon perlindungan kepada ....",
+      "pilihan": {
+        "A": "dukun atau peramal",
+        "B": "Allah Swt.",
+        "C": "benda pusaka",
+        "D": "pohon besar"
+      },
+      "kunci": "B",
+      "pembahasan": "Memohon perlindungan hanya kepada Allah Swt., Tuhan yang menguasai waktu subuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-7",
+      "indikator": "Menyebutkan perintah pada Surah Al-Kautsar ayat 2",
+      "soal": "Pada ayat kedua Surah Al-Kautsar, Allah Swt. memerintahkan hamba-Nya untuk melaksanakan ....",
+      "pilihan": {
+        "A": "puasa dan berjalan kaki",
+        "B": "membaca dan menulis saja",
+        "C": "salat dan berkurban",
+        "D": "tidur di siang hari"
+      },
+      "kunci": "C",
+      "pembahasan": "\"Fashalli lirabbika wanhar\" artinya maka dirikanlah salat karena Tuhanmu dan berkurbanlah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-8",
+      "indikator": "Mengetahui arti kata hasad",
+      "soal": "Pada ayat terakhir Surah Al-Falaq, kita berlindung dari kejahatan orang yang hasad. Arti hasad adalah ....",
+      "pilihan": {
+        "A": "sabar",
+        "B": "dermawan",
+        "C": "pemaaf",
+        "D": "iri hati atau dengki"
+      },
+      "kunci": "D",
+      "pembahasan": "Hasad artinya perasaan dengki atau tidak senang melihat orang lain mendapat kebaikan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-6-1-pg-9",
+      "indikator": "Menyebutkan urutan Surah Al-Falaq",
+      "soal": "Dalam susunan mushaf Al-Qur'an, Surah Al-Falaq menempati urutan ke- ....",
+      "pilihan": {
+        "A": "113",
+        "B": "108",
+        "C": "110",
+        "D": "114"
+      },
+      "kunci": "A",
+      "pembahasan": "Surah Al-Falaq adalah surah ke-113 (satu surah sebelum An-Nas ke-114).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-10",
+      "indikator": "Menyebutkan urutan Surah Al-Kautsar",
+      "soal": "Surah Al-Kautsar berada di urutan surah ke- ... dalam Al-Qur'an.",
+      "pilihan": {
+        "A": "105",
+        "B": "108",
+        "C": "112",
+        "D": "113"
+      },
+      "kunci": "B",
+      "pembahasan": "Surah Al-Kautsar adalah surah ke-108 di dalam Al-Qur'an.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-11",
+      "indikator": "Mengidentifikasi kejahatan yang disebut dalam Surah Al-Falaq",
+      "soal": "Berikut ini yang TIDAK termasuk kejahatan yang disebut dalam Surah Al-Falaq adalah kejahatan ....",
+      "pilihan": {
+        "A": "malam saat gelap gulita",
+        "B": "tukang sihir pada buhul tali",
+        "C": "hewan laut yang besar",
+        "D": "orang yang dengki"
+      },
+      "kunci": "C",
+      "pembahasan": "Surah Al-Falaq menyebut kejahatan makhluk, malam gelap, tukang sihir, dan orang hasad.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-12",
+      "indikator": "Mengenal bacaan panjang Mad Thabi'i",
+      "soal": "Bacaan panjang dua harakat ketika ada alif didahului huruf berharakat fathah disebut ....",
+      "pilihan": {
+        "A": "Idzhar",
+        "B": "Qalqalah",
+        "C": "Ikhfa",
+        "D": "Mad Thabi'i"
+      },
+      "kunci": "D",
+      "pembahasan": "Mad Thabi'i dibaca panjang 2 harakat saat alif didahului fathah, wau sukun didahului dammah, atau ya sukun didahului kasrah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-13",
+      "indikator": "Mengenal bacaan Ghunnah",
+      "soal": "Ketika membaca kata \"Inna a'thaina\" pada huruf nun bertasydid (نّ), cara membacanya harus mendengung yang disebut ....",
+      "pilihan": {
+        "A": "Ghunnah",
+        "B": "Mad Thabi'i",
+        "C": "Qalqalah",
+        "D": "Sukun"
+      },
+      "kunci": "A",
+      "pembahasan": "Huruf nun bertasydid (نّ) dan mim bertasydid (مّ) wajib dibaca mendengung 2–3 harakat (Ghunnah).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-14",
+      "indikator": "Mengidentifikasi huruf penyebab hukum Ghunnah",
+      "soal": "Hukum bacaan Ghunnah terjadi apabila dalam ayat Al-Qur'an terdapat huruf bertasydid berupa ....",
+      "pilihan": {
+        "A": "ba dan ta",
+        "B": "mim dan nun",
+        "C": "lam dan ra",
+        "D": "sin dan syin"
+      },
+      "kunci": "B",
+      "pembahasan": "Ghunnah musyaddadah terjadi pada huruf mim bertasydid (مّ) dan nun bertasydid (نّ).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-15",
+      "indikator": "Memahami ayat 1 Surah Al-Kautsar",
+      "soal": "Bunyi ayat pertama Surah Al-Kautsar yang berarti \"Sungguh, Kami telah memberimu nikmat yang banyak\" adalah ....",
+      "pilihan": {
+        "A": "Fashalli lirabbika wanhar",
+        "B": "Qul a'udzu birabbil falaq",
+        "C": "Inna a'thainakal kautsar",
+        "D": "Min syarri ma khalaq"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayat 1 Surah Al-Kautsar berbunyi \"Inna a'thainakal kautsar\".",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-16",
+      "indikator": "Menentukan waktu pelaksanaan ibadah kurban",
+      "soal": "Perintah berkurban dalam Surah Al-Kautsar dilaksanakan umat Islam setiap hari raya ....",
+      "pilihan": {
+        "A": "Idulfitri",
+        "B": "Tahun Baru Hijriah",
+        "C": "Maulid Nabi",
+        "D": "Iduladha"
+      },
+      "kunci": "D",
+      "pembahasan": "Penyembelihan hewan kurban dilaksanakan pada hari raya Iduladha (10 Zulhijah dan hari tasyrik).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-6-1-pg-17",
+      "indikator": "Menerapkan pesan Surah Al-Kautsar di sekolah",
+      "soal": "Rani selalu juara kelas karena rajin belajar. Sikap Rani agar sesuai pesan Surah Al-Kautsar adalah ....",
+      "pilihan": {
+        "A": "bersyukur kepada Allah, tetap salat, dan membantu teman belajar",
+        "B": "menyombongkan nilainya kepada seluruh teman sekelas",
+        "C": "tidak mau berbagi catatan pelajaran kepada teman yang kesulitan",
+        "D": "berhenti belajar karena merasa sudah paling pandai"
+      },
+      "kunci": "A",
+      "pembahasan": "Orang yang bersyukur atas nikmat kepandaian akan taat salat dan rendah hati membantu sesama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-18",
+      "indikator": "Menerapkan pesan Surah Al-Falaq saat menghadapi rasa takut",
+      "soal": "Ketika listrik padam di malam hari dan kamar terasa gelap, sikap anak muslim yang mengamalkan Surah Al-Falaq adalah ....",
+      "pilihan": {
+        "A": "berteriak menyalahkan teman",
+        "B": "berdoa memohon perlindungan kepada Allah dan membaca Surah Al-Falaq",
+        "C": "menangis keras sepanjang malam tanpa berdoa",
+        "D": "meminta perlindungan kepada jimat mainan"
+      },
+      "kunci": "B",
+      "pembahasan": "Surah Al-Falaq mengajarkan berlindung kepada Allah dari kejahatan malam yang gelap gulita.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-19",
+      "indikator": "Menghindari perilaku hasad",
+      "soal": "Tetangga sebelah rumah membeli sepeda baru. Sikap yang mencerminkan jauh dari sifat hasad adalah ....",
+      "pilihan": {
+        "A": "merasa kesal dan tidak mau menyapa tetangga itu",
+        "B": "mengajak teman menjauhi anak tetangga tersebut",
+        "C": "ikut merasa senang dan mengucapkan selamat dengan ramah",
+        "D": "berdoa agar sepedanya cepat rusak"
+      },
+      "kunci": "C",
+      "pembahasan": "Turut berbahagia melihat nikmat orang lain adalah cara menghindari sifat dengki (hasad).",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-6-1-pg-20",
+      "indikator": "Menganalisis ayat kedua Surah Al-Falaq",
+      "soal": "Pada ayat \"Min syarri ma khalaq\", umat Islam memohon perlindungan dari kejahatan ....",
+      "pilihan": {
+        "A": "hanya manusia jahat saja",
+        "B": "malam yang terang benderang",
+        "C": "angin sepoi-sepoi di pagi hari",
+        "D": "segala makhluk yang telah Allah ciptakan"
+      },
+      "kunci": "D",
+      "pembahasan": "\"Min syarri ma khalaq\" artinya dari kejahatan makhluk yang Dia (Allah) ciptakan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-6-1-ur-1",
+      "indikator": "Menulis kembali arti dan jumlah ayat Surah Al-Falaq",
+      "soal": "Tuliskan kembali arti nama, jumlah ayat, urutan surah, dan tempat turun Surah Al-Falaq!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Al-Falaq artinya waktu subuh, terdiri dari 5 ayat, surah ke-113 dalam Al-Qur'an, dan turun di Kota Makkah (surah Makkiyah).",
+      "pedoman": "Skor 10 jika memuat keempat unsur dengan benar; kurangi 2,5 per unsur yang kurang."
+    },
+    {
+      "id": "pai-6-1-ur-2",
+      "indikator": "Menulis kembali arti dan jumlah ayat Surah Al-Kautsar",
+      "soal": "Tuliskan kembali arti nama, jumlah ayat, urutan surah, dan golongan Surah Al-Kautsar!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Al-Kautsar artinya nikmat yang banyak, terdiri dari 3 ayat (surah terpendek), surah ke-108, dan tergolong surah Makkiyah.",
+      "pedoman": "Skor 10 jika lengkap 4 unsur; kurangi 2,5 jika ada yang tertinggal."
+    },
+    {
+      "id": "pai-6-1-ur-3",
+      "indikator": "Menuliskan pesan pokok Surah Al-Falaq",
+      "soal": "Sebutkan tiga contoh kejahatan yang kita mintai perlindungannya kepada Allah dalam Surah Al-Falaq!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Kejahatan makhluk ciptaan Allah, 2) Kejahatan malam saat gelap gulita, 3) Kejahatan tukang sihir, atau 4) Kejahatan orang yang dengki (hasad).",
+      "pedoman": "Minimal 3 butir benar = skor 10."
+    },
+    {
+      "id": "pai-6-1-ur-4",
+      "indikator": "Menuliskan perintah Allah dalam Surah Al-Kautsar",
+      "soal": "Tuliskan dua perintah Allah Swt. sebagai tanda syukur dalam Surah Al-Kautsar ayat kedua!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Mendirikan salat hanya karena Allah Swt., dan 2) Melaksanakan ibadah kurban bagi yang mampu.",
+      "pedoman": "Salat (5) + berkurban (5)."
+    },
+    {
+      "id": "pai-6-1-ur-5",
+      "indikator": "Menjelaskan hukum bacaan Mad Thabi'i",
+      "soal": "Jelaskan berapa harakat panjang bacaan Mad Thabi'i dan sebutkan penyebabnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mad Thabi'i dibaca panjang 2 harakat apabila ada alif didahului fathah, wau sukun didahului dammah, atau ya sukun didahului kasrah.",
+      "pedoman": "Panjang 2 harakat (5) + syarat huruf (5)."
+    },
+    {
+      "id": "pai-6-1-ur-6",
+      "indikator": "Menjelaskan hukum bacaan Ghunnah",
+      "soal": "Bagaimana cara membaca hukum bacaan Ghunnah, dan huruf apa saja yang bertasydid?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Ghunnah dibaca mendengung selama 2–3 harakat saat bertemu huruf nun bertasydid (نّ) dan mim bertasydid (مّ).",
+      "pedoman": "Cara membaca mendengung (5) + huruf mim & nun tasydid (5)."
+    },
+    {
+      "id": "pai-6-1-ur-7",
+      "indikator": "Menulis arti kata hasad",
+      "soal": "Apa arti sifat hasad, dan mengapa kita harus menjauhi sifat tersebut?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Hasad adalah rasa dengki atau tidak senang melihat orang lain bahagia. Sifat ini dilarang karena dapat merusak persaudaraan dan menimbulkan kejahatan.",
+      "pedoman": "Arti benar (5) + alasan tepat (5)."
+    },
+    {
+      "id": "pai-6-1-ur-8",
+      "indikator": "Memberi contoh perilaku syukur anak kelas 2",
+      "soal": "Berikan dua contoh cara kamu mensyukuri nikmat Allah Swt. setiap hari di rumah!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contohnya berdoa sebelum dan sesudah makan, rajin salat lima waktu, membantu orang tua, serta tidak membuang-buang makanan.",
+      "pedoman": "Dua contoh nyata yang santun dan relevan = skor 10."
+    },
+    {
+      "id": "pai-6-1-ur-9",
+      "indikator": "Membedakan Al-Falaq dan Al-Kautsar",
+      "soal": "Mengapa Surah Al-Kautsar disebut surah terpendek di dalam Al-Qur'an?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena Surah Al-Kautsar hanya terdiri dari 3 ayat saja.",
+      "pedoman": "Menyebutkan jumlah 3 ayat = skor 10."
+    },
+    {
+      "id": "pai-6-1-ur-10",
+      "indikator": "Menuliskan doa saat malam gelap",
+      "soal": "Apa yang sebaiknya dilakukan seorang anak jika merasa takut ketika lampu rumah mati di malam hari?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tetap tenang, berdoa memohon perlindungan hanya kepada Allah Swt., serta membaca Surah Al-Falaq dan An-Nas.",
+      "pedoman": "Mengandung unsur tenang + berdoa hanya kepada Allah = skor 10."
+    }
+  ]
+}

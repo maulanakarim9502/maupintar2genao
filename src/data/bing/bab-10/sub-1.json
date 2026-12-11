@@ -1,0 +1,536 @@
+{
+  "id": "bing-10-1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris (Opsional)",
+  "babNo": 10,
+  "babJudul": "Yummy Fried Chicken",
+  "subBabNo": 1,
+  "subBabJudul": "Favorite Food and Drink (Makanan dan Minuman)",
+  "verifikasi": true,
+  "cp": [
+    "CP Bahasa Inggris Fase A (Menyimak–Berbicara dan Membaca–Memirsa)"
+  ],
+  "atp": [
+    "Menyebutkan kosakata makanan (food) dan minuman (drink) dalam Bahasa Inggris.",
+    "Membedakan penggunaan kata kerja \"eat\" (makan) dan \"drink\" (minum) secara tepat.",
+    "Menggunakan ekspresi kesukaan \"I like...\" / \"I don't like...\" serta tanya jawab \"Do you like...?\""
+  ],
+  "modulPorong": "Disusun sesuai My Next Words Grade 2 Unit 10, ATP Sidoarjo, dan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 2 – Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 10: Yummy Fried Chicken (Hal. 111–124)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Fried Chicken & Fried Rice",
+      "arti": "Fried chicken = ayam goreng; Fried rice = nasi goreng.",
+      "contohKalimat": "I like fried chicken and fried rice."
+    },
+    {
+      "istilah": "Noodle, Bread & Egg",
+      "arti": "Noodle = mi; Bread = roti; Egg = telur.",
+      "contohKalimat": "I eat bread and an egg for breakfast."
+    },
+    {
+      "istilah": "Milk, Water, Tea & Juice",
+      "arti": "Milk = susu; Water = air putih; Tea = teh; Orange juice = jus jeruk.",
+      "contohKalimat": "I drink a glass of milk every morning."
+    },
+    {
+      "istilah": "Eat & Drink",
+      "arti": "Eat = makan (untuk food); Drink = minum (untuk drink/beverage).",
+      "contohKalimat": "We eat rice and chicken. We drink water and milk."
+    },
+    {
+      "istilah": "Like & Don't Like",
+      "arti": "I like... = Saya suka...; I don't like... = Saya tidak suka....",
+      "contohKalimat": "Do you like ice cream? Yes, I do!"
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa makanan dan minuman kesukaanmu saat sarapan atau istirahat di sekolah?",
+    "Bagaimana cara bertanya kepada teman apakah ia menyukai ayam goreng dalam Bahasa Inggris?"
+  ],
+  "pengertian": "Pada Unit 10 \"Yummy Fried Chicken\", kita belajar kosakata makanan (food) dan minuman (drink), membedakan kata kerja makan (\"eat\") dan minum (\"drink\"), serta mengungkapkan rasa suka (\"I like...\") dan tidak suka (\"I don't like...\") dalam Bahasa Inggris.",
+  "contohNyata": [
+    "Saat makan siang bersama keluarga di Sidoarjo: \"I eat fried rice and fried chicken. It is yummy!\"",
+    "Minum sehat setiap pagi sebelum berangkat sekolah: \"I drink milk and water every morning.\"",
+    "Menanyakan makanan kesukaan teman sekelas: \"Do you like noodle?\" -> \"Yes, I do.\" atau \"No, I don't.\"",
+    "Mengungkapkan ketidaksukaan dengan sopan: \"I like orange juice, but I don't like coffee.\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Kosakata Makanan (Food) dan Minuman (Drink)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Tubuh kita membutuhkan makanan bergizi dan air minum yang cukup agar tetap kuat belajar di sekolah. Perhatikan kelompok makanan dan minuman dalam Bahasa Inggris beserta kata kerja pasangannya berikut ini."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kelompok Makanan (Eat) dan Minuman (Drink)",
+      "header": [
+        "Kelompok",
+        "Bahasa Inggris",
+        "Arti Indonesia",
+        "Kata Kerja"
+      ],
+      "rows": [
+        [
+          "Food (Makanan)",
+          "Fried chicken / Fried rice",
+          "Ayam goreng / Nasi goreng",
+          "eat (makan)"
+        ],
+        [
+          "Food (Makanan)",
+          "Noodle / Bread / Egg",
+          "Mi / Roti / Telur",
+          "eat (makan)"
+        ],
+        [
+          "Food (Makanan)",
+          "Banana / Ice cream / Cake",
+          "Pisang / Es krim / Kue",
+          "eat (makan)"
+        ],
+        [
+          "Drink (Minuman)",
+          "Water / Milk",
+          "Air putih / Susu",
+          "drink (minum)"
+        ],
+        [
+          "Drink (Minuman)",
+          "Tea / Orange juice",
+          "Teh / Jus jeruk",
+          "drink (minum)"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat \"I like...\", \"I don't like...\", dan \"Do you like...?\""
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Cara Bertanya dan Menjawab Tentang Kesukaan",
+      "isi": "1) Menyatakan suka: \"I like [makanan/minuman].\" Contoh: \"I like fried chicken.\"\n2) Menyatakan tidak suka: \"I don't like [makanan/minuman].\" Contoh: \"I don't like spicy noodle.\"\n3) Bertanya kepada teman: \"Do you like milk?\"\n   • Jika suka: \"Yes, I do.\"\n   • Jika tidak suka: \"No, I don't.\""
+    }
+  ],
+  "hafalkan": [
+    "Fried chicken = ayam goreng, Fried rice = nasi goreng, Noodle = mi, Bread = roti, Egg = telur.",
+    "Water = air putih, Milk = susu, Tea = teh, Orange juice = jus jeruk, Ice cream = es krim.",
+    "Eat = makan (untuk makanan); Drink = minum (untuk minuman); Yummy = lezat/enak.",
+    "\"I like...\" artinya saya suka; \"I don't like...\" artinya saya tidak suka.",
+    "\"Do you like...?\" dijawab \"Yes, I do\" (ya) atau \"No, I don't\" (tidak)."
+  ],
+  "tahukahKamu": "Kata \"fried\" dalam Bahasa Inggris berarti \"digoreng\". Jadi fried chicken adalah ayam goreng, fried rice adalah nasi goreng, dan fried banana adalah pisang goreng!",
+  "rangkuman": [
+    "Makanan (food) dimakan menggunakan kata kerja \"eat\", sedangkan minuman (drink) diminum menggunakan kata kerja \"drink\".",
+    "Ekspresi \"I like...\" dipakai untuk menyatakan kesukaan dan \"I don't like...\" untuk menyatakan tidak suka.",
+    "Pertanyaan \"Do you like...?\" dijawab dengan \"Yes, I do\" atau \"No, I don't\"."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bahasa_pasar_tradisional_1796563865202.jpg",
+      "caption": "Suasana berbelanja aneka bahan makanan dan minuman sehat bersama keluarga.",
+      "alt": "Ilustrasi anak berbelanja makanan dan buah-buahan segar bersama ibu",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian mother and child choosing fresh food and drinks",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-10-1-pg-1",
+      "indikator": "Menyebutkan arti fried chicken",
+      "soal": "Judul Unit 10 adalah \"Yummy Fried Chicken\". Arti dari \"fried chicken\" adalah ....",
+      "pilihan": {
+        "A": "ayam goreng",
+        "B": "nasi goreng",
+        "C": "telur dadar",
+        "D": "roti bakar"
+      },
+      "kunci": "A",
+      "pembahasan": "Fried chicken berarti ayam goreng, dan yummy berarti lezat/enak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-2",
+      "indikator": "Menyebutkan arti fried rice",
+      "soal": "Makanan khas yang dibuat dari nasi yang digoreng disebut \"nasi goreng\", Bahasa Inggrisnya adalah ....",
+      "pilihan": {
+        "A": "fried banana",
+        "B": "fried rice",
+        "C": "noodle",
+        "D": "bread"
+      },
+      "kunci": "B",
+      "pembahasan": "Rice artinya nasi/beras, sehingga fried rice adalah nasi goreng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-3",
+      "indikator": "Menyebutkan arti milk dan water",
+      "soal": "\"I drink a glass of milk.\" Arti kata \"milk\" adalah ....",
+      "pilihan": {
+        "A": "air putih",
+        "B": "teh manis",
+        "C": "susu",
+        "D": "jus jeruk"
+      },
+      "kunci": "C",
+      "pembahasan": "Milk berarti susu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-4",
+      "indikator": "Memilih kata kerja eat atau drink untuk roti",
+      "soal": "Lengkapi kalimat berikut: \"I ... bread and egg every morning.\"",
+      "pilihan": {
+        "A": "drink",
+        "B": "swim",
+        "C": "fly",
+        "D": "eat"
+      },
+      "kunci": "D",
+      "pembahasan": "Roti (bread) dan telur (egg) adalah makanan, sehingga kata kerjanya \"eat\" (makan).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-5",
+      "indikator": "Memilih kata kerja drink untuk minuman",
+      "soal": "Lengkapi kalimat berikut: \"After playing football, Edo ... water.\"",
+      "pilihan": {
+        "A": "drinks",
+        "B": "eats",
+        "C": "cooks",
+        "D": "reads"
+      },
+      "kunci": "A",
+      "pembahasan": "Water (air) adalah minuman sehingga kata kerjanya \"drink/drinks\" (minum).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-6",
+      "indikator": "Menyebutkan arti noodle",
+      "soal": "\"Rini likes to eat noodle.\" Arti kata \"noodle\" adalah ....",
+      "pilihan": {
+        "A": "nasi",
+        "B": "mi",
+        "C": "kue",
+        "D": "ikan"
+      },
+      "kunci": "B",
+      "pembahasan": "Noodle berarti mi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-7",
+      "indikator": "Menyebutkan arti orange juice",
+      "soal": "Minuman segar dari perasan buah jeruk dalam Bahasa Inggris disebut ....",
+      "pilihan": {
+        "A": "ice cream",
+        "B": "hot tea",
+        "C": "orange juice",
+        "D": "mineral water"
+      },
+      "kunci": "C",
+      "pembahasan": "Orange = jeruk, juice = jus.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-8",
+      "indikator": "Menentukan arti kata yummy",
+      "soal": "\"The fried chicken is yummy!\" Arti kata \"yummy\" adalah ....",
+      "pilihan": {
+        "A": "pahit",
+        "B": "asam",
+        "C": "asin sekali",
+        "D": "enak / lezat"
+      },
+      "kunci": "D",
+      "pembahasan": "Yummy berarti enak atau lezat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-10-1-pg-9",
+      "indikator": "Mengelompokkan jenis minuman (drinks)",
+      "soal": "Manakah kelompok kata berikut yang SEMUANYA termasuk minuman (drinks)?",
+      "pilihan": {
+        "A": "water, milk, orange juice",
+        "B": "bread, egg, tea",
+        "C": "noodle, milk, fried rice",
+        "D": "fried chicken, water, cake"
+      },
+      "kunci": "A",
+      "pembahasan": "Water (air), milk (susu), dan orange juice (jus jeruk) semuanya adalah minuman.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-10",
+      "indikator": "Menjawab pertanyaan Do you like dengan positif",
+      "soal": "Siti: \"Do you like ice cream?\"\nBeni (suka es krim): \"Yes, ....\"",
+      "pilihan": {
+        "A": "I am",
+        "B": "I do",
+        "C": "I don't",
+        "D": "it is"
+      },
+      "kunci": "B",
+      "pembahasan": "Pertanyaan \"Do you like...?\" dijawab singkat dengan \"Yes, I do.\"",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-11",
+      "indikator": "Menjawab pertanyaan Do you like dengan negatif",
+      "soal": "Udin: \"Do you like black coffee?\"\nLani (tidak suka): \"No, ....\"",
+      "pilihan": {
+        "A": "I do",
+        "B": "she is",
+        "C": "I don't",
+        "D": "it isn't"
+      },
+      "kunci": "C",
+      "pembahasan": "Jika tidak suka, jawaban untuk \"Do you like...?\" adalah \"No, I don't.\"",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-12",
+      "indikator": "Menyusun kata acak tentang kesukaan makanan",
+      "soal": "Susunlah kata berikut menjadi kalimat yang benar: \"like - fried - I - rice\".",
+      "pilihan": {
+        "A": "Like I fried rice.",
+        "B": "Fried rice like I.",
+        "C": "Rice fried I like.",
+        "D": "I like fried rice."
+      },
+      "kunci": "D",
+      "pembahasan": "Urutan kalimat yang tepat adalah: I like fried rice.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-13",
+      "indikator": "Memahami ekspresi I don't like",
+      "soal": "Arti kalimat \"I like milk, but I don't like tea\" adalah ....",
+      "pilihan": {
+        "A": "Saya suka susu, tetapi saya tidak suka teh.",
+        "B": "Saya suka teh, tetapi saya tidak suka susu.",
+        "C": "Saya suka air putih dan roti.",
+        "D": "Saya tidak suka susu dan teh."
+      },
+      "kunci": "A",
+      "pembahasan": "\"I like milk\" = saya suka susu; \"I don't like tea\" = saya tidak suka teh.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-14",
+      "indikator": "Menentukan kata kerja makan dan minum dalam satu kalimat",
+      "soal": "Lani wants breakfast. She ... an egg and ... a glass of milk.",
+      "pilihan": {
+        "A": "drinks - eats",
+        "B": "eats - drinks",
+        "C": "likes - eats",
+        "D": "drinks - likes"
+      },
+      "kunci": "B",
+      "pembahasan": "Telur (egg) dimakan (eats) dan susu (milk) diminum (drinks).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-15",
+      "indikator": "Memahami dialog di kantin sekolah",
+      "soal": "Seller: \"What do you want to eat?\"\nRudi: \"I want ..., please.\" Jawaban yang logis untuk pertanyaan \"eat\" adalah ....",
+      "pilihan": {
+        "A": "a glass of water",
+        "B": "orange juice",
+        "C": "a plate of fried rice",
+        "D": "warm tea"
+      },
+      "kunci": "C",
+      "pembahasan": "Pertanyaan \"What do you want to eat?\" menanyakan makanan, sehingga jawabannya fried rice (nasi goreng).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-16",
+      "indikator": "Menentukan pertanyaan untuk jawaban Yes, I do",
+      "soal": "A: \"...\"\nB: \"Yes, I do. I like noodle.\" Kalimat tanya yang tepat untuk A adalah ....",
+      "pilihan": {
+        "A": "Are you noodle?",
+        "B": "Is it noodle?",
+        "C": "What do you drink?",
+        "D": "Do you like noodle?"
+      },
+      "kunci": "D",
+      "pembahasan": "Jawaban \"Yes, I do. I like noodle\" berasal dari pertanyaan \"Do you like noodle?\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-10-1-pg-17",
+      "indikator": "Memahami teks bacaan pendek tentang sarapan keluarga",
+      "soal": "Bacalah teks berikut:\n\"Every morning, my family has breakfast together. My father eats fried rice and drinks tea. My mother eats bread. I eat an egg and drink milk.\"\nSiapakah yang minum teh pada teks di atas?",
+      "pilihan": {
+        "A": "Father (ayah)",
+        "B": "Mother (ibu)",
+        "C": "I (aku)",
+        "D": "Sister (saudara perempuan)"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat kedua menyebutkan \"My father eats fried rice and drinks tea.\"",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-10-1-pg-18",
+      "indikator": "Memilih kalimat Bahasa Inggris yang tepat untuk dialog kesukaan",
+      "soal": "Dina suka jus jeruk dan tidak suka soda. Kalimat manakah yang BENAR diucapkan Dina?",
+      "pilihan": {
+        "A": "I don't like orange juice, and I like soda.",
+        "B": "I like orange juice, but I don't like soda.",
+        "C": "I eat orange juice, and I drink soda.",
+        "D": "Do you like orange juice? No, I do."
+      },
+      "kunci": "B",
+      "pembahasan": "Kalimat yang tepat dan logis adalah \"I like orange juice, but I don't like soda.\"",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-10-1-pg-19",
+      "indikator": "Mengetahui makna imbuhan fried pada makanan",
+      "soal": "Jika \"chicken\" artinya ayam dan \"fried chicken\" adalah ayam goreng, maka arti dari \"fried fish\" adalah ....",
+      "pilihan": {
+        "A": "sup ikan",
+        "B": "ikan bakar",
+        "C": "ikan goreng",
+        "D": "bubur ikan"
+      },
+      "kunci": "C",
+      "pembahasan": "Fried berarti digoreng dan fish berarti ikan, jadi fried fish adalah ikan goreng.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-10-1-pg-20",
+      "indikator": "Mengoreksi penggunaan eat dan drink yang tertukar",
+      "soal": "Manakah kalimat berikut yang PENGGUNAAN KATA KERJANYA PALING BENAR?",
+      "pilihan": {
+        "A": "I eat a glass of orange juice.",
+        "B": "I drink a plate of fried chicken.",
+        "C": "My sister drinks bread and butter.",
+        "D": "My brother eats fried rice and drinks water."
+      },
+      "kunci": "D",
+      "pembahasan": "Nasi goreng dimakan (eats) dan air putih diminum (drinks).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-10-1-ur-1",
+      "indikator": "Menulis kembali lima nama makanan dalam Bahasa Inggris",
+      "soal": "Tuliskan kembali lima kosakata makanan (food) dalam Bahasa Inggris beserta artinya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Fried chicken = ayam goreng, 2) Fried rice = nasi goreng, 3) Noodle = mi, 4) Bread = roti, 5) Egg = telur.",
+      "pedoman": "Lima makanan + arti benar = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-2",
+      "indikator": "Menulis kembali empat nama minuman dalam Bahasa Inggris",
+      "soal": "Tuliskan kembali empat kosakata minuman (drink) dalam Bahasa Inggris beserta artinya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Water = air putih, 2) Milk = susu, 3) Tea = teh, 4) Orange juice = jus jeruk.",
+      "pedoman": "Empat minuman + arti benar = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-3",
+      "indikator": "Menulis kembali perbedaan eat dan drink",
+      "soal": "Tuliskan kembali perbedaan arti \"eat\" dan \"drink\" serta buat masing-masing satu contoh kalimatnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Eat artinya makan untuk makanan (contoh: I eat fried rice). Drink artinya minum untuk minuman (contoh: I drink milk).",
+      "pedoman": "Arti benar (4) + 2 contoh kalimat tepat (6) = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-4",
+      "indikator": "Menulis kembali kalimat menyatakan suka dan tidak suka",
+      "soal": "Tuliskan kembali satu kalimat menyatakan suka (\"I like...\") dan satu kalimat tidak suka (\"I don't like...\") dalam Bahasa Inggris!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "I like fried chicken. I don't like coffee (atau makanan/minuman lain yang sesuai).",
+      "pedoman": "Dua kalimat lengkap dan benar = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-5",
+      "indikator": "Menulis kembali dialog tanya jawab Do you like",
+      "soal": "Tuliskan kembali satu contoh dialog singkat menanyakan makanan kesukaan memakai \"Do you like...?\" dan jawabannya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "A: \"Do you like ice cream?\" B: \"Yes, I do.\" (atau \"No, I don't.\").",
+      "pedoman": "Pertanyaan (5) + jawaban sesuai (5) = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-6",
+      "indikator": "Menyusun kembali kata acak menjadi kalimat benar",
+      "soal": "Susunlah dan tuliskan kembali: \"drinks - a glass of - Sinta - milk\".",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Sinta drinks a glass of milk.",
+      "pedoman": "Susunan kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-7",
+      "indikator": "Memilah makanan dan minuman",
+      "soal": "Kelompokkan ke dalam Food (makanan) dan Drink (minuman): noodle, water, bread, orange juice.",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Food: noodle, bread. Drink: water, orange juice.",
+      "pedoman": "Empat item dikelompokkan benar = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-8",
+      "indikator": "Menerjemahkan kalimat Bahasa Indonesia ke Bahasa Inggris",
+      "soal": "Terjemahkan ke dalam Bahasa Inggris: \"Saya makan nasi goreng dan minum air putih.\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "I eat fried rice and drink water.",
+      "pedoman": "Kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-9",
+      "indikator": "Mengisi kata kerja eat atau drink",
+      "soal": "Isilah dengan \"eat\" atau \"drink\": (a) I ... tea every afternoon. (b) I ... fried chicken for lunch.",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) drink, (b) eat.",
+      "pedoman": "Dua isian benar = skor 10."
+    },
+    {
+      "id": "bing-10-1-ur-10",
+      "indikator": "Menjawab soal pemahaman singkat tentang sarapan",
+      "soal": "Read: \"Budi likes bread and milk for breakfast.\" Apa saja menu sarapan yang disukai Budi?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Roti (bread) dan susu (milk).",
+      "pedoman": "Menyebut roti dan susu = skor 10."
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "id": "bindo-8-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 8,
+  "babJudul": "Hobi yang Jadi Prestasi",
+  "subBabNo": 1,
+  "subBabJudul": "Kegemaran, Teks Prosedur, dan Kata Sambung",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Membaca, Berbicara & Menulis Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan bagaimana hobi positif dapat dilatih menjadi sebuah prestasi.",
+    "Memahami dan mengurutkan teks prosedur (langkah-langkah membuat sesuatu dengan urut).",
+    "Membedakan penggunaan kata sambung \"dan\" (menggabungkan sejajar) serta \"tetapi\" (menyatakan pertentangan).",
+    "Mengenal brosur atau informasi kegiatan sederhana yang mudah dipahami."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Keluargaku Unik untuk SD Kelas II",
+      "penulis": "Widjati Hartiningtyas & Eni Priyanti",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 8 (Hal. 175–204)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Hobi & Prestasi",
+      "arti": "Hobi adalah kegemaran di waktu luang; prestasi adalah hasil membanggakan yang diraih lewat latihan tekun.",
+      "contohKalimat": "Hobi menggambar yang dilatih rajin membawa Lani meraih prestasi juara lomba lukis."
+    },
+    {
+      "istilah": "Teks Prosedur",
+      "arti": "Teks yang berisi alat/bahan serta langkah-langkah berurutan untuk membuat atau melakukan sesuatu.",
+      "contohKalimat": "Cara melipat kertas origami burung bangau disajikan dalam bentuk teks prosedur."
+    },
+    {
+      "istilah": "Kata Sambung \"dan\"",
+      "arti": "Kata penghubung untuk menggabungkan dua hal atau sifat yang sejalan/setara.",
+      "contohKalimat": "Dika gemar bermain bulu tangkis dan berenang setiap hari Minggu."
+    },
+    {
+      "istilah": "Kata Sambung \"tetapi\"",
+      "arti": "Kata penghubung untuk menyatakan dua hal yang berlawanan (didahului tanda koma).",
+      "contohKalimat": "Rani ingin ikut latihan menari, tetapi kakinya sedang terkilir ringan."
+    },
+    {
+      "istilah": "Brosur / Pamflet",
+      "arti": "Lembaran kertas berisi informasi singkat dan gambar menarik tentang acara, kursus, atau lomba.",
+      "contohKalimat": "Ibu membaca brosur lomba mewarnai anak tingkat Kecamatan Porong."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa hobi atau kegiatan yang paling membuatmu gembira saat akhir pekan?",
+    "Mengapa langkah membuat kerajinan kertas harus diikuti secara berurutan dari awal sampai akhir?"
+  ],
+  "pengertian": "Hobi positif (seperti membaca, melukis, menari, melipat origami, atau berolahraga) dapat berbuah prestasi jika ditekuni dengan rajin berlatih. Pada bab ini siswa juga mempelajari teks prosedur (urutan langkah membuat karya), membaca brosur, serta membedakan kata sambung \"dan\" dengan \"tetapi\".",
+  "contohNyata": [
+    "Siti gemar melipat kertas origami menjadi bentuk bangau dan perahu untuk menghias mading kelas di Sidoarjo.",
+    "Rafi suka berlatih menyanyi lagu daerah Jawa Timur sehingga terpilih mewakili sekolah di lomba FLS2N.",
+    "Budi membedakan kata sambung: \"Budi rajin berlatih sepak bola dan lari pagi, tetapi tidak pernah lupa mengerjakan PR.\"",
+    "Ibu Guru membacakan brosur pendaftaran ekstrakurikuler pramuka, tari, dan dokter kecil di sekolah."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Dari Hobi Menjadi Prestasi"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setiap anak memiliki bakat dan hobi yang berbeda. Hobi tidak hanya membuat hati senang, tetapi bisa menjadi prestasi yang membanggakan orang tua dan sekolah. Kuncinya adalah tekun berlatih, mau belajar dari kesalahan, mendengarkan bimbingan pelatih atau guru, dan tidak melupakan tugas belajar utama."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Membaca Teks Prosedur (Langkah Berkarya)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Contoh Teks Prosedur Membuat Pembatas Buku Lipat (Origami):",
+      "items": [
+        "Siapkan bahan: satu lembar kertas origami persegi warna cerah dan spidol.",
+        "Langkah 1: Lipat kertas secara diagonal menjadi bentuk segitiga sama kaki.",
+        "Langkah 2: Lipat kedua ujung sudut kiri dan kanan ke atas menuju puncak segitiga.",
+        "Langkah 3: Buka kembali lipatan lalu selipkan kedua ujung itu masuk ke saku bagian dalam.",
+        "Langkah 4: Gambar mata, mulut, atau hiasan lucu memakai spidol pada bagian depan."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Membedakan Kata Sambung \"dan\" serta \"tetapi\""
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Aturan Kata Sambung Kelas 2 SD",
+      "header": [
+        "Kata Sambung",
+        "Fungsi Kalimat",
+        "Contoh Kalimat Lengkap"
+      ],
+      "rows": [
+        [
+          "dan",
+          "Menghubungkan hal yang sejalan/setara (tanpa koma jika hanya dua hal)",
+          "Sinta suka membaca buku cerita dan menggambar pemandangan."
+        ],
+        [
+          "tetapi",
+          "Menghubungkan hal yang berlawanan (wajib didahului koma)",
+          "Budi ingin berlatih sepeda di lapangan, tetapi hujan turun sangat lebat."
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Hobi positif akan menghasilkan prestasi bila ditekuni dengan rajin berlatih, sabar, dan disiplin.",
+    "Teks prosedur adalah teks berisi tujuan, alat/bahan, dan urutan langkah membuat sesuatu secara urut.",
+    "Kata sambung \"dan\" dipakai menggabungkan dua hal yang setara atau sejalan.",
+    "Kata sambung \"tetapi\" menyatakan pertentangan dan wajib didahului tanda koma (,).",
+    "Brosur menyajikan informasi ringkas mengenai jadwal, tempat, dan cara mendaftar suatu kegiatan."
+  ],
+  "tahukahKamu": "Seni melipat kertas tanpa menggunakan lem maupun gunting berasal dari Jepang dan disebut Origami (\"ori\" = melipat, \"kami\" = kertas). Di Indonesia seni melipat juga melatih ketelitian jari dan konsentrasi anak!",
+  "rangkuman": [
+    "Setiap hobi yang baik patut dikembangkan agar tumbuh menjadi keterampilan dan prestasi.",
+    "Mengikuti teks prosedur harus berurutan dari langkah pertama hingga langkah terakhir agar hasilnya rapi.",
+    "Memakai kata sambung \"dan\" serta \", tetapi\" membuat cerita kegiatan harian menjadi jelas dan enak dibaca."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bahasa_pasar_tradisional_1796563865202.jpg",
+      "caption": "Suasana ramah anak SD berinteraksi sopan dengan kata ajaib dan mengembangkan hobi di lingkungan Sidoarjo.",
+      "alt": "Ilustrasi vektor suasana pasar tradisional Sidoarjo dan interaksi ramah",
+      "prompt": "Clean flat educational vector illustration on white background showing polite Indonesian children at a clean Sidoarjo community stall",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bindo-8-1-pg-1",
+      "indikator": "Menyebutkan cara hobi menjadi prestasi",
+      "soal": "Agar hobi menggambar atau bermain bola dapat menjadi prestasi yang membanggakan, anak harus ....",
+      "pilihan": {
+        "A": "berlatih dengan tekun, sabar, dan tidak mudah menyerah",
+        "B": "berhenti berlatih jika pernah kalah satu kali",
+        "C": "menyombongkan gambar tanpa mau memperbaiki kesalahan",
+        "D": "melupakan seluruh pekerjaan rumah dari guru"
+      },
+      "kunci": "A",
+      "pembahasan": "Prestasi diraih melalui latihan tekun, disiplin, dan sikap pantang menyerah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-2",
+      "indikator": "Mengenal arti teks prosedur",
+      "soal": "Teks yang berisi alat, bahan, dan langkah-langkah berurutan untuk membuat sesuatu disebut ....",
+      "pilihan": {
+        "A": "fabel",
+        "B": "teks prosedur",
+        "C": "pantun",
+        "D": "surat izin"
+      },
+      "kunci": "B",
+      "pembahasan": "Teks prosedur memandu pembaca melakukan atau membuat sesuatu langkah demi langkah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-3",
+      "indikator": "Mengenal seni melipat kertas origami",
+      "soal": "Seni melipat kertas warna menjadi bentuk bunga atau burung disebut ....",
+      "pilihan": {
+        "A": "melukis",
+        "B": "memahat",
+        "C": "origami",
+        "D": "memasak"
+      },
+      "kunci": "C",
+      "pembahasan": "Origami adalah seni melipat kertas menjadi berbagai bentuk tanpa harus menggunting banyak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-4",
+      "indikator": "Menggunakan kata sambung \"dan\"",
+      "soal": "Dina gemar membaca cerita rakyat ... menulis puisi di buku catatan. Kata sambung yang tepat adalah ....",
+      "pilihan": {
+        "A": "tetapi",
+        "B": "sedangkan",
+        "C": "melainkan",
+        "D": "dan"
+      },
+      "kunci": "D",
+      "pembahasan": "Membaca dan menulis adalah dua kegiatan sejalan, maka dihubungkan dengan kata \"dan\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-5",
+      "indikator": "Menggunakan kata sambung \"tetapi\"",
+      "soal": "Rafi ingin bermain bulu tangkis di halaman, ... raketnya ternyata putus senarnya. Kata sambung yang tepat adalah ....",
+      "pilihan": {
+        "A": "tetapi",
+        "B": "dan",
+        "C": "atau",
+        "D": "serta"
+      },
+      "kunci": "A",
+      "pembahasan": "Ingin bermain berlawanan dengan keadaan raket rusak, maka dihubungkan dengan \"tetapi\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-6",
+      "indikator": "Mengidentifikasi fungsi brosur",
+      "soal": "Lembaran informasi singkat berisi waktu, tempat, dan syarat mengikuti lomba melukis disebut ....",
+      "pilihan": {
+        "A": "kamus bahasa",
+        "B": "brosur",
+        "C": "novel tebal",
+        "D": "buku harian"
+      },
+      "kunci": "B",
+      "pembahasan": "Brosur berfungsi menginformasikan suatu acara, kursus, atau lomba secara ringkas dan menarik.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-7",
+      "indikator": "Mengetahui bagian awal teks prosedur",
+      "soal": "Sebelum memulai langkah-langkah membuat kerajinan tangan pada teks prosedur, hal pertama yang harus disiapkan adalah ....",
+      "pilihan": {
+        "A": "hadiah piala juara",
+        "B": "bingkai kaca besar",
+        "C": "alat dan bahan yang diperlukan",
+        "D": "poster iklan lomba"
+      },
+      "kunci": "C",
+      "pembahasan": "Menyiapkan alat dan bahan di awal memastikan pembuatan karya berjalan lancar tanpa terhenti.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-8",
+      "indikator": "Menentukan kata kerja langkah prosedur",
+      "soal": "Kata perintah sopan yang sering digunakan dalam langkah teks prosedur melipat kertas adalah ....",
+      "pilihan": {
+        "A": "tidurlah",
+        "B": "tangislah",
+        "C": "berlarilah",
+        "D": "lipatlah"
+      },
+      "kunci": "D",
+      "pembahasan": "Teks prosedur memakai kata kerja tindakan sesuai kegiatan, seperti siapkan, lipatlah, guntinglah, atau tempelkan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-8-1-pg-9",
+      "indikator": "Mengurutkan langkah prosedur menyeduh susu hangat",
+      "soal": "Urutan langkah membuat segelas susu hangat yang benar adalah: (1) Tuang air hangat secukupnya, (2) Masukkan dua sendok susu bubuk ke gelas, (3) Aduk hingga larut merata, (4) Siapkan gelas bersih dan sendok. Urutan yang tepat adalah ....",
+      "pilihan": {
+        "A": "(4) - (2) - (1) - (3)",
+        "B": "(1) - (2) - (3) - (4)",
+        "C": "(3) - (1) - (4) - (2)",
+        "D": "(2) - (3) - (4) - (1)"
+      },
+      "kunci": "A",
+      "pembahasan": "Siapkan gelas -> masukkan susu bubuk -> tuang air hangat -> aduk rata.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-10",
+      "indikator": "Memilih kalimat dengan kata sambung tepat",
+      "soal": "Kalimat di bawah ini yang menggunakan kata sambung dan tanda baca paling benar adalah ....",
+      "pilihan": {
+        "A": "Siti rajin belajar, dan berlatih menari.",
+        "B": "Siti ingin menjadi juara menyanyi, tetapi suaranya sedang serak.",
+        "C": "Siti ingin membeli kuas gambar tetapi, toko alat tulis sudah tutup.",
+        "D": "Siti membawa cat air tetapi kuas ke ruang kelas."
+      },
+      "kunci": "B",
+      "pembahasan": "Tanda koma diletakkan sebelum \"tetapi\", dan tidak perlu koma sebelum \"dan\" bila hanya dua kegiatan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-11",
+      "indikator": "Menentukan informasi utama brosur lomba",
+      "soal": "Pada sebuah brosur tertulis: \"Lomba Tari Tradisional SD Kelas 1-3. Hari: Sabtu, 12 Mei. Tempat: Pendopo Kecamatan Porong. Pendaftaran: Gratis di Pak Hendra.\" Dari brosur tersebut, biaya pendaftarannya adalah ....",
+      "pilihan": {
+        "A": "Rp10.000,00",
+        "B": "Rp25.000,00",
+        "C": "gratis (tidak dipungut biaya)",
+        "D": "membawa uang tabungan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada brosur tertulis jelas keterangan \"Pendaftaran: Gratis\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-12",
+      "indikator": "Membedakan dua hobi positif dan negatif",
+      "soal": "Manakah kegiatan waktu luang berikut yang termasuk hobi positif dan menyehatkan?",
+      "pilihan": {
+        "A": "Bermain gim ponsel seharian hingga lupa makan",
+        "B": "Mencoret-coret tembok pagar tetangga",
+        "C": "Tidur sepanjang hari Minggu tanpa keluar kamar",
+        "D": "Bersepeda pagi, menanam tanaman hias, dan membaca buku cerita"
+      },
+      "kunci": "D",
+      "pembahasan": "Bersepeda, berkebun, dan membaca adalah hobi positif yang bermanfaat bagi fisik dan pengetahuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-13",
+      "indikator": "Memilih kata sambung untuk dua kelebihan",
+      "soal": "Kakak pandai membuat layang-layang ... mahir memainkannya di lapangan sore hari. Kata sambung paling tepat adalah ....",
+      "pilihan": {
+        "A": "dan",
+        "B": "tetapi",
+        "C": "melainkan",
+        "D": "kecuali"
+      },
+      "kunci": "A",
+      "pembahasan": "Kedua kemampuan tersebut sejalan dan saling melengkapi sehingga memakai kata sambung \"dan\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-14",
+      "indikator": "Menentukan kata sambung untuk dua hal bertentangan",
+      "soal": "Adi sangat menyukai pelajaran olahraga, ... ia selalu menjaga waktu belajar matematika juga. Jika maknanya membandingkan dua hal berbeda yang tetap dilakukan, kata tepat adalah ....",
+      "pilihan": {
+        "A": "atau",
+        "B": "tetapi",
+        "C": "maka",
+        "D": "karena"
+      },
+      "kunci": "B",
+      "pembahasan": "Kalimat memakai tanda koma sebelum rumpang yang menunjukkan pertentangan/perimbangan dengan \"tetapi\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-15",
+      "indikator": "Mengidentifikasi sikap saat gagal dalam lomba hobi",
+      "soal": "Bila karyamu belum berhasil menjadi juara pertama dalam lomba mewarnai sekolah, sikap terpuji yang harus kamu lakukan adalah ....",
+      "pilihan": {
+        "A": "merobek gambar sendiri sambil marah",
+        "B": "berhenti mewarnai selamanya",
+        "C": "mengucapkan selamat kepada pemenang dan terus berlatih agar lebih bagus lagi",
+        "D": "mengejek gambar teman yang menang"
+      },
+      "kunci": "C",
+      "pembahasan": "Sikap sportif menghargai pemenang dan terus berlatih akan mengantar kepada prestasi berikutnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-16",
+      "indikator": "Memahami aturan waktu antara hobi dan belajar",
+      "soal": "Sinta memiliki hobi menari tradisional. Agar hobinya tidak mengganggu nilai pelajaran di sekolah, Sinta sebaiknya ....",
+      "pilihan": {
+        "A": "hanya menari sepanjang hari tanpa membuka buku",
+        "B": "meninggalkan jam pelajaran kelas untuk latihan menari",
+        "C": "mengerjakan PR sambil menonton video tari sampai tengah malam",
+        "D": "membuat jadwal teratur antara waktu mengerjakan tugas sekolah dan jadwal latihan menari"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengatur jadwal seimbang memastikan hobi dan pelajaran sekolah sama-sama sukses.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-8-1-pg-17",
+      "indikator": "Menganalisis kesalahan urutan teks prosedur",
+      "soal": "Dalam membuat bingkai foto kardus bekas, jika siswa langsung mengelem hiasan kancing sebelum kardusnya digunting membentuk bingkai, akibatnya adalah ....",
+      "pilihan": {
+        "A": "hiasan kancing bisa ikut terpotong atau bingkai menjadi berantakan tidak rapi",
+        "B": "kardus otomatis tergunting sendiri dengan rapi",
+        "C": "foto menjadi tercetak lebih besar",
+        "D": "lem menjadi lebih cepat kering tanpa masalah"
+      },
+      "kunci": "A",
+      "pembahasan": "Langkah teks prosedur harus urut: pola dan pemotongan dasar diselesaikan dulu baru dihias dan ditempel.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-8-1-pg-18",
+      "indikator": "Menggabungkan dua kalimat dengan kata sambung tepat",
+      "soal": "Kalimat 1: \"Rani rajin berlatih bulu tangkis.\" Kalimat 2: \"Rani tetap rendah hati saat menang lomba.\" Jika digabung menjadi satu kalimat yang tepat adalah ....",
+      "pilihan": {
+        "A": "Rani rajin berlatih bulu tangkis, tetapi tetap rendah hati saat menang lomba.",
+        "B": "Rani rajin berlatih bulu tangkis dan tetap rendah hati saat menang lomba.",
+        "C": "Rani rajin berlatih bulu tangkis atau tetap rendah hati saat menang lomba.",
+        "D": "Rani rajin berlatih bulu tangkis tetapi, tetap rendah hati."
+      },
+      "kunci": "B",
+      "pembahasan": "Kedua sifat baik tersebut sejalan sehingga paling tepat digabung dengan kata sambung \"dan\".",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-8-1-pg-19",
+      "indikator": "Menarik kesimpulan dari kutipan brosur kegiatan",
+      "soal": "Di brosur Klub Sains Anak Sidoarjo tertulis: \"Terbuka untuk siswa SD kelas 1–3. Bawa pensil warna dan botol air minum. Daftar paling lambat hari Kamis.\" Jika Budi siswa kelas 2 datang mendaftar hari Jumat, maka ....",
+      "pilihan": {
+        "A": "Budi pasti langsung diterima sebagai peserta pertama",
+        "B": "Budi tidak perlu membawa pensil warna",
+        "C": "Budi sudah terlambat mendaftar karena batas akhirnya adalah hari Kamis",
+        "D": "kegiatan hanya untuk siswa kelas 6 SD"
+      },
+      "kunci": "C",
+      "pembahasan": "Membaca brosur dengan teliti memperhatikan batas akhir pendaftaran (\"paling lambat hari Kamis\").",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-8-1-pg-20",
+      "indikator": "Menilai perbedaan karya buatan tangan dan produk toko",
+      "soal": "Pembatas buku hasil lipatan tangan siswa kelas 2 kadang belum sesempurna buatan pabrik, tetapi tetap istimewa karena ....",
+      "pilihan": {
+        "A": "harganya jauh lebih mahal daripada emas",
+        "B": "tidak bisa dipakai menandai halaman buku",
+        "C": "dibuat tanpa mengikuti aturan sama sekali",
+        "D": "melatih kesabaran, ketelitian tangan, serta lahir dari usaha kreatif sendiri"
+      },
+      "kunci": "D",
+      "pembahasan": "Karya sendiri melatih kreativitas, motorik halus jari, dan kebanggaan atas usaha sendiri.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-8-1-ur-1",
+      "indikator": "Menulis kembali pengertian hobi dan prestasi",
+      "soal": "Tuliskan kembali apa arti hobi dan bagaimana cara mengubah hobi menjadi prestasi!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Hobi adalah kegiatan kegemaran di waktu luang. Hobi dapat menjadi prestasi jika dilatih dengan tekun, sabar, disiplin, dan mau belajar dari kesalahan.",
+      "pedoman": "Arti hobi (4) + cara meraih prestasi (6)."
+    },
+    {
+      "id": "bindo-8-1-ur-2",
+      "indikator": "Menulis kembali pengertian teks prosedur",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan teks prosedur beserta dua bagian utamanya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Teks prosedur adalah teks yang memandu cara membuat atau melakukan sesuatu secara berurutan. Dua bagian utamanya adalah alat/bahan dan urutan langkah-langkah.",
+      "pedoman": "Arti teks prosedur (5) + alat/bahan dan langkah (5)."
+    },
+    {
+      "id": "bindo-8-1-ur-3",
+      "indikator": "Membedakan fungsi kata sambung dan vs tetapi",
+      "soal": "Jelaskan perbedaan kegunaan kata sambung \"dan\" dengan kata sambung \"tetapi\"!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kata sambung \"dan\" menggabungkan dua hal yang sejalan/setara, sedangkan \"tetapi\" menghubungkan dua hal yang berlawanan (didahului tanda koma).",
+      "pedoman": "Fungsi dan (5) + fungsi tetapi dengan koma (5)."
+    },
+    {
+      "id": "bindo-8-1-ur-4",
+      "indikator": "Melengkapi dua kalimat dengan dan / tetapi",
+      "soal": "Isilah titik-titik dengan kata sambung \"dan\" atau \", tetapi\": (a) Ayah membeli bola ... raket baru. (b) Rafi ingin bersepeda ... ban sepedanya kempis.",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) Ayah membeli bola dan raket baru. (b) Rafi ingin bersepeda, tetapi ban sepedanya kempis.",
+      "pedoman": "(a) dan = 5 poin; (b) \", tetapi\" = 5 poin."
+    },
+    {
+      "id": "bindo-8-1-ur-5",
+      "indikator": "Menulis 4 langkah membuat pembatas buku/origami",
+      "soal": "Tuliskan kembali empat langkah berurutan membuat kerajinan sederhana (seperti origami perahu atau pembatas buku)!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Siapkan kertas persegi origami dan spidol, 2) Lipat kertas berbentuk segitiga atau lipatan dasar rapi, 3) Lipat sisi kiri dan kanan ke tengah sesuai bentuk, 4) Beri hiasan gambar mata atau pola warna.",
+      "pedoman": "Empat langkah logis berurutan = skor 10."
+    },
+    {
+      "id": "bindo-8-1-ur-6",
+      "indikator": "Menjelaskan isi informasi dalam brosur",
+      "soal": "Sebutkan tiga hal penting yang biasa tercantum pada sebuah brosur lomba atau kegiatan anak!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Nama acara atau lomba serta syarat usia peserta, 2) Hari, tanggal, dan tempat pelaksanaan, 3) Cara dan batas waktu pendaftaran.",
+      "pedoman": "Tiga informasi utama brosur = skor 10."
+    },
+    {
+      "id": "bindo-8-1-ur-7",
+      "indikator": "Menuliskan hobi pribadi dan rencana latihannya",
+      "soal": "Apa hobi positif yang paling kamu sukai, dan bagaimana cara kamu melatihnya agar menjadi prestasi?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: Hobi saya menggambar. Saya melatihnya dengan rajin berlatih setiap akhir pekan, belajar memadukan warna, dan berani ikut lomba mewarnai.",
+      "pedoman": "Menyebut hobi + cara latihan positif = skor 10."
+    },
+    {
+      "id": "bindo-8-1-ur-8",
+      "indikator": "Menjelaskan alasan langkah prosedur harus urut",
+      "soal": "Mengapa langkah-langkah dalam teks prosedur harus dikerjakan secara berurutan dari awal sampai akhir?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar hasilnya rapi, benar, tidak rusak, dan mudah diikuti tanpa kebingungan.",
+      "pedoman": "Menjelaskan hasil rapi dan tidak gagal = skor 10."
+    },
+    {
+      "id": "bindo-8-1-ur-9",
+      "indikator": "Membuat kalimat memakai kata sambung tetapi",
+      "soal": "Buatlah satu kalimat menggunakan kata sambung \"tetapi\" dengan tanda koma dan titik yang benar!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: \"Lani suka makan es krim, tetapi ia tidak lupa menyikat gigi setelahnya.\"",
+      "pedoman": "Kalimat pertentangan logis + koma sebelum tetapi + kapital & titik = skor 10."
+    },
+    {
+      "id": "bindo-8-1-ur-10",
+      "indikator": "Menyebutkan cara membagi waktu antara hobi dan belajar",
+      "soal": "Bagaimana caramu mengatur waktu agar hobi bermain atau berlatih tidak mengganggu tugas sekolah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menyelesaikan tugas sekolah (PR) dan belajar terlebih dahulu sebelum menyalurkan hobi bermain atau berlatih.",
+      "pedoman": "Mengutamakan belajar/PR atau jadwal seimbang = skor 10."
+    }
+  ]
+}

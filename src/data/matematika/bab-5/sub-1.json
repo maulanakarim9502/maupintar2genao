@@ -1,0 +1,499 @@
+{
+  "id": "matematika-5-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 5,
+  "babJudul": "Pecahan",
+  "subBabNo": 1,
+  "subBabJudul": "Setengah (1/2) dan Seperempat (1/4)",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Bilangan Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menunjukkan pecahan setengah (1/2) dan seperempat (1/4) dari satu benda utuh yang dibagi sama besar.",
+    "Menentukan setengah (1/2) dan seperempat (1/4) dari sekumpulan benda.",
+    "Mengenal istilah pembilang dan penyebut serta membandingkan ukuran pecahan 1/2 dan 1/4."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas II",
+      "penulis": "Dara Retno Wulan & Rasfaniwaty",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 5 (Hal. 143–170)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pecahan",
+      "arti": "Bilangan yang menyatakan bagian dari satu keseluruhan yang dibagi sama besar.",
+      "contohKalimat": "Satu kue apem yang dipotong menjadi dua bagian sama besar menunjukkan pecahan setengah."
+    },
+    {
+      "istilah": "Setengah (1/2)",
+      "arti": "Satu bagian dari dua bagian keseluruhan yang ukurannya sama besar.",
+      "contohKalimat": "Budi makan 1 dari 2 potong roti sama besar, artinya Budi makan 1/2 bagian roti."
+    },
+    {
+      "istilah": "Seperempat (1/4)",
+      "arti": "Satu bagian dari empat bagian keseluruhan yang ukurannya sama besar.",
+      "contohKalimat": "Satu martabak dipotong 4 bagian sama besar; tiap potong nilainya 1/4."
+    },
+    {
+      "istilah": "Pembilang & Penyebut",
+      "arti": "Angka di atas garis pecahan disebut pembilang; angka di bawah garis disebut penyebut.",
+      "contohKalimat": "Pada pecahan 1/4, angka 1 adalah pembilang dan angka 4 adalah penyebut."
+    },
+    {
+      "istilah": "Sama Besar",
+      "arti": "Setiap potongan memiliki ukuran atau banyaknya benda yang persis sama rata.",
+      "contohKalimat": "Agar bernilai pecahan 1/2, dua potong semangka harus berukuran sama besar."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika satu buah donat dipotong menjadi satu bagian sangat besar dan satu bagian kecil sekali, apakah itu disebut setengah?",
+    "Mana yang potongannya lebih besar: 1/2 kue bolu atau 1/4 kue bolu yang ukurannya sama?"
+  ],
+  "pengertian": "Pecahan menyatakan bagian dari benda utuh atau kumpulan benda yang dibagi sama besar. Pecahan setengah (1/2) berarti 1 dari 2 bagian sama besar, sedangkan seperempat (1/4) berarti 1 dari 4 bagian sama besar.",
+  "contohNyata": [
+    "Ibu di Porong memotong satu buah kue lumpur menjadi 2 bagian sama besar untuk Rafi dan adiknya, masing-masing mendapat 1/2 bagian.",
+    "Satu loyang pizza dipotong menjadi 4 bagian sama besar; setiap 1 potongan bernilai 1/4.",
+    "Dari 8 buah kelereng, setengah bagiannya adalah 8 : 2 = 4 butir kelereng.",
+    "Dari 12 buah jeruk, seperempat bagiannya adalah 12 : 4 = 3 buah jeruk."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pecahan Setengah (1/2) dan Seperempat (1/4) dari Benda Utuh"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Syarat utama terbentuknya pecahan adalah benda utuh harus dibagi menjadi bagian-bagian yang SAMA BESAR. Jika 1 kertas utuh dilipat dan digunting tepat di tengah menjadi 2 bagian sama besar, satu bagiannya bernilai 1/2 (dibaca: satu per dua atau setengah). Jika dibagi 4 bagian sama besar, satu bagiannya bernilai 1/4 (dibaca: satu per empat atau seperempat)."
+    },
+    {
+      "tipe": "visualMatematika",
+      "visualJenis": "pecahan",
+      "judul": "Diagram Pecahan 1/2 dan 1/4 pada Lingkaran serta Persegi Panjang"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Pembilang, Penyebut, dan Perbandingan 1/2 vs 1/4"
+    },
+    {
+      "tipe": "rumus",
+      "judul": "Aturan Penulisan Pecahan",
+      "isi": "a / b  ->  a = Pembilang (bagian yang diambil/diarsir), b = Penyebut (jumlah seluruh potongan sama besar). Semakin banyak bagian dibagi, ukuran tiap potongan makin kecil: 1/2 > 1/4."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Pecahan dari Kumpulan Benda"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Rumus Cepat SIBER Menghitung Pecahan Kumpulan Benda",
+      "isi": "Untuk mencari 1/2 dari kumpulan benda: bagilah jumlah seluruh benda menjadi 2 kelompok sama banyak (jumlah : 2). Contoh: 1/2 dari 10 buku = 10 : 2 = 5 buku. Untuk mencari 1/4 dari kumpulan benda: bagilah menjadi 4 kelompok sama banyak (jumlah : 4). Contoh: 1/4 dari 8 pensil = 8 : 4 = 2 pensil."
+    }
+  ],
+  "hafalkan": [
+    "Syarat utama pecahan: benda utuh atau kumpulan benda wajib dibagi SAMA BESAR atau sama banyak.",
+    "1/2 (setengah / satu per dua) adalah 1 bagian dari 2 bagian sama besar.",
+    "1/4 (seperempat / satu per empat) adalah 1 bagian dari 4 bagian sama besar.",
+    "Pada pecahan 1/4, angka 1 adalah pembilang (atas) dan angka 4 adalah penyebut (bawah).",
+    "Dari benda utuh yang sama besar, pecahan 1/2 lebih besar daripada 1/4 (1/2 > 1/4)."
+  ],
+  "tahukahKamu": "Kata \"pecahan\" berasal dari kata \"pecah\". Namun dalam matematika, bukan sembarang pecah! Semua pecahannya harus adil sama rata ukurannya.",
+  "rangkuman": [
+    "Setengah (1/2) membagi keseluruhan menjadi 2 bagian sama besar; seperempat (1/4) membaginya menjadi 4 bagian sama besar.",
+    "Bilangan di atas garis disebut pembilang dan bilangan di bawah garis disebut penyebut.",
+    "1/2 dari sekumpulan benda dicari dengan membagi 2 sama banyak; 1/4 dicari dengan membagi 4 sama banyak."
+  ],
+  "gambar": [],
+  "alasanTanpaGambar": "Menggunakan diagram vektor SVG presisi agar pecahan, jarum jam analog, balok nilai tempat puluhan-satuan, serta diagram turus dan gambar terbaca 100% akurat.",
+  "pilgan": [
+    {
+      "id": "matematika-5-1-pg-1",
+      "indikator": "Menentukan lambang pecahan setengah",
+      "soal": "Satu buah apel dipotong menjadi dua bagian yang sama besar. Setiap satu potongan apel bernilai pecahan ....",
+      "pilihan": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "1/4",
+        "D": "2/4"
+      },
+      "kunci": "A",
+      "pembahasan": "Satu dari dua bagian sama besar ditulis 1/2 (setengah).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-2",
+      "indikator": "Menentukan lambang pecahan seperempat",
+      "soal": "Satu loyang kue lumpur dipotong menjadi empat bagian yang sama besar. Satu potong kue tersebut menyatakan pecahan ....",
+      "pilihan": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "1/3",
+        "D": "4/1"
+      },
+      "kunci": "B",
+      "pembahasan": "Satu bagian dari empat bagian sama besar ditulis 1/4 (seperempat).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-3",
+      "indikator": "Membaca lambang pecahan 1/4",
+      "soal": "Lambang pecahan 1/4 dibaca ....",
+      "pilihan": {
+        "A": "empat per satu",
+        "B": "satu per dua",
+        "C": "satu per empat atau seperempat",
+        "D": "dua per empat"
+      },
+      "kunci": "C",
+      "pembahasan": "1/4 dibaca satu per empat atau seperempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-4",
+      "indikator": "Menentukan syarat pecahan",
+      "soal": "Sebuah roti dipotong menjadi 2 bagian, tetapi satu potong sangat besar dan satu potong sangat kecil. Potongan tersebut ... pecahan 1/2.",
+      "pilihan": {
+        "A": "sudah tepat disebut",
+        "B": "sama dengan",
+        "C": "lebih adil daripada",
+        "D": "bukan merupakan"
+      },
+      "kunci": "D",
+      "pembahasan": "Syarat pecahan adalah tiap potongan harus sama besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-5",
+      "indikator": "Menentukan penyebut pecahan",
+      "soal": "Pada pecahan 1/4, angka 4 yang berada di bagian bawah disebut ....",
+      "pilihan": {
+        "A": "penyebut",
+        "B": "pembilang",
+        "C": "perkalian",
+        "D": "bilangan utuh"
+      },
+      "kunci": "A",
+      "pembahasan": "Angka di atas garis disebut pembilang (1), sedangkan di bawah garis disebut penyebut (4).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-6",
+      "indikator": "Menentukan pembilang pecahan",
+      "soal": "Pada pecahan 1/2, angka 1 yang terletak di bagian atas disebut ....",
+      "pilihan": {
+        "A": "penyebut",
+        "B": "pembilang",
+        "C": "puluhan",
+        "D": "sisa"
+      },
+      "kunci": "B",
+      "pembahasan": "Pembilang terletak di bagian atas tanda per.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-7",
+      "indikator": "Menghitung 1/2 dari kumpulan 6 benda",
+      "soal": "Ada 6 buah pensil di atas meja. Setengah (1/2) bagian dari pensil tersebut adalah sebanyak ....",
+      "pilihan": {
+        "A": "2 pensil",
+        "B": "4 pensil",
+        "C": "3 pensil",
+        "D": "5 pensil"
+      },
+      "kunci": "C",
+      "pembahasan": "Setengah dari 6 pensil = 6 : 2 = 3 pensil.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-8",
+      "indikator": "Menghitung 1/4 dari kumpulan 8 benda",
+      "soal": "Ibu membawa 8 buah jeruk. Seperempat (1/4) bagian dari jeruk ibu berjumlah ....",
+      "pilihan": {
+        "A": "4 jeruk",
+        "B": "3 jeruk",
+        "C": "1 jeruk",
+        "D": "2 jeruk"
+      },
+      "kunci": "D",
+      "pembahasan": "Seperempat dari 8 jeruk = 8 : 4 = 2 jeruk.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-5-1-pg-9",
+      "indikator": "Menghitung 1/2 dari 12 benda",
+      "soal": "Di kelas terdapat 12 buah buku cerita. Setengah (1/2) dari buku cerita tersebut berjumlah ....",
+      "pilihan": {
+        "A": "6 buku",
+        "B": "4 buku",
+        "C": "3 buku",
+        "D": "8 buku"
+      },
+      "kunci": "A",
+      "pembahasan": "1/2 dari 12 = 12 : 2 = 6 buku.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-10",
+      "indikator": "Menghitung 1/4 dari 12 benda",
+      "soal": "Rafi memiliki 12 butir kelereng. Ia memberikan 1/4 bagian kelerengnya kepada adiknya. Banyak kelereng yang diberikan adalah ....",
+      "pilihan": {
+        "A": "2 butir",
+        "B": "3 butir",
+        "C": "4 butir",
+        "D": "6 butir"
+      },
+      "kunci": "B",
+      "pembahasan": "1/4 dari 12 = 12 : 4 = 3 butir kelereng.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-11",
+      "indikator": "Membandingkan ukuran 1/2 dan 1/4",
+      "soal": "Budi memiliki 2 kue donat berukuran sama persis. Kue pertama dibagi 2 sama besar, kue kedua dibagi 4 sama besar. Potongan manakah yang ukurannya lebih besar?",
+      "pilihan": {
+        "A": "1/4 lebih besar daripada 1/2",
+        "B": "1/4 dan 1/2 ukurannya selalu sama persis",
+        "C": "1/2 lebih besar daripada 1/4",
+        "D": "Keduanya tidak bisa dibandingkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kue yang dibagi 2 menghasilkan potongan (1/2) lebih besar dibandingkan yang dibagi 4 (1/4).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-12",
+      "indikator": "Menentukan bagian tidak diarsir pada kotak 4 bagian",
+      "soal": "Sebuah persegi panjang dibagi 4 kotak sama besar. Kotak yang berwarna ungu ada 1 buah, sisanya berwarna putih. Kotak berwarna ungu menyatakan pecahan ....",
+      "pilihan": {
+        "A": "1/2",
+        "B": "3/4",
+        "C": "4/4",
+        "D": "1/4"
+      },
+      "kunci": "D",
+      "pembahasan": "1 bagian berwarna dari 4 kotak sama besar bernilai 1/4.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-13",
+      "indikator": "Menentukan total bagian penyusun 1 utuh dari seperempat",
+      "soal": "Untuk menyusun kembali 1 buah semangka utuh, diperlukan sebanyak ... potong semangka berukuran 1/4.",
+      "pilihan": {
+        "A": "4 potong",
+        "B": "2 potong",
+        "C": "3 potong",
+        "D": "5 potong"
+      },
+      "kunci": "A",
+      "pembahasan": "Satu benda utuh terdiri dari 4 bagian seperempat (4/4 = 1).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-14",
+      "indikator": "Menentukan jumlah keseluruhan dari nilai setengah",
+      "soal": "Setengah dari jumlah permen milik Lani adalah 5 permen. Jumlah seluruh permen Lani mula-mula adalah ....",
+      "pilihan": {
+        "A": "7 permen",
+        "B": "10 permen",
+        "C": "15 permen",
+        "D": "20 permen"
+      },
+      "kunci": "B",
+      "pembahasan": "Karena setengahnya 5, maka 2 bagian sama besar = 5 + 5 = 10 permen.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-15",
+      "indikator": "Menghitung 1/2 dari 20 benda",
+      "soal": "Siswa kelas 2A berjumlah 20 anak. Setengah dari siswa kelas 2A adalah anak perempuan. Banyak siswa perempuan adalah ....",
+      "pilihan": {
+        "A": "5 anak",
+        "B": "8 anak",
+        "C": "10 anak",
+        "D": "15 anak"
+      },
+      "kunci": "C",
+      "pembahasan": "1/2 dari 20 = 20 : 2 = 10 anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-16",
+      "indikator": "Menentukan jumlah total dari seperempat bagian",
+      "soal": "Seperempat (1/4) dari banyak ikan koi di kolam kecil Pak Budi adalah 3 ekor. Jumlah semua ikan koi di kolam itu adalah ....",
+      "pilihan": {
+        "A": "7 ekor",
+        "B": "8 ekor",
+        "C": "10 ekor",
+        "D": "12 ekor"
+      },
+      "kunci": "D",
+      "pembahasan": "Satu kelompok seperempat berisi 3 ekor, maka 4 kelompok = 4 x 3 = 12 ekor.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-5-1-pg-17",
+      "indikator": "Memecahkan soal cerita dua langkah pecahan 1/2",
+      "soal": "Siti mempunyai 16 stiker bintang. Setengah bagian stikernya ia tempelkan di buku tugas. Banyak stiker Siti yang BELUM ditempelkan tersisa ....",
+      "pilihan": {
+        "A": "8 stiker",
+        "B": "4 stiker",
+        "C": "6 stiker",
+        "D": "12 stiker"
+      },
+      "kunci": "A",
+      "pembahasan": "1/2 dari 16 = 8 stiker ditempel; sisa yang belum ditempel = 16 - 8 = 8 stiker.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-5-1-pg-18",
+      "indikator": "Memecahkan soal cerita pecahan 1/4 dan pengurangan",
+      "soal": "Sebuah keranjang berisi 20 buah mangga Porong. Sebanyak 1/4 bagian mangga dibagikan kepada tetangga. Sisa mangga yang masih berada di keranjang ada ....",
+      "pilihan": {
+        "A": "5 buah",
+        "B": "15 buah",
+        "C": "10 buah",
+        "D": "16 buah"
+      },
+      "kunci": "B",
+      "pembahasan": "1/4 dari 20 = 20 : 4 = 5 buah dibagikan. Sisa = 20 - 5 = 15 buah.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-5-1-pg-19",
+      "indikator": "Membandingkan dua nilai pecahan dari jumlah berbeda",
+      "soal": "Dika mendapat 1/2 dari 10 roti bolu, sedangkan Edo mendapat 1/4 dari 20 roti bolu yang sama ukurannya. Pernyataan yang benar adalah ....",
+      "pilihan": {
+        "A": "Dika mendapat lebih banyak roti daripada Edo",
+        "B": "Edo mendapat lebih banyak roti daripada Dika",
+        "C": "Dika dan Edo sama-sama mendapat 5 buah roti bolu",
+        "D": "Dika hanya mendapat 2 buah roti bolu"
+      },
+      "kunci": "C",
+      "pembahasan": "1/2 dari 10 = 5 roti, dan 1/4 dari 20 = 5 roti. Keduanya menerima jumlah yang sama yaitu 5 roti.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-5-1-pg-20",
+      "indikator": "Menentukan bentuk potongan lipatan kertas menjadi seperempat",
+      "soal": "Sehelai kertas persegi dilipat menjadi 2 bagian sama besar, lalu dilipat lagi menjadi 2 bagian sama besar. Jika lipatan dibuka, kertas terbagi menjadi ... dan 1 bagian bernilai ....",
+      "pilihan": {
+        "A": "2 bagian sama besar; bernilai 1/2",
+        "B": "3 bagian sama besar; bernilai 1/3",
+        "C": "8 bagian sama besar; bernilai 1/8",
+        "D": "4 bagian sama besar; bernilai 1/4"
+      },
+      "kunci": "D",
+      "pembahasan": "Lipat 2 kali menghasilkan 2 x 2 = 4 bagian sama besar, sehingga tiap bagian bernilai 1/4.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-5-1-ur-1",
+      "indikator": "Menulis kembali arti pecahan 1/2 dan 1/4",
+      "soal": "Tuliskan kembali arti pecahan setengah (1/2) dan seperempat (1/4) dari suatu benda utuh!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Setengah (1/2) adalah 1 bagian dari 2 bagian benda yang dibagi sama besar. Seperempat (1/4) adalah 1 bagian dari 4 bagian benda yang dibagi sama besar.",
+      "pedoman": "Arti 1/2 sama besar (5) + arti 1/4 sama besar (5)."
+    },
+    {
+      "id": "matematika-5-1-ur-2",
+      "indikator": "Menuliskan bagian pembilang dan penyebut",
+      "soal": "Pada pecahan 1/4, angka manakah yang disebut pembilang dan angka manakah yang disebut penyebut?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Angka 1 adalah pembilang (bagian atas), dan angka 4 adalah penyebut (bagian bawah).",
+      "pedoman": "Pembilang 1 (5) + Penyebut 4 (5)."
+    },
+    {
+      "id": "matematika-5-1-ur-3",
+      "indikator": "Menjelaskan syarat potongan menjadi pecahan",
+      "soal": "Jika sepotong kue dibagi menjadi 2 bagian yang ukurannya berbeda (satu besar dan satu kecil), apakah masing-masing disebut 1/2? Jelaskan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Bukan, karena syarat pecahan adalah setiap potongan wajib dibagi sama besar.",
+      "pedoman": "Menjawab bukan + alasan wajib sama besar = skor 10."
+    },
+    {
+      "id": "matematika-5-1-ur-4",
+      "indikator": "Membandingkan ukuran 1/2 dan 1/4",
+      "soal": "Dari dua pizza yang berukuran sama besar, manakah yang lebih besar: 1/2 pizza atau 1/4 pizza? Jelaskan alasannya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1/2 pizza lebih besar daripada 1/4 pizza, karena pizza yang hanya dibagi 2 potongannya lebih besar daripada yang dibagi 4.",
+      "pedoman": "1/2 lebih besar (5) + alasan tepat (5)."
+    },
+    {
+      "id": "matematika-5-1-ur-5",
+      "indikator": "Menghitung 1/2 dan 1/4 dari 12 benda",
+      "soal": "Ibu membeli 12 kue apem. Hitunglah berapa kue untuk: (a) 1/2 bagian, dan (b) 1/4 bagian!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) 1/2 dari 12 = 12 : 2 = 6 kue. (b) 1/4 dari 12 = 12 : 4 = 3 kue.",
+      "pedoman": "6 kue (5) + 3 kue (5)."
+    },
+    {
+      "id": "matematika-5-1-ur-6",
+      "indikator": "Menuliskan rumus cara mencari 1/2 dan 1/4 kumpulan benda",
+      "soal": "Tuliskan kembali cara menghitung 1/2 bagian dan 1/4 bagian dari sekumpulan benda!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mencari 1/2 bagian dengan membagi jumlah seluruh benda dengan 2; mencari 1/4 bagian dengan membagi jumlah seluruh benda dengan 4.",
+      "pedoman": "Membagi 2 (5) + membagi 4 (5)."
+    },
+    {
+      "id": "matematika-5-1-ur-7",
+      "indikator": "Menentukan total bagian 1/4 membentuk 1 utuh",
+      "soal": "Ada berapa potong semangka berukuran 1/4 yang harus digabungkan supaya kembali menjadi 1 buah semangka utuh?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Diperlukan 4 potong semangka berukuran 1/4 untuk membentuk 1 semangka utuh.",
+      "pedoman": "Menjawab 4 potong = skor 10."
+    },
+    {
+      "id": "matematika-5-1-ur-8",
+      "indikator": "Menyelesaikan soal cerita pecahan di sekolah",
+      "soal": "Di kelas terdapat 16 pensil warna. Sebanyak 1/4 bagian pensil berwarna merah. Berapa batang pensil warna merah tersebut?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1/4 dari 16 = 16 : 4 = 4 batang pensil warna merah.",
+      "pedoman": "Langkah & hasil 4 batang benar = skor 10."
+    },
+    {
+      "id": "matematika-5-1-ur-9",
+      "indikator": "Menentukan banyak benda mula-mula dari 1/2",
+      "soal": "Setengah (1/2) dari jumlah kelereng Rudi adalah 7 butir. Berapa jumlah seluruh kelereng Rudi?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Jumlah seluruh kelereng = 7 + 7 = 14 butir.",
+      "pedoman": "14 butir = skor 10."
+    },
+    {
+      "id": "matematika-5-1-ur-10",
+      "indikator": "Memecahkan soal cerita sisa kue setelah dibagi",
+      "soal": "Nenek membuat 20 kue lumpur Sidoarjo. Setengah bagian kue dibawa ke rumah paman. Berapa buah kue yang tersisa di rumah nenek?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1/2 dari 20 = 10 kue dibawa; sisa kue di rumah nenek = 20 - 10 = 10 kue.",
+      "pedoman": "10 kue tersisa = skor 10."
+    }
+  ]
+}

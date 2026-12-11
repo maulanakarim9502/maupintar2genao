@@ -1,0 +1,500 @@
+{
+  "id": "matematika-7-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 7,
+  "babJudul": "Ayo Membilang Sampai dengan 100",
+  "subBabNo": 1,
+  "subBabJudul": "Puluhan, Satuan, dan Membandingkan Bilangan 1–100",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Bilangan Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Membaca dan menuliskan lambang serta nama bilangan cacah dari 1 sampai dengan 100.",
+    "Menentukan nilai tempat puluhan dan satuan pada bilangan dua angka.",
+    "Memperkirakan banyak benda dengan cara mengelompokkan per sepuluhan.",
+    "Membandingkan dan mengurutkan bilangan sampai 100 menggunakan kata lebih dari (>), kurang dari (<), atau sama dengan (=)."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas II",
+      "penulis": "Dara Retno Wulan & Rasfaniwaty",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 7 (Hal. 205–230)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Puluhan",
+      "arti": "Nilai tempat angka sebelah kiri pada bilangan dua angka, di mana 1 puluhan bernilai 10.",
+      "contohKalimat": "Pada bilangan 74, angka 7 menempati nilai tempat puluhan yang nilainya 70."
+    },
+    {
+      "istilah": "Satuan",
+      "arti": "Nilai tempat angka paling kanan pada bilangan, nilainya 0 sampai 9.",
+      "contohKalimat": "Pada bilangan 74, angka 4 menempati nilai tempat satuan yang nilainya 4."
+    },
+    {
+      "istilah": "Lambang & Nama Bilangan",
+      "arti": "Lambang bilangan ditulis dengan angka (contoh: 85); nama bilangan ditulis dengan huruf (delapan puluh lima).",
+      "contohKalimat": "Nama bilangan dari 69 adalah enam puluh sembilan."
+    },
+    {
+      "istilah": "Memperkirakan Banyak Benda",
+      "arti": "Menaksir jumlah kumpulan benda banyak dengan cara mengikat atau mengelompokkannya per 10 benda.",
+      "contohKalimat": "Lima ikat lidi sepuluhan ditambah 6 lidi satuan berjumlah 56 batang lidi."
+    },
+    {
+      "istilah": "Tanda Banding (<, >, =)",
+      "arti": "< berarti kurang dari, > berarti lebih dari, dan = berarti sama dengan.",
+      "contohKalimat": "64 < 72 karena 6 puluhan lebih kecil daripada 7 puluhan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika kamu punya 6 ikat sedotan yang tiap ikatnya berisi 10 batang, ditambah 5 sedotan lepas, berapa jumlah seluruhnya?",
+    "Pada bilangan 48 dan 84, mana yang lebih besar dan mengapa?"
+  ],
+  "pengertian": "Membilang sampai 100 berarti mampu membaca, menulis nama dan lambang bilangan 1–100, menguraikan nilai tempat puluhan dan satuan, serta membandingkan dua bilangan (lebih dari, kurang dari, atau sama dengan) secara tepat.",
+  "contohNyata": [
+    "Penjual kerupuk di Porong mengemas 10 kerupuk per bungkus; 7 bungkus + 3 kerupuk lepas = 73 kerupuk.",
+    "Pada bilangan 52, terdapat 5 batang balok puluhan (50) dan 2 kubus satuan (2).",
+    "Nomor bangku ujian Budi adalah 68 dan Siti adalah 86, maka 68 < 86 (68 kurang dari 86).",
+    "Seratus (100) terbentuk dari 10 kelompok sepuluhan (10 x 10 = 100)."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Nilai Tempat Puluhan dan Satuan"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Agar mudah menghitung benda hingga 100, kelompokkan benda setiap 10 buah menjadi 1 puluhan. Angka sebelah kiri menunjukkan puluhan dan angka sebelah kanan menunjukkan satuan. Contohnya bilangan 85 terdiri dari 8 puluhan + 5 satuan = 80 + 5."
+    },
+    {
+      "tipe": "visualMatematika",
+      "visualJenis": "nilaiTempat",
+      "judul": "Diagram Balok Puluhan dan Kubus Satuan untuk Bilangan 34 dan 52"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Cara Mudah Membandingkan Dua Bilangan 1–100"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Cepat SIBER Membandingkan Bilangan:",
+      "items": [
+        "Langkah 1: Bandingkan jumlah angkanya terlebih dahulu (bilangan 3 angka seperti 100 selalu lebih besar dari 2 angka seperti 99).",
+        "Langkah 2: Pada bilangan 2 angka, lihat angka PULUHAN (sebelah kiri) dahulu. Contoh: 72 > 69 karena 7 puluhan > 6 puluhan.",
+        "Langkah 3: Jika angka puluhannya sama, barulah lihat angka SATUAN (sebelah kanan). Contoh: 64 < 68 karena sama-sama 6 puluhan, tetapi 4 satuan < 8 satuan."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Ingat Bentuk Simbol (<, >, =)",
+      "isi": "Anggap simbol seperti mulut buaya lapar yang selalu menghadap membuka ke bilangan YANG LEBIH BESAR! Contoh: 45 < 54 (mulut terbuka ke 54) dan 91 > 79 (mulut terbuka ke 91)."
+    }
+  ],
+  "hafalkan": [
+    "Lambang bilangan ditulis dengan angka (contoh: 78); nama bilangan ditulis dengan huruf (tujuh puluh delapan).",
+    "Pada bilangan 2 angka: angka kiri = puluhan (bernilai kelipatan 10), angka kanan = satuan.",
+    "Bilangan 100 terdiri dari 10 puluhan atau 100 satuan.",
+    "Untuk membandingkan dua bilangan 2 angka, periksa puluhan lebih dulu; jika sama, baru periksa satuan.",
+    "Simbol < artinya kurang dari, > artinya lebih dari, dan = artinya sama dengan."
+  ],
+  "tahukahKamu": "Angka 0 di sebelah kanan sangat penting artinya! Bilangan 7 hanya 7 satuan, tetapi jika diberi 0 menjadi 70 nilainya berubah menjadi 7 puluhan (tujuh puluh).",
+  "rangkuman": [
+    "Mengelompokkan benda per sepuluhan membantu membilang sampai 100 dengan cepat dan teliti.",
+    "Posisi angka menentukan nilai tempat (puluhan vs satuan), misalnya 48 berbeda jauh dari 84.",
+    "Perbandingan bilangan dilakukan dengan memeriksa nilai tempat dari kiri ke kanan."
+  ],
+  "gambar": [],
+  "alasanTanpaGambar": "Menggunakan diagram vektor SVG presisi agar pecahan, jarum jam analog, balok nilai tempat puluhan-satuan, serta diagram turus dan gambar terbaca 100% akurat.",
+  "pilgan": [
+    {
+      "id": "matematika-7-1-pg-1",
+      "indikator": "Menuliskan lambang bilangan 67",
+      "soal": "Lambang bilangan dari \"enam puluh tujuh\" adalah ....",
+      "pilihan": {
+        "A": "67",
+        "B": "76",
+        "C": "607",
+        "D": "70"
+      },
+      "kunci": "A",
+      "pembahasan": "Enam puluh (6 puluhan) + tujuh (7 satuan) ditulis 67.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-2",
+      "indikator": "Membaca nama bilangan 84",
+      "soal": "Nama bilangan yang tepat untuk angka 84 adalah ....",
+      "pilihan": {
+        "A": "empat puluh delapan",
+        "B": "delapan puluh empat",
+        "C": "delapan empat nol",
+        "D": "seratus delapan"
+      },
+      "kunci": "B",
+      "pembahasan": "84 dibaca delapan puluh empat.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-3",
+      "indikator": "Menentukan nilai tempat puluhan",
+      "soal": "Pada bilangan 59, angka 5 menempati nilai tempat ....",
+      "pilihan": {
+        "A": "satuan",
+        "B": "ratusan",
+        "C": "puluhan",
+        "D": "ribuan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bilangan dua angka 59, angka 5 di sebelah kiri menempati puluhan (50).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-4",
+      "indikator": "Menentukan nilai tempat satuan",
+      "soal": "Pada bilangan 93, angka yang menempati nilai tempat satuan adalah angka ....",
+      "pilihan": {
+        "A": "9",
+        "B": "90",
+        "C": "10",
+        "D": "3"
+      },
+      "kunci": "D",
+      "pembahasan": "Angka paling kanan yaitu 3 menempati nilai tempat satuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-5",
+      "indikator": "Menyusun bilangan dari puluhan dan satuan",
+      "soal": "Sebanyak 7 batang balok puluhan dan 6 kubus satuan membentuk bilangan ....",
+      "pilihan": {
+        "A": "76",
+        "B": "67",
+        "C": "13",
+        "D": "706"
+      },
+      "kunci": "A",
+      "pembahasan": "7 puluhan (70) + 6 satuan (6) = 76.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-6",
+      "indikator": "Membandingkan dua bilangan 68 dan 86",
+      "soal": "Tanda perbandingan yang paling tepat untuk 68 ... 86 adalah ....",
+      "pilihan": {
+        "A": "> (lebih dari)",
+        "B": "< (kurang dari)",
+        "C": "= (sama dengan)",
+        "D": "+ (ditambah)"
+      },
+      "kunci": "B",
+      "pembahasan": "6 puluhan kurang dari 8 puluhan, maka 68 < 86.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-7",
+      "indikator": "Membandingkan dua bilangan puluhan sama",
+      "soal": "Budi mengumpulkan 79 stiker sedangkan Andi mengumpulkan 74 stiker. Pernyataan yang benar adalah ....",
+      "pilihan": {
+        "A": "79 kurang dari 74",
+        "B": "stiker Andi lebih banyak",
+        "C": "79 lebih dari 74 (79 > 74)",
+        "D": "jumlah stiker mereka sama"
+      },
+      "kunci": "C",
+      "pembahasan": "Sama-sama 7 puluhan, namun 9 satuan lebih besar dari 4 satuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-8",
+      "indikator": "Menentukan jumlah sepuluhan pembentuk 100",
+      "soal": "Bilangan 100 terdiri dari berapa kelompok sepuluhan (puluhan)?",
+      "pilihan": {
+        "A": "2 puluhan",
+        "B": "5 puluhan",
+        "C": "9 puluhan",
+        "D": "10 puluhan"
+      },
+      "kunci": "D",
+      "pembahasan": "10 ikat sepuluhan berjumlah 10 x 10 = 100.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-7-1-pg-9",
+      "indikator": "Menguraikan bilangan 92 dalam penjumlahan nilai tempat",
+      "soal": "Bentuk panjang penjumlahan puluhan dan satuan dari bilangan 92 adalah ....",
+      "pilihan": {
+        "A": "90 + 2",
+        "B": "9 + 2",
+        "C": "20 + 9",
+        "D": "90 + 20"
+      },
+      "kunci": "A",
+      "pembahasan": "9 puluhan = 90 dan 2 satuan = 2, maka 92 = 90 + 2.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-10",
+      "indikator": "Menghitung banyak benda dari gambar ikatan sepuluhan",
+      "soal": "Ibu guru menyiapkan 8 ikat lidi, tiap ikat berisi 10 batang lidi, ditambah 4 batang lidi lepas. Banyak lidi seluruhnya adalah ....",
+      "pilihan": {
+        "A": "48 batang",
+        "B": "84 batang",
+        "C": "12 batang",
+        "D": "80 batang"
+      },
+      "kunci": "B",
+      "pembahasan": "8 ikat sepuluhan (80) + 4 satuan = 84 batang lidi.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-11",
+      "indikator": "Mengurutkan bilangan dari yang terkecil",
+      "soal": "Urutan bilangan berikut dari yang PALING KECIL ke paling besar adalah ....",
+      "pilihan": {
+        "A": "91, 85, 76, 68",
+        "B": "68, 85, 76, 91",
+        "C": "68, 76, 85, 91",
+        "D": "76, 68, 91, 85"
+      },
+      "kunci": "C",
+      "pembahasan": "Dari puluhan terkecil: 68 < 76 < 85 < 91.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-12",
+      "indikator": "Mengurutkan bilangan dari yang terbesar",
+      "soal": "Manakah urutan bilangan dari yang PALING BESAR ke paling kecil yang tepat?",
+      "pilihan": {
+        "A": "54, 62, 79, 83",
+        "B": "83, 62, 79, 54",
+        "C": "79, 83, 62, 54",
+        "D": "83, 79, 62, 54"
+      },
+      "kunci": "D",
+      "pembahasan": "Dari paling besar ke terkecil: 83 > 79 > 62 > 54.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-13",
+      "indikator": "Melengkapi bilangan loncat 5",
+      "soal": "Lengkapi barisan bilangan loncat lima berikut: 65, 70, 75, ..., 85.",
+      "pilihan": {
+        "A": "80",
+        "B": "76",
+        "C": "78",
+        "D": "90"
+      },
+      "kunci": "A",
+      "pembahasan": "75 + 5 = 80.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-14",
+      "indikator": "Menentukan bilangan tepat sebelum 100",
+      "soal": "Bilangan yang terletak tepat satu angka sebelum 100 adalah ....",
+      "pilihan": {
+        "A": "90",
+        "B": "99",
+        "C": "98",
+        "D": "89"
+      },
+      "kunci": "B",
+      "pembahasan": "100 - 1 = 99 (sembilan puluh sembilan).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-15",
+      "indikator": "Menentukan nilai angka pada bilangan 66",
+      "soal": "Pada bilangan 66, perbedaan nilai angka 6 di kiri dan angka 6 di kanan adalah ....",
+      "pilihan": {
+        "A": "sama-sama bernilai 6",
+        "B": "kiri bernilai 6 dan kanan bernilai 60",
+        "C": "kiri bernilai 60 (puluhan) dan kanan bernilai 6 (satuan)",
+        "D": "kiri bernilai 600"
+      },
+      "kunci": "C",
+      "pembahasan": "Angka 6 di kiri menempati puluhan bernilai 60, sedangkan angka 6 di kanan bernilai 6.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-16",
+      "indikator": "Memperkirakan banyak kelereng dengan wadah sepuluhan",
+      "soal": "Dalam 1 stoples kecil terdapat 10 kelereng. Jika di meja ada 9 stoples penuh dan 7 kelereng di luar stoples, jumlah kelereng ada ....",
+      "pilihan": {
+        "A": "79 butir",
+        "B": "16 butir",
+        "C": "90 butir",
+        "D": "97 butir"
+      },
+      "kunci": "D",
+      "pembahasan": "9 x 10 = 90, ditambah 7 = 97 butir.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-7-1-pg-17",
+      "indikator": "Menyusun bilangan terbesar dari dua kartu angka",
+      "soal": "Siti mempunyai dua kartu angka bertuliskan angka 3 dan 8. Bilangan dua angka PALING BESAR yang dapat dibentuk adalah ....",
+      "pilihan": {
+        "A": "83",
+        "B": "38",
+        "C": "88",
+        "D": "33"
+      },
+      "kunci": "A",
+      "pembahasan": "Agar paling besar dari kartu 3 dan 8, letakkan angka lebih besar (8) di puluhan: 83.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-7-1-pg-18",
+      "indikator": "Menyelesaikan teka-teki nilai tempat dua angka",
+      "soal": "Aku adalah sebuah bilangan dua angka antara 70 dan 80. Angka satuanku adalah hasil 3 + 4. Bilangan berapakah aku?",
+      "pilihan": {
+        "A": "73",
+        "B": "77",
+        "C": "74",
+        "D": "87"
+      },
+      "kunci": "B",
+      "pembahasan": "Antara 70 dan 80 berarti puluhannya 7; satuannya 3 + 4 = 7, sehingga bilangannya 77.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-7-1-pg-19",
+      "indikator": "Menentukan bilangan antara 58 dan 63 yang memiliki satuan 0",
+      "soal": "Sebuah bilangan terletak di antara 58 dan 63, dan angka satuannya adalah 0. Bilangan tersebut adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "59",
+        "C": "60",
+        "D": "62"
+      },
+      "kunci": "C",
+      "pembahasan": "Bilangan antara 58 dan 63 adalah 59, 60, 61, 62. Yang satuannya 0 adalah 60.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-7-1-pg-20",
+      "indikator": "Menghitung selisih dua bilangan di garis bilangan",
+      "soal": "Nomor rumah Dika 85 dan nomor rumah Rafi 65. Selisih nilai puluhan antara kedua nomor rumah tersebut adalah ....",
+      "pilihan": {
+        "A": "2 puluhan atau 200",
+        "B": "8 puluhan",
+        "C": "1 puluhan atau 10",
+        "D": "2 puluhan atau 20"
+      },
+      "kunci": "D",
+      "pembahasan": "85 - 65 = 20, yaitu selisih 2 puluhan (80 - 60 = 20).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-7-1-ur-1",
+      "indikator": "Menulis kembali arti puluhan dan satuan",
+      "soal": "Tuliskan kembali arti dari nilai tempat puluhan dan satuan pada bilangan dua angka!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Puluhan adalah angka sebelah kiri yang bernilai kelipatan 10 (1 puluhan = 10). Satuan adalah angka sebelah kanan yang bernilai 0 sampai 9.",
+      "pedoman": "Puluhan (5) + satuan (5)."
+    },
+    {
+      "id": "matematika-7-1-ur-2",
+      "indikator": "Menuliskan lambang dan nama bilangan",
+      "soal": "Tuliskan dengan rapi: (a) lambang bilangan dari \"tujuh puluh sembilan\", (b) nama bilangan dari 94!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) 79, (b) sembilan puluh empat.",
+      "pedoman": "79 (5) + sembilan puluh empat (5)."
+    },
+    {
+      "id": "matematika-7-1-ur-3",
+      "indikator": "Menguraikan nilai tempat dua bilangan",
+      "soal": "Uraikan puluhan dan satuan dari bilangan: (a) 68 = ... puluhan + ... satuan, (b) 90 = ... puluhan + ... satuan!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) 68 = 6 puluhan + 8 satuan (60 + 8). (b) 90 = 9 puluhan + 0 satuan (90 + 0).",
+      "pedoman": "(a) benar = 5, (b) benar = 5."
+    },
+    {
+      "id": "matematika-7-1-ur-4",
+      "indikator": "Menuliskan kembali arti tanda <, >, =",
+      "soal": "Tuliskan kembali arti dari ketiga simbol perbandingan: <, >, dan = beserta masing-masing satu contoh bilangannya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "< artinya kurang dari (contoh: 45 < 54), > artinya lebih dari (contoh: 82 > 69), = artinya sama dengan (contoh: 70 = 70).",
+      "pedoman": "Tiga arti + contoh benar = skor 10."
+    },
+    {
+      "id": "matematika-7-1-ur-5",
+      "indikator": "Menuliskan langkah membandingkan bilangan 2 angka",
+      "soal": "Tuliskan kembali langkah cara membandingkan dua bilangan dua angka (misalnya 73 dan 78)!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Bandingkan angka puluhan di sebelah kiri terlebih dahulu. Karena puluhannya sama (sama-sama 7), bandingkan angka satuannya di kanan: 3 < 8, jadi 73 < 78.",
+      "pedoman": "Cek puluhan dulu (5) + cek satuan jika puluhan sama (5)."
+    },
+    {
+      "id": "matematika-7-1-ur-6",
+      "indikator": "Menentukan nilai tempat pada bilangan 55",
+      "soal": "Pada bilangan 55 terdapat dua angka 5. Jelaskan perbedaan nilai angka 5 di sebelah kiri dan 5 di sebelah kanan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Angka 5 sebelah kiri menempati puluhan sehingga bernilai 50, sedangkan angka 5 sebelah kanan menempati satuan sehingga bernilai 5.",
+      "pedoman": "Kiri bernilai 50 (5) + kanan bernilai 5 (5)."
+    },
+    {
+      "id": "matematika-7-1-ur-7",
+      "indikator": "Menghitung total benda dari ikatan sepuluhan",
+      "soal": "Ada 9 bungkus kelereng berisi masing-masing 10 butir dan 5 butir kelereng di luar bungkus. Berapa jumlah semua kelereng?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "9 puluhan + 5 satuan = 90 + 5 = 95 butir kelereng.",
+      "pedoman": "95 butir = skor 10."
+    },
+    {
+      "id": "matematika-7-1-ur-8",
+      "indikator": "Mengurutkan 5 bilangan dari terkecil",
+      "soal": "Urutkan bilangan berikut dari yang PALING KECIL ke paling besar: 82, 59, 95, 67, 74!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "59, 67, 74, 82, 95.",
+      "pedoman": "Urutan lengkap tepat = skor 10."
+    },
+    {
+      "id": "matematika-7-1-ur-9",
+      "indikator": "Menjelaskan cara memperkirakan banyak benda",
+      "soal": "Bagaimana cara cepat menghitung kumpulan lidi yang jumlahnya puluhan supaya tidak salah hitung?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Mengelompokkan dan mengikat lidi setiap 10 batang (1 puluhan), lalu menghitung jumlah ikatan puluhan ditambah lidi sisa satuannya.",
+      "pedoman": "Kelompokkan per 10 = skor 10."
+    },
+    {
+      "id": "matematika-7-1-ur-10",
+      "indikator": "Menyusun bilangan dari kartu angka 4 dan 9",
+      "soal": "Dari kartu angka 4 dan 9, tuliskan bilangan dua angka paling besar dan paling kecil yang dapat dibuat, lalu bandingkan dengan tanda < atau >!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Terbesar: 94, Terkecil: 49. Perbandingannya: 94 > 49 (atau 49 < 94).",
+      "pedoman": "94 dan 49 (6) + tanda banding benar (4)."
+    }
+  ]
+}

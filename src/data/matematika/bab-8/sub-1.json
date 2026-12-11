@@ -1,0 +1,496 @@
+{
+  "id": "matematika-8-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 8,
+  "babJudul": "Berbagai Diagram",
+  "subBabNo": 1,
+  "subBabJudul": "Diagram Turus dan Diagram Gambar",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Analisis Data dan Peluang Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengumpulkan dan mengelompokkan data sederhana dari lingkungan kelas/rumah.",
+    "Menyajikan dan membaca data menggunakan Diagram Turus (tally dengan ikatan 5).",
+    "Menyajikan dan membaca data menggunakan Diagram Gambar (piktogram) beserta keterangannya.",
+    "Menentukan data terbanyak, tersedikit, jumlah seluruh data, dan selisih antar kategori."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas II",
+      "penulis": "Dara Retno Wulan & Rasfaniwaty",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 8 (Hal. 231–258)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Data",
+      "arti": "Kumpulan keterangan atau informasi nyata hasil pengamatan, pendataan, atau penghitungan.",
+      "contohKalimat": "Bu Guru mengumpulkan data buah kesukaan seluruh siswa kelas 2."
+    },
+    {
+      "istilah": "Diagram Turus",
+      "arti": "Penyajian data memakai garis lurus menghitung (||||) di mana garis ke-5 dicoret miring mengikat 4 garis sebelumnya.",
+      "contohKalimat": "Satu ikat turus bernilai 5, ditambah 2 garis tegak artinya berjumlah 7."
+    },
+    {
+      "istilah": "Diagram Gambar (Piktogram)",
+      "arti": "Penyajian data memakai gambar atau simbol kecil yang mewakili banyak data.",
+      "contohKalimat": "Pada diagram gambar hobi membaca, 5 simbol bintang mewakili 5 siswa."
+    },
+    {
+      "istilah": "Selisih",
+      "arti": "Perbedaan jumlah antara data yang lebih banyak dikurangi data yang lebih sedikit.",
+      "contohKalimat": "Jika mangga 8 anak dan jeruk 5 anak, selisihnya adalah 8 - 5 = 3 anak."
+    },
+    {
+      "istilah": "Kategori Terbanyak & Tersedikit",
+      "arti": "Pilihan dengan jumlah data paling tinggi dan pilihan dengan jumlah data paling rendah.",
+      "contohKalimat": "Mangga paling banyak disukai kelas 2 dengan jumlah 9 siswa."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa saat mencatat suara pemilihan ketua kelas, garis ke-5 pada turus digambar miring menyilang 4 garis?",
+    "Apakah gambar bintang atau wajah tersenyum di diagram selalu bernilai 1 anak saja?"
+  ],
+  "pengertian": "Diagram adalah cara menyajikan data agar mudah dibaca dan dibandingkan sekilas. Di kelas 2 kita mempelajari dua jenis diagram: (1) Diagram Turus memakai garis hitungan ikatan lima, dan (2) Diagram Gambar (piktogram) memakai simbol gambar yang menarik.",
+  "contohNyata": [
+    "Saat memilih ketua kelas 2 di Sidoarjo, panitia menulis turus: 1 ikat turus + 3 garis tegak berarti memperoleh 8 suara.",
+    "Pada diagram gambar hewan peliharaan: gambar kucing ada 6, ikan ada 4, burung ada 2 -> terbanyak adalah kucing.",
+    "Selisih siswa penyuka kucing (6) dan burung (2) adalah 6 - 2 = 4 siswa.",
+    "Jika di keterangan tertulis 1 gambar buku mewakili 2 anak, maka 3 gambar buku berarti 3 x 2 = 6 anak."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Diagram Turus (Ikatan Lima)"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Turus adalah garis hitungan tegak (|) untuk mencatat satu data tiap kali muncul. Supaya mudah dihitung saat datanya banyak, empat garis tegak (||||) diikat oleh garis kelima secara miring (<s>||||</s>) sehingga satu ikat turus selalu bernilai 5. Menghitung 2 ikat turus + 1 garis langsung ketemu 5 + 5 + 1 = 11."
+    },
+    {
+      "tipe": "visualMatematika",
+      "visualJenis": "diagram",
+      "judul": "Perbandingan Diagram Turus Buah Kesukaan & Diagram Gambar Hobi Siswa Kelas 2"
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Membaca Diagram Gambar (Piktogram) dan Menghitung Selisih"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Empat Hal Penting Membaca Diagram Gambar:",
+      "items": [
+        "Perhatikan JUDUL diagram terlebih dahulu untuk mengetahui data tentang apa.",
+        "Selalu cek KETERANGAN / SKALA gambar (apakah 1 gambar = 1 benda, atau 1 gambar = 2 benda).",
+        "Cari kategori TERBANYAK (baris paling panjang/banyak simbol) dan TERSEDIKIT (paling pendek).",
+        "Hitung SELISIH dengan cara: Data Banyak - Data Sedikit. Hitung JUMLAH TOTAL dengan menjumlahkan seluruh kategori."
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Data adalah catatan informasi nyata dari hasil pengamatan atau wawancara.",
+    "Pada Diagram Turus, 1 ikat turus (empat garis tegak dicoret satu garis miring) selalu bernilai 5.",
+    "Diagram Gambar (piktogram) menyajikan banyak data menggunakan gambar atau simbol yang sama ukuran.",
+    "Sebelum menghitung Diagram Gambar, wajib membaca keterangan nilai setiap 1 gambar.",
+    "Selisih dihitung dengan mengurangi data terbesar dengan data lebih kecil (Besar - Kecil)."
+  ],
+  "tahukahKamu": "Diagram turus sangat sering dipakai saat pemilihan ketua kelas atau petugas upacara karena orang dapat mencatat suara dengan cepat tanpa harus menghapus angka berkali-kali!",
+  "rangkuman": [
+    "Diagram Turus memudahkan pencatatan suara atau benda dengan mengelompokkan setiap 5 hitungan.",
+    "Diagram Gambar membuat informasi data terlihat jelas, menarik, dan cepat dibandingkan.",
+    "Dari diagram, kita dapat menemukan data terbanyak, tersedikit, selisih, dan jumlah seluruh data."
+  ],
+  "gambar": [],
+  "alasanTanpaGambar": "Menggunakan diagram vektor SVG presisi agar pecahan, jarum jam analog, balok nilai tempat puluhan-satuan, serta diagram turus dan gambar terbaca 100% akurat.",
+  "pilgan": [
+    {
+      "id": "matematika-8-1-pg-1",
+      "indikator": "Menentukan nilai 1 ikat diagram turus",
+      "soal": "Dalam diagram turus, satu kelompok yang terdiri atas empat garis tegak lalu dicoret satu garis miring bernilai ....",
+      "pilihan": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "10"
+      },
+      "kunci": "A",
+      "pembahasan": "Setiap 4 garis tegak ditambah garis miring ke-5 membentuk 1 ikat bernilai 5.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-2",
+      "indikator": "Mengidentifikasi penyajian data memakai gambar",
+      "soal": "Diagram yang menyajikan data menggunakan gambar atau simbol-simbol kecil disebut ....",
+      "pilihan": {
+        "A": "diagram garis lurus",
+        "B": "diagram gambar (piktogram)",
+        "C": "daftar perkalian",
+        "D": "jam analog"
+      },
+      "kunci": "B",
+      "pembahasan": "Diagram gambar disebut juga piktogram karena mewakili data lewat gambar.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-3",
+      "indikator": "Menghitung nilai 1 ikat turus + 2 garis",
+      "soal": "Data buah kesukaan Jeruk tercatat memiliki 1 ikat turus penuh dan 2 garis tegak lagi. Banyak siswa yang suka Jeruk adalah ....",
+      "pilihan": {
+        "A": "3 siswa",
+        "B": "6 siswa",
+        "C": "7 siswa",
+        "D": "12 siswa"
+      },
+      "kunci": "C",
+      "pembahasan": "1 ikat (5) + 2 garis (2) = 7 siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-4",
+      "indikator": "Menentukan arti kata selisih dalam data",
+      "soal": "Untuk mengetahui selisih banyak siswa antara kelompok paling banyak dan paling sedikit, operasi hitung yang digunakan adalah ....",
+      "pilihan": {
+        "A": "pembagian",
+        "B": "perkalian",
+        "C": "penjumlahan",
+        "D": "pengurangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Selisih dicari dengan mengurangi angka lebih besar dengan angka lebih kecil.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-5",
+      "indikator": "Membaca kategori terbanyak dari tabel data",
+      "soal": "Data warna kesukaan kelas 2: Biru = 8 anak, Merah = 6 anak, Hijau = 9 anak, Kuning = 4 anak. Warna yang PALING BANYAK disukai adalah ....",
+      "pilihan": {
+        "A": "Hijau",
+        "B": "Biru",
+        "C": "Merah",
+        "D": "Kuning"
+      },
+      "kunci": "A",
+      "pembahasan": "Angka tertinggi adalah 9 anak yang memilih warna Hijau.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-6",
+      "indikator": "Membaca kategori tersedikit dari tabel data",
+      "soal": "Dari data warna kesukaan: Biru = 8, Merah = 6, Hijau = 9, Kuning = 4. Warna yang PALING SEDIKIT dipilih siswa adalah ....",
+      "pilihan": {
+        "A": "Biru",
+        "B": "Kuning",
+        "C": "Hijau",
+        "D": "Merah"
+      },
+      "kunci": "B",
+      "pembahasan": "Angka terkecil adalah 4 anak untuk warna Kuning.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-7",
+      "indikator": "Membaca diagram gambar dengan skala 1 simbol = 1 anak",
+      "soal": "Pada diagram gambar (1 ★ = 1 anak): Membaca = ★ ★ ★ ★ ★, Sepak Bola = ★ ★ ★ ★, Menari = ★ ★. Banyak siswa yang gemar Sepak Bola adalah ....",
+      "pilihan": {
+        "A": "2 siswa",
+        "B": "5 siswa",
+        "C": "4 siswa",
+        "D": "6 siswa"
+      },
+      "kunci": "C",
+      "pembahasan": "Ada 4 simbol bintang untuk Sepak Bola, dan tiap simbol bernilai 1 anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-8",
+      "indikator": "Menghitung nilai 2 ikat turus penuh",
+      "soal": "Jika suara calon ketua kelas tercatat tepat 2 ikat turus penuh tanpa sisa garis, banyak suaranya adalah ....",
+      "pilihan": {
+        "A": "2 suara",
+        "B": "5 suara",
+        "C": "8 suara",
+        "D": "10 suara"
+      },
+      "kunci": "D",
+      "pembahasan": "2 ikat turus = 5 + 5 = 10 suara.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-8-1-pg-9",
+      "indikator": "Menghitung jumlah seluruh siswa dari diagram gambar",
+      "soal": "Berdasarkan diagram gambar: Membaca = 5 anak, Sepak Bola = 4 anak, Menari = 2 anak. Jumlah SELURUH siswa pada diagram tersebut adalah ....",
+      "pilihan": {
+        "A": "11 siswa",
+        "B": "9 siswa",
+        "C": "10 siswa",
+        "D": "12 siswa"
+      },
+      "kunci": "A",
+      "pembahasan": "5 + 4 + 2 = 11 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-10",
+      "indikator": "Menghitung selisih dua kategori pada diagram gambar",
+      "soal": "Data mainan di lemari: Boneka = 8 buah, Mobil mainan = 5 buah, Bola = 3 buah. Selisih banyak boneka dan bola adalah ....",
+      "pilihan": {
+        "A": "3 buah",
+        "B": "5 buah",
+        "C": "11 buah",
+        "D": "2 buah"
+      },
+      "kunci": "B",
+      "pembahasan": "Selisih boneka (8) dan bola (3) = 8 - 3 = 5 buah.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-11",
+      "indikator": "Mengubah angka 13 ke bentuk turus",
+      "soal": "Untuk menuliskan data sebanyak 13 anak menggunakan diagram turus, susunannya adalah ....",
+      "pilihan": {
+        "A": "1 ikat turus + 8 garis tegak",
+        "B": "3 ikat turus penuh",
+        "C": "2 ikat turus penuh + 3 garis tegak",
+        "D": "13 garis sejajar tanpa ikatan"
+      },
+      "kunci": "C",
+      "pembahasan": "2 ikat (10) + 3 garis tegak = 13.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-12",
+      "indikator": "Menghitung total data dari 3 buah buah turus",
+      "soal": "Data buah: Mangga = 1 ikat + 1 garis; Pisang = 1 ikat; Jeruk = 4 garis. Jumlah seluruh data buah tersebut adalah ....",
+      "pilihan": {
+        "A": "12 buah",
+        "B": "14 buah",
+        "C": "16 buah",
+        "D": "15 buah"
+      },
+      "kunci": "D",
+      "pembahasan": "Mangga 6 + Pisang 5 + Jeruk 4 = 15 buah.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-13",
+      "indikator": "Membaca diagram gambar dengan skala 1 gambar = 2 benda",
+      "soal": "Pada diagram gambar, 1 gambar buku mewakili 2 buah buku. Jika di rak dongeng digambar 4 buku, maka banyak buku dongeng sebenarnya adalah ....",
+      "pilihan": {
+        "A": "8 buku",
+        "B": "4 buku",
+        "C": "6 buku",
+        "D": "10 buku"
+      },
+      "kunci": "A",
+      "pembahasan": "4 gambar x 2 buku per gambar = 8 buku.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-14",
+      "indikator": "Menentukan langkah pertama sebelum membuat diagram",
+      "soal": "Sebelum menyajikan data hobi teman sekelas dalam diagram gambar, langkah pertama yang harus dilakukan adalah ....",
+      "pilihan": {
+        "A": "mewarnai kertas gambar sampai penuh",
+        "B": "mengumpulkan data dengan bertanya atau mendata hobi tiap teman",
+        "C": "langsung mengarang angka sesuka hati",
+        "D": "menghapus papan tulis"
+      },
+      "kunci": "B",
+      "pembahasan": "Data harus dikumpulkan dan dicatat nyata terlebih dahulu sebelum dibuat diagram.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-15",
+      "indikator": "Menentukan alasan membaca keterangan diagram gambar",
+      "soal": "Bagian \"Keterangan (misal: 1 ☺ = 2 siswa)\" pada diagram gambar sangat penting dibaca agar ....",
+      "pilihan": {
+        "A": "warna gambar terlihat lebih cerah",
+        "B": "diagram bisa dilipat menjadi pesawat",
+        "C": "kita tidak salah menghitung jumlah data sebenarnya",
+        "D": "nama siswa berubah otomatis"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan skala menentukan apakah 1 gambar bernilai 1, 2, atau lebih.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-16",
+      "indikator": "Menentukan turus yang mewakili angka 9",
+      "soal": "Susunan turus yang benar untuk menyatakan jumlah 9 adalah ....",
+      "pilihan": {
+        "A": "2 ikat turus penuh",
+        "B": "1 ikat turus + 5 garis tegak",
+        "C": "9 garis miring semua",
+        "D": "1 ikat turus (5) + 4 garis tegak (||||)"
+      },
+      "kunci": "D",
+      "pembahasan": "9 = 5 + 4, sehingga digambar 1 ikat lima diikuti 4 garis tegak.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-8-1-pg-17",
+      "indikator": "Memecahkan soal gambar dengan skala kelipatan 2",
+      "soal": "Keterangan diagram: 1 gambar gelas mewakili 2 liter air. Hari Senin digambar 3 gelas, hari Selasa digambar 5 gelas. Selisih air hari Selasa dan Senin adalah ....",
+      "pilihan": {
+        "A": "4 liter air",
+        "B": "2 liter air",
+        "C": "8 liter air",
+        "D": "10 liter air"
+      },
+      "kunci": "A",
+      "pembahasan": "Senin = 3 x 2 = 6 liter; Selasa = 5 x 2 = 10 liter. Selisihnya = 10 - 6 = 4 liter.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-8-1-pg-18",
+      "indikator": "Menganalisis data turus yang belum lengkap dari total kelas",
+      "soal": "Di kelas ada 20 siswa memilih jajanan sehat. Lemper = 2 ikat turus (10); Klepon = 1 ikat + 1 garis (6); sisanya memilih Putu Ayu. Banyak gambar turus untuk Putu Ayu adalah ....",
+      "pilihan": {
+        "A": "1 ikat turus penuh (5)",
+        "B": "4 garis tegak (4)",
+        "C": "1 ikat + 2 garis (7)",
+        "D": "2 garis tegak (2)"
+      },
+      "kunci": "B",
+      "pembahasan": "20 - (10 + 6) = 4 siswa, sehingga digambar 4 garis tegak.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-8-1-pg-19",
+      "indikator": "Menentukan perubahan data akibat siswa baru masuk",
+      "soal": "Awalnya data penyuka apel = 6 dan jeruk = 7. Kemudian datang 3 anak baru yang semuanya menyukai apel. Sekarang buah yang paling banyak disukai adalah ....",
+      "pilihan": {
+        "A": "tetap jeruk dengan 7 anak",
+        "B": "apel dan jeruk sama banyak yaitu 7",
+        "C": "apel menjadi terbanyak dengan 9 anak (selisih 2 dari jeruk)",
+        "D": "tidak ada yang suka apel"
+      },
+      "kunci": "C",
+      "pembahasan": "Apel bertambah 6 + 3 = 9 anak, melampaui jeruk (7 anak).",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-8-1-pg-20",
+      "indikator": "Menarik kesimpulan dari diagram gambar penjualan toko",
+      "soal": "Toko Buah Pak Ali mencatat penjualan: Senin = 12 kg, Selasa = 8 kg, Rabu = 12 kg, Kamis = 10 kg. Kesimpulan paling tepat adalah ....",
+      "pilihan": {
+        "A": "Penjualan hari Selasa lebih banyak daripada hari Kamis",
+        "B": "Penjualan paling sedikit terjadi pada hari Senin",
+        "C": "Penjualan tiap hari selalu meningkat terus",
+        "D": "Penjualan terbanyak terjadi pada hari Senin dan Rabu dengan jumlah sama yaitu 12 kg"
+      },
+      "kunci": "D",
+      "pembahasan": "Angka tertinggi adalah 12 kg yang dicapai dua hari yaitu Senin dan Rabu.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-8-1-ur-1",
+      "indikator": "Menulis kembali arti data dan diagram",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan data dan dua jenis diagram yang dipelajari di Bab 8!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Data adalah kumpulan informasi/keterangan nyata hasil pengamatan atau pendataan. Dua jenis diagram yang dipelajari adalah Diagram Turus dan Diagram Gambar (piktogram).",
+      "pedoman": "Arti data (5) + Diagram Turus & Diagram Gambar (5)."
+    },
+    {
+      "id": "matematika-8-1-ur-2",
+      "indikator": "Menjelaskan aturan ikatan 5 pada diagram turus",
+      "soal": "Tuliskan kembali bagaimana aturan menggambar garis ke-5 dalam diagram turus dan mengapa dibuat seperti itu!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Setiap 4 garis tegak, garis ke-5 digambar miring menyilang mengikat ke-4 garis tadi menjadi 1 ikat bernilai 5 agar lebih cepat dihitung.",
+      "pedoman": "Cara menggambar ikatan 5 (6) + alasan mudah dihitung (4)."
+    },
+    {
+      "id": "matematika-8-1-ur-3",
+      "indikator": "Membaca nilai susunan diagram turus",
+      "soal": "Hitunglah banyak datanya: (a) 1 ikat turus + 4 garis tegak, (b) 3 ikat turus + 2 garis tegak!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) 5 + 4 = 9. (b) 5 + 5 + 5 + 2 = 17.",
+      "pedoman": "(a) 9 (5) + (b) 17 (5)."
+    },
+    {
+      "id": "matematika-8-1-ur-4",
+      "indikator": "Menjelaskan fungsi keterangan pada diagram gambar",
+      "soal": "Tuliskan kembali mengapa kita harus selalu membaca tulisan \"Keterangan\" pada sebuah diagram gambar!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena keterangan memberi tahu nilai dari setiap 1 gambar (misalnya 1 gambar = 1 anak atau 2 anak), sehingga kita tidak salah menghitung.",
+      "pedoman": "Menjelaskan arti nilai simbol agar tidak salah hitung = skor 10."
+    },
+    {
+      "id": "matematika-8-1-ur-5",
+      "indikator": "Menentukan rumus menghitung selisih data",
+      "soal": "Tuliskan kembali bagaimana cara menghitung selisih dan jumlah total dari sebuah diagram data!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Selisih dihitung dengan mengurangi data lebih banyak dengan data lebih sedikit. Jumlah total dihitung dengan menjumlahkan semua kategori data.",
+      "pedoman": "Selisih = kurang (5), total = jumlahkan semua (5)."
+    },
+    {
+      "id": "matematika-8-1-ur-6",
+      "indikator": "Membaca dan menganalisis tabel data 4 hewan",
+      "soal": "Data hewan kesukaan: Kucing = 9, Kelinci = 6, Ikan = 5, Burung = 3. Tentukan: (a) terbanyak, (b) tersedikit, (c) selisih Kucing dan Burung!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) Terbanyak: Kucing (9), (b) Tersedikit: Burung (3), (c) Selisih: 9 - 3 = 6 anak.",
+      "pedoman": "Terbanyak (3), tersedikit (3), selisih 6 (4)."
+    },
+    {
+      "id": "matematika-8-1-ur-7",
+      "indikator": "Menghitung total keseluruhan data",
+      "soal": "Dari data hewan di atas (Kucing 9, Kelinci 6, Ikan 5, Burung 3), hitunglah jumlah seluruh siswa yang didata!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "9 + 6 + 5 + 3 = 23 siswa.",
+      "pedoman": "23 siswa = skor 10."
+    },
+    {
+      "id": "matematika-8-1-ur-8",
+      "indikator": "Menghitung data diagram gambar skala 2",
+      "soal": "Pada diagram gambar, 1 simbol ★ mewakili 2 siswa. Jika kelompok Merah punya 4 ★ dan Biru punya 6 ★, berapa masing-masing jumlah siswanya?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Merah = 4 x 2 = 8 siswa; Biru = 6 x 2 = 12 siswa.",
+      "pedoman": "Merah 8 (5) + Biru 12 (5)."
+    },
+    {
+      "id": "matematika-8-1-ur-9",
+      "indikator": "Menuliskan langkah membuat diagram turus kelas",
+      "soal": "Tuliskan tiga langkah urut membuat diagram turus tentang buah kesukaan teman sekelasmu!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Siapkan tabel pilihan buah, 2) Tanyakan satu per satu teman sambil mencatat 1 garis turus pada pilihan mereka (ikat setiap 5), 3) Jumlahkan total turus di kolom Banyak.",
+      "pedoman": "Tiga langkah urut dan jelas = skor 10."
+    },
+    {
+      "id": "matematika-8-1-ur-10",
+      "indikator": "Menjelaskan kegunaan diagram dalam kehidupan sehari-hari",
+      "soal": "Apa manfaat menyajikan data memakai diagram dibandingkan hanya menulis daftar panjang kalimat biasa?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Data lebih rapi, menarik dilihat, mudah dibaca sekilas, serta cepat mengetahui mana yang terbanyak, tersedikit, dan selisihnya.",
+      "pedoman": "Rapi + mudah dibaca/dibandingkan = skor 10."
+    }
+  ]
+}

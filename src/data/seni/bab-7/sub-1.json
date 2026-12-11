@@ -1,0 +1,519 @@
+{
+  "id": "seni-7-1",
+  "mapelId": "seni",
+  "mapel": "Seni dan Budaya (Rupa & Musik)",
+  "babNo": 7,
+  "babJudul": "Bermain Musik dan Ansambel",
+  "subBabNo": 1,
+  "subBabJudul": "Lagu Nusantara dan Ansambel Alat Musik Ritmis",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Mengalami, Merefleksikan & Menciptakan Seni Musik Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengenal unsur ritme (ketukan teratur), pola irama, dan tempo (cepat-lambat) pada lagu anak dan lagu daerah Nusantara.",
+    "Membedakan alat musik ritmis (tidak bernada: tamborin, marakas, triangle, gendang, kastanyet) dengan alat musik melodis (bernada: pianika, suling, angklung).",
+    "Mempraktikkan permainan musik ansambel sejenis maupun gabungan secara kompak bersama teman."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Musik untuk SD Kelas II",
+      "penulis": "Aton Rustandi Mulyana & Ayuthia Mayang Sari",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 3–4 (Hal. 79–140)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Ritme / Ketukan",
+      "arti": "Denyut bunyi yang teratur seperti detak jantung atau detak jam yang menjadi patokan waktu dalam musik.",
+      "contohKalimat": "Saat menyanyi lagu \"Cicak-Cicak di Dinding\", siswa bertepuk sesuai ritme lagu."
+    },
+    {
+      "istilah": "Alat Musik Ritmis",
+      "arti": "Alat musik yang TIDAK memiliki nada do-re-mi, berfungsi mengatur irama dan ketukan lagu.",
+      "contohKalimat": "Tamborin, marakas, triangle, kastanyet, dan gendang adalah alat musik ritmis."
+    },
+    {
+      "istilah": "Alat Musik Melodis",
+      "arti": "Alat musik yang memiliki tangga nada (do-re-mi-fa-sol-la-si) sehingga dapat memainkan lagu.",
+      "contohKalimat": "Pianika, rekorder/suling, dan angklung termasuk alat musik melodis."
+    },
+    {
+      "istilah": "Ansambel Musik",
+      "arti": "Kegiatan bermain musik bersama-sama dalam kelompok secara harmonis dan kompak.",
+      "contohKalimat": "Kelas 2B tampil bermain ansambel musik memakai tamborin, marakas, dan pianika."
+    },
+    {
+      "istilah": "Tempo & Dinamika",
+      "arti": "Tempo adalah cepat-lambatnya lagu; dinamika adalah keras-lembutnya bunyi musik saat dimainkan.",
+      "contohKalimat": "Lagu perjuangan dimainkan dengan tempo agak cepat dan semangat."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa bedanya bunyi tepuk tangan atau tamborin dibandingkan bunyi tuts pianika do-re-mi?",
+    "Bisakah botol air mineral bekas diisi sedikit kacang hijau menjadi alat musik ritmis sederhana?"
+  ],
+  "pengertian": "Bermain musik dan ansambel mengajak siswa kelas 2 mengenal ketukan (ritme), tempo, lagu anak & lagu daerah Nusantara, membedakan alat musik ritmis (tidak bernada) dan melodis (bernada), serta bermain bersama secara kompak dalam kelompok ansambel.",
+  "contohNyata": [
+    "Siswa kelas 2 SDN di Porong menyanyikan lagu daerah Jawa Timur \"Rek Ayo Rek\" dan \"Cublak-Cublak Suweng\" sambil bertepuk tangan teratur.",
+    "Rafi memainkan alat musik ritmis marakas (digoyang) sedangkan Siti memainkan tamborin (ditepuk/digoyangkan) mengikuti pola irama.",
+    "Anak-anak membuat marakas daur ulang dari botol plastik kecil berisi biji jagung atau kacang hijau untuk bermain ansambel kelas.",
+    "Saat pentas seni sekolah, kelompok kelas 2 memadukan ansambel pianika (melodis) dan tamborin-triangle (ritmis) bersama-sama."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Membedakan Alat Musik Ritmis dan Alat Musik Melodis"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: Alat Musik Ritmis vs Melodis",
+      "header": [
+        "Jenis Alat Musik",
+        "Ciri Utama",
+        "Contoh Alat & Cara Memainkan"
+      ],
+      "rows": [
+        [
+          "Ritmis (Tanpa Nada)",
+          "Mengatur ketukan dan irama; tidak punya tangga nada do-re-mi",
+          "Tamborin (ditepuk/goyang), Marakas (digoyang), Triangle (dipukul stik), Gendang/Ketipung (ditabuh), Kastanyet (ditekan), Botol isi biji"
+        ],
+        [
+          "Melodis (Bernada)",
+          "Memiliki nada do-re-mi sehingga bisa membawakan melodi lagu",
+          "Pianika (ditiup & tekan tuts), Rekorder/Suling (ditiup), Angklung (digoyang), Gambang/Kolintang"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Mengenal Ansambel Sejenis dan Ansambel Campuran"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Dua Jenis Permainan Musik Ansambel:",
+      "items": [
+        "Ansambel Sejenis: bermain musik bersama memakai SATU jenis alat musik yang sama (misalnya semua bermain angklung atau semua bermain marakas).",
+        "Ansambel Campuran (Gabungan): bermain musik bersama memakai BERBAGAI alat musik berbeda yang dipadukan (misalnya marakas, tamborin, triangle, dan pianika dimainkan serempak)."
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Kunci Sukses Bermain Ansambel Kelas 2",
+      "isi": "Agar musik ansambel terdengar indah dan tidak gaduh berantakan: (1) Perhatikan aba-aba dirigen/guru untuk mulai dan berhenti bersamaan, (2) Mainkan sesuai ketukan tempo, dan (3) Jaga dinamika lembut-kerasnya agar suara teman tetap terdengar serasi."
+    }
+  ],
+  "hafalkan": [
+    "Alat musik ritmis tidak memiliki nada (mengatur ketukan): tamborin, marakas, triangle, kastanyet, dan gendang.",
+    "Alat musik melodis memiliki tangga nada do-re-mi: pianika, suling/rekorder, angklung, dan gitar.",
+    "Ansambel adalah bermain musik bersama-sama dalam satu kelompok secara kompak.",
+    "Ansambel sejenis memakai satu macam alat musik yang sama; ansambel campuran memadukan beberapa alat musik berbeda.",
+    "Tempo adalah cepat atau lambatnya lagu, sedangkan dinamika adalah keras atau lembutnya suara musik."
+  ],
+  "tahukahKamu": "Angklung adalah alat musik melodis tradisional dari Jawa Barat terbuat dari bambu yang telah diakui UNESCO sebagai warisan budaya dunia dan selalu dimainkan secara ansambel bersama-sama!",
+  "rangkuman": [
+    "Alat musik ritmis dapat ditemukan dari benda sehari-hari (tepuk tangan, meja, botol isi biji) maupun alat pabrik.",
+    "Membedakan alat ritmis dan melodis membantu menyusun permainan ansambel yang seimbang.",
+    "Bermain ansambel melatih kesabaran, saling mendengarkan teman, dan kekompakan kelompok."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_kolase_musik_1796984353012.jpg",
+      "caption": "Anak kelas 2 membuat karya kolase daun dan kertas warna serta bermain alat musik ritmis marakas dan tamborin.",
+      "alt": "Ilustrasi anak SD menggunting kolase kertas dan memainkan marakas serta tamborin",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 children making leaf paper collage and playing maracas and tambourine",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "seni-7-1-pg-1",
+      "indikator": "Menyebutkan fungsi alat musik ritmis",
+      "soal": "Alat musik yang tidak memiliki nada do-re-mi dan berfungsi untuk mengatur irama serta ketukan lagu disebut alat musik ....",
+      "pilihan": {
+        "A": "ritmis",
+        "B": "melodis",
+        "C": "lukis",
+        "D": "elektrik"
+      },
+      "kunci": "A",
+      "pembahasan": "Alat musik ritmis tidak bernada dan berperan menjaga tempo serta ketukan irama.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-2",
+      "indikator": "Menentukan contoh alat musik ritmis",
+      "soal": "Berikut ini yang merupakan kelompok alat musik RITMIS semuanya adalah ....",
+      "pilihan": {
+        "A": "pianika, suling, dan biola",
+        "B": "tamborin, marakas, triangle, dan gendang",
+        "C": "angklung, gitar, dan piano",
+        "D": "kolintang, harpa, dan seruling"
+      },
+      "kunci": "B",
+      "pembahasan": "Tamborin, marakas, triangle, dan gendang adalah alat musik ritmis tanpa tangga nada.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-3",
+      "indikator": "Menentukan contoh alat musik melodis",
+      "soal": "Alat musik di bawah ini yang termasuk alat musik MELODIS karena dapat menghasilkan nada do-re-mi adalah ....",
+      "pilihan": {
+        "A": "gendang dan ketipung",
+        "B": "marakas dan kastanyet",
+        "C": "pianika, suling rekorder, dan angklung",
+        "D": "triangle dan rebana"
+      },
+      "kunci": "C",
+      "pembahasan": "Pianika, rekorder, dan angklung memiliki nada tertentu sehingga termasuk alat melodis.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-4",
+      "indikator": "Menyebutkan cara memainkan marakas",
+      "soal": "Alat musik ritmis marakas yang berisi butiran biji di dalamnya dimainkan dengan cara ....",
+      "pilihan": {
+        "A": "ditiup keras",
+        "B": "dipetik senarnya",
+        "C": "ditekan tutsnya",
+        "D": "digoyangkan mengikuti ketukan"
+      },
+      "kunci": "D",
+      "pembahasan": "Marakas berbunyi nyaring saat digoyangkan sehingga butiran di dalam tabung berbenturan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-5",
+      "indikator": "Menyebutkan arti ansambel musik",
+      "soal": "Kegiatan memainkan alat musik secara bersama-sama dalam satu kelompok agar terdengar harmonis disebut ....",
+      "pilihan": {
+        "A": "ansambel musik",
+        "B": "menyanyi solo",
+        "C": "kolase bercerita",
+        "D": "pantomim diam"
+      },
+      "kunci": "A",
+      "pembahasan": "Ansambel berarti sajian bermain musik secara berkelompok bersama-sama.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-6",
+      "indikator": "Menyebutkan bentuk triangle dan cara memainkannya",
+      "soal": "Alat musik ritmis dari besi logam berbentuk segitiga yang menghasilkan bunyi nyaring \"ting\" saat dipukul stik besi adalah ....",
+      "pilihan": {
+        "A": "kastanyet",
+        "B": "triangle",
+        "C": "gendang",
+        "D": "pianika"
+      },
+      "kunci": "B",
+      "pembahasan": "Triangle berbentuk segitiga logam dan dibunyikan dengan dipukul stik pemukul kecil.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-7",
+      "indikator": "Menentukan arti tempo dalam musik",
+      "soal": "Ukuran cepat atau lambatnya sebuah lagu atau permainan musik dimainkan disebut ....",
+      "pilihan": {
+        "A": "warna nada",
+        "B": "lirik pantun",
+        "C": "tempo",
+        "D": "ukuran kertas"
+      },
+      "kunci": "C",
+      "pembahasan": "Tempo menyatakan cepat-lambatnya gerak ketukan lagu.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-8",
+      "indikator": "Membuat alat musik ritmis sederhana dari barang bekas",
+      "soal": "Jika di kelas tidak ada marakas pabrik, siswa kelas 2 dapat membuat marakas sederhana dari ....",
+      "pilihan": {
+        "A": "kertas tisu basah",
+        "B": "penggaris kayu lurus",
+        "C": "karet penghapus",
+        "D": "botol plastik kecil bekas diisi biji kacang hijau atau beras lalu ditutup rapat"
+      },
+      "kunci": "D",
+      "pembahasan": "Botol plastik berisi biji-bijian menghasilkan bunyi gemericik teratur seperti marakas.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-7-1-pg-9",
+      "indikator": "Membedakan ansambel sejenis dan campuran",
+      "soal": "Kelompok kelas 2A hanya bermain pianika bersama-sama untuk satu lagu. Penyajian musik tersebut disebut ansambel ....",
+      "pilihan": {
+        "A": "ansambel sejenis",
+        "B": "ansambel campuran",
+        "C": "lagu tunggal solo",
+        "D": "tarian tradisional"
+      },
+      "kunci": "A",
+      "pembahasan": "Karena seluruh pemain memakai alat musik yang sejenis (sama-sama pianika), disebut ansambel sejenis.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-10",
+      "indikator": "Mengidentifikasi ansambel campuran",
+      "soal": "Rani memainkan tamborin, Budi memainkan marakas, Siti memainkan triangle, dan Dika memainkan pianika secara bersamaan. Kelompok ini disebut bermain ....",
+      "pilihan": {
+        "A": "ansambel sejenis",
+        "B": "ansambel campuran (gabungan)",
+        "C": "lomba menyanyi tunggal",
+        "D": "senam tanpa musik"
+      },
+      "kunci": "B",
+      "pembahasan": "Memadukan beberapa jenis alat musik berbeda (ritmis dan melodis) disebut ansambel campuran.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-11",
+      "indikator": "Mengenal arti dinamika musik",
+      "soal": "Dalam permainan musik dan menyanyi, keras atau lembutnya bunyi suara yang dihasilkan disebut ....",
+      "pilihan": {
+        "A": "tempo",
+        "B": "ritme",
+        "C": "dinamika",
+        "D": "sketsa"
+      },
+      "kunci": "C",
+      "pembahasan": "Dinamika mengatur perubahan volume bunyi dari lembut hingga keras sesuai suasana lagu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-12",
+      "indikator": "Mengenal ritme alami dari bagian tubuh sendiri",
+      "soal": "Bunyi ritmis alami yang paling mudah dibuat langsung memakai anggota tubuh manusia (body percussion) adalah ....",
+      "pilihan": {
+        "A": "menatap papan tulis",
+        "B": "mengedipkan kelopak mata",
+        "C": "mengangkat pensil",
+        "D": "tepuk tangan, petik jari, tepuk paha, dan entakan kaki berirama"
+      },
+      "kunci": "D",
+      "pembahasan": "Tepuk tangan, entak kaki, dan tepuk paha adalah sumber bunyi ritmis tubuh yang paling dekat dengan anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-13",
+      "indikator": "Mengenal lagu daerah asal Jawa Timur",
+      "soal": "Lagu anak dan daerah berikut ini yang berasal dari Provinsi Jawa Timur adalah ....",
+      "pilihan": {
+        "A": "Rek Ayo Rek dan Cublak-Cublak Suweng / Tanduk Majeng",
+        "B": "Yamko Rambe Yamko (Papua)",
+        "C": "Ampar-Ampar Pisang (Kalimantan Selatan)",
+        "D": "Soleram (Riau)"
+      },
+      "kunci": "A",
+      "pembahasan": "Rek Ayo Rek berasal dari Surabaya Jawa Timur, sedangkan Cublak-Cublak Suweng dikenal luas di Jawa Tengah/Timur dan Tanduk Majeng dari Madura Jawa Timur.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-14",
+      "indikator": "Menentukan peran pemimpin (dirigen) dalam ansambel",
+      "soal": "Mengapa saat bermain musik ansambel bersama satu kelas perlu ada seorang dirigen atau guru yang memberi aba-aba?",
+      "pilihan": {
+        "A": "Agar pemain boleh berhenti sesuka hati",
+        "B": "Agar seluruh pemain dapat memulai, menjaga tempo ketukan, dan berhenti secara kompak bersamaan",
+        "C": "Supaya suara marakas lebih keras menutupi semua suara lain",
+        "D": "Untuk menghitung nilai rapor di panggung"
+      },
+      "kunci": "B",
+      "pembahasan": "Dirigen menyatukan ketukan awal, tempo tengah, perubahan keras-lembut, dan ketukan akhir lagu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-15",
+      "indikator": "Memahami alat musik tamborin dan cara membunyikannya",
+      "soal": "Alat musik berbentuk lingkaran kayu atau plastik dengan keping logam gemerincing di pinggirnya yang dimainkan dengan digoyang atau ditepuk telapak tangan adalah ....",
+      "pilihan": {
+        "A": "triangle",
+        "B": "angklung",
+        "C": "tamborin (kecrek)",
+        "D": "rekorder"
+      },
+      "kunci": "C",
+      "pembahasan": "Tamborin memiliki membran atau bingkai bundar berlonceng logam yang berbunyi saat ditepuk atau digoyang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-16",
+      "indikator": "Menentukan ketukan kuat dan lemah pada birama 2/4 atau 4/4",
+      "soal": "Saat mengiringi lagu anak berbirama 4/4 memakai tepuk tangan, biasanya hitungan ke-1 ditepuk lebih mantap (kuat) sedangkan hitungan 2, 3, 4 ditepuk ....",
+      "pilihan": {
+        "A": "lebih cepat dua kali",
+        "B": "tidak ditepuk sama sekali sepanjang lagu",
+        "C": "sangat keras sampai sakit",
+        "D": "lebih ringan/lembut agar ketukan pertama terasa jelas sebagai patokan"
+      },
+      "kunci": "D",
+      "pembahasan": "Aksen ketukan ke-1 membantu semua penyanyi dan pemusik merasakan hitungan awal tiap birama.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-7-1-pg-17",
+      "indikator": "Memperbaiki permainan ansambel yang terdengar gaduh",
+      "soal": "Kelompok ansambel kelas 2 terdengar berisik dan tidak kompak karena setiap anak memukul tamborin dan menggoyang marakas sekeras-kerasnya dan saling mendahului. Cara memperbaikinya adalah ....",
+      "pilihan": {
+        "A": "menurunkan tenaga bunyi agar seimbang, menatap aba-aba ketukan dirigen, dan saling mendengarkan suara teman",
+        "B": "memukul alat musik lebih keras lagi",
+        "C": "mengganti semua alat dengan peluit panjang",
+        "D": "berhenti menyanyi dan hanya berteriak"
+      },
+      "kunci": "A",
+      "pembahasan": "Kunci ansambel harmonis adalah disiplin mengikuti tempo dirigen, menjaga dinamika tidak berlebihan, dan saling mendengarkan.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-7-1-pg-18",
+      "indikator": "Membedakan ciri 1 alat ritmis dan 1 alat melodis pada botol",
+      "soal": "Lima botol kaca yang diisi air dengan ketinggian BERBEDA jika dipukul sendok menghasilkan nada berurutan do-re-mi-fa-sol. Sebaliknya, 1 botol plastik berisi beras jika dikocok hanya menghasilkan bunyi ketukan tanpa tangga nada. Artinya ....",
+      "pilihan": {
+        "A": "kedua alat tersebut sama persis jenisnya",
+        "B": "botol kaca air bernada berfungsi sebagai alat melodis sederhana, sedangkan botol isi beras berfungsi sebagai alat ritmis",
+        "C": "botol isi beras bisa memainkan melodi tinggi do-re-mi",
+        "D": "botol air tidak mengeluarkan bunyi sama sekali"
+      },
+      "kunci": "B",
+      "pembahasan": "Tinggi rendah bunyi menentukan nada (melodis), sedangkan ketukan tanpa tinggi-rendah nada berfungsi sebagai ritmis.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-7-1-pg-19",
+      "indikator": "Menentukan pasangan teknik membunyikan alat musik secara tepat",
+      "soal": "Pasangan nama alat musik, jenis, dan cara memainkannya yang PALING TEPAT adalah ....",
+      "pilihan": {
+        "A": "Pianika — Ritmis — Dipukul stik besi",
+        "B": "Gendang — Melodis — Ditiup mulut",
+        "C": "Triangle — Ritmis — Dipukul stik besi; Pianika — Melodis — Ditiup dan ditekan tutsnya",
+        "D": "Marakas — Melodis — Dipetik senarnya"
+      },
+      "kunci": "C",
+      "pembahasan": "Triangle (ritmis, dipukul stik) dan Pianika (melodis, ditiup + tekan tuts) adalah satu-satunya pasangan yang benar.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-7-1-pg-20",
+      "indikator": "Menghubungkan pola irama cepat dengan suasana lagu anak",
+      "soal": "Ketika lagu daerah ceria \"Rek Ayo Rek\" dinyanyikan oleh kelompok kelas 2, iringan marakas dan tamborin sebaiknya dimainkan dengan ....",
+      "pilihan": {
+        "A": "sangat lambat dan hampir berhenti",
+        "B": "tempo tidak menentu kadang berhenti lama",
+        "C": "hanya berbunyi di bagian akhir penutup lagu",
+        "D": "tempo sedang-cepat yang teratur dan semangat sesuai keceriaan lagu"
+      },
+      "kunci": "D",
+      "pembahasan": "Iringan musik harus menyesuaikan karakter suasana dan tempo lagu yang dinyanyikan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-7-1-ur-1",
+      "indikator": "Menulis kembali perbedaan alat musik ritmis dan melodis",
+      "soal": "Tuliskan kembali perbedaan alat musik ritmis dan alat musik melodis beserta masing-masing tiga contohnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Alat musik ritmis tidak memiliki nada dan bertugas mengatur irama/ketukan (contoh: tamborin, marakas, triangle/gendang). Alat musik melodis memiliki tangga nada do-re-mi (contoh: pianika, suling/rekorder, angklung).",
+      "pedoman": "Ritmis + 3 contoh (5), Melodis + 3 contoh (5)."
+    },
+    {
+      "id": "seni-7-1-ur-2",
+      "indikator": "Menulis kembali pengertian ansambel sejenis dan campuran",
+      "soal": "Tuliskan kembali arti dari ansambel musik, serta perbedaan ansambel sejenis dengan ansambel campuran!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Ansambel adalah bermain musik bersama dalam kelompok. Ansambel sejenis memakai satu jenis alat musik yang sama, sedangkan ansambel campuran memadukan beberapa alat musik berbeda.",
+      "pedoman": "Arti ansambel (4) + sejenis (3) + campuran (3)."
+    },
+    {
+      "id": "seni-7-1-ur-3",
+      "indikator": "Menjelaskan arti ritme, tempo, dan dinamika",
+      "soal": "Tuliskan kembali arti dari: (a) ritme/ketukan, (b) tempo, dan (c) dinamika dalam musik!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) Ritme adalah ketukan bunyi yang teratur. (b) Tempo adalah cepat atau lambatnya lagu. (c) Dinamika adalah keras atau lembutnya bunyi musik.",
+      "pedoman": "Ritme (3), tempo (3), dinamika (4)."
+    },
+    {
+      "id": "seni-7-1-ur-4",
+      "indikator": "Menjelaskan cara membuat alat musik ritmis daur ulang",
+      "soal": "Tuliskan cara membuat satu alat musik ritmis sederhana dari barang bekas di rumah!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Siapkan botol plastik bekas yang bersih dan kering, isi seperempat bagiannya dengan biji kacang hijau atau beras, tutup rapat, lalu hias dengan kertas warna agar siap digoyangkan seperti marakas.",
+      "pedoman": "Alat/bahan bekas + langkah rapi dan aman = skor 10."
+    },
+    {
+      "id": "seni-7-1-ur-5",
+      "indikator": "Menyebutkan 3 bunyi ritmis dari tubuh manusia",
+      "soal": "Tuliskan kembali tiga cara menghasilkan ketukan irama memakai bagian tubuh kita sendiri tanpa membeli alat musik!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tepuk tangan, tepuk paha, petik jari, atau entakan kaki secara berirama.",
+      "pedoman": "Tiga gerakan bunyi tubuh yang benar = skor 10."
+    },
+    {
+      "id": "seni-7-1-ur-6",
+      "indikator": "Menuliskan dua judul lagu anak atau daerah Nusantara",
+      "soal": "Tuliskan dua judul lagu daerah Nusantara atau lagu daerah asal Jawa Timur yang dapat diiringi alat musik ritmis!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: \"Rek Ayo Rek\", \"Cublak-Cublak Suweng\", \"Tanduk Majeng\", atau \"Ampar-Ampar Pisang\".",
+      "pedoman": "Dua judul lagu daerah Nusantara benar = skor 10."
+    },
+    {
+      "id": "seni-7-1-ur-7",
+      "indikator": "Menyebutkan peran pemimpin/dirigen ansambel",
+      "soal": "Mengapa kelompok bermain musik ansambel membutuhkan pemimpin atau aba-aba sebelum mulai bermain?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar seluruh pemain memulai lagu pada saat yang sama, menjaga kecepatan tempo tetap kompak, dan berhenti bersama-sama.",
+      "pedoman": "Mulai kompak + menjaga tempo/berhenti serempak = skor 10."
+    },
+    {
+      "id": "seni-7-1-ur-8",
+      "indikator": "Menentukan cara memainkan triangle dan tamborin",
+      "soal": "Bagaimana cara memainkan alat musik ritmis triangle dan bagaimana cara memainkan tamborin?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Triangle dipegang talinya lalu dipukul memakai stik pemukul kecil; tamborin dimainkan dengan ditepuk telapak tangan atau digoyangkan.",
+      "pedoman": "Triangle (5) + Tamborin (5)."
+    },
+    {
+      "id": "seni-7-1-ur-9",
+      "indikator": "Menjelaskan sikap baik ketika tampil ansambel",
+      "soal": "Jika satu teman lupa ketukan saat latihan ansambel kelompok, sikap teman lainnya sebaiknya bagaimana?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tidak menertawakan atau memarahi, melainkan tetap menjaga ketukan, saling mendengarkan, dan berlatih mengulang bagian itu bersama dengan sabar.",
+      "pedoman": "Sabar membantu tidak mengejek = skor 10."
+    },
+    {
+      "id": "seni-7-1-ur-10",
+      "indikator": "Menjelaskan cara merawat alat musik sekolah",
+      "soal": "Tuliskan dua cara merawat alat musik kelas seperti pianika atau tamborin setelah selesai digunakan!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Membersihkan dan mengeringkan selang tiup pianika setelah dipakai, tidak melempar alat musik, serta menyimpan kembali ke tas/rak musik dengan rapi.",
+      "pedoman": "Dua cara perawatan tepat = skor 10."
+    }
+  ]
+}

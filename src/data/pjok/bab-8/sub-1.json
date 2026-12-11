@@ -1,0 +1,533 @@
+{
+  "id": "pjok-8-1",
+  "mapelId": "pjok",
+  "mapel": "PJOK (Olahraga & Kesehatan)",
+  "babNo": 8,
+  "babJudul": "Pola Perilaku Hidup Sehat",
+  "subBabNo": 1,
+  "subBabJudul": "Makanan Sehat dan Kebersihan Lingkungan",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Memilih Hidup yang Menyehatkan Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengidentifikasi jenis makanan sehat bergizi seimbang (karbohidrat, protein, sayur, buah, dan air putih).",
+    "Mempraktikkan langkah cuci tangan pakai sabun (CTPS) pada waktu penting serta menjaga kebersihan diri.",
+    "Menjelaskan cara menjaga kebersihan ruang kelas, rumah, dan memilih jajanan sehat."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas II",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 8 (Hal. 233–258)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Gizi Seimbang",
+      "arti": "Susunan makanan harian yang mengandung zat tenaga, pembangun, dan pengatur dalam jumlah cukup sesuai kebutuhan.",
+      "contohKalimat": "Piring makan bergizi seimbang berisi nasi, lauk bandeng/tempe, sayur bayam, dan buah pepaya."
+    },
+    {
+      "istilah": "Karbohidrat & Protein",
+      "arti": "Karbohidrat adalah sumber tenaga (nasi, jagung, roti); protein adalah zat pembangun pertumbuhan tubuh (ikan, telur, tempe).",
+      "contohKalimat": "Ikan bandeng dan tahu tempe kaya akan protein untuk pertumbuhan otot dan otak."
+    },
+    {
+      "istilah": "Vitamin & Mineral",
+      "arti": "Zat pengatur yang melindungi tubuh dari penyakit, banyak terdapat dalam sayur-sayuran dan buah segar.",
+      "contohKalimat": "Buah jeruk dan sayur wortel mengandung banyak vitamin."
+    },
+    {
+      "istilah": "Cuci Tangan Pakai Sabun (CTPS)",
+      "arti": "Membersihkan telapak, punggung tangan, sela jari, dan kuku memakai sabun serta air mengalir selama minimal 20 detik.",
+      "contohKalimat": "Sebelum makan siang, Budi melakukan cuci tangan pakai sabun dengan air mengalir."
+    },
+    {
+      "istilah": "Jajanan Sehat",
+      "arti": "Makanan yang bersih, tertutup rapi, bebas pewarna berbahaya, dan tidak kedaluwarsa.",
+      "contohKalimat": "Siswa dianjurkan memilih jajanan sehat di kantin sekolah atau membawa bekal dari rumah."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa saja isi piring sarapan sehatmu pagi ini sebelum berangkat sekolah?",
+    "Mengapa mencuci tangan hanya memakai air saja tanpa sabun belum cukup membunuh kuman?"
+  ],
+  "pengertian": "Pola perilaku hidup sehat meliputi memilih makanan sehat bergizi seimbang (karbohidrat, protein, vitamin, mineral, dan cukup air putih), membiasakan kebersihan diri seperti cuci tangan pakai sabun, memilih jajanan sehat, serta menjaga kebersihan lingkungan kelas dan rumah.",
+  "contohNyata": [
+    "Menu makan siang sehat khas Sidoarjo: nasi putih hangat (karbohidrat), ikan bandeng atau telur dan tempe (protein), sayur bening bayam (vitamin/serat), dan buah pisang.",
+    "Rani selalu mencuci tangan pakai sabun di wastafel sekolah sebelum makan bekal dan sesudah dari kamar mandi.",
+    "Siswa kelas 2 tidak membeli jajanan yang terbuka tanpa penutup dan dihinggapi lalat di pinggir jalan.",
+    "Setiap hari siswa menjaga ruang kelas bebas debu dan menguras tempat penampungan air agar bebas jentik nyamuk."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Mengenal Makanan Bergizi Seimbang (Isi Piringku)"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kelompok Zat Gizi Penting bagi Anak Kelas 2",
+      "header": [
+        "Zat Gizi",
+        "Fungsi Utama bagi Tubuh",
+        "Contoh Makanan Nyata"
+      ],
+      "rows": [
+        [
+          "Karbohidrat",
+          "Sumber tenaga untuk belajar & bermain",
+          "Nasi, roti, kentang, jagung, ubi"
+        ],
+        [
+          "Protein",
+          "Zat pembangun tubuh agar tumbuh tinggi & cerdas",
+          "Ikan, telur, daging ayam, tahu, tempe, susu"
+        ],
+        [
+          "Vitamin & Mineral",
+          "Zat pengatur daya tahan agar tidak mudah sakit",
+          "Sayur bayam, wortel, kangkung, apel, pisang, jeruk"
+        ],
+        [
+          "Air Putih",
+          "Melancarkan pencernaan dan mencegah dehidrasi",
+          "Minum 6–8 gelas air putih bersih setiap hari"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Kebersihan Diri dan Ciri Jajanan Sehat"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "5 Waktu Penting Cuci Tangan Pakai Sabun & Ciri Jajanan Sehat:",
+      "items": [
+        "Cuci tangan pakai sabun: (1) Sebelum & sesudah makan, (2) Sesudah buang air di toilet, (3) Setelah bermain tanah/hewan, (4) Setelah batuk/bersin.",
+        "Ciri jajanan sehat: bersih dan tertutup rapat dari lalat/debu, warnanya alami tidak mencolok menyala, rasanya tidak terlalu tajam pahit/manis buatan, dan belum melewati tanggal kedaluwarsa."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Istirahat Cukup dan Kebersihan Lingkungan"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Rumus Hidup Sehat Anak Kelas 2",
+      "isi": "Tubuh sehat membutuhkan empat kebiasaan kompak: (1) Makan bergizi seimbang 3 kali sehari dengan sarapan pagi, (2) Jaga kebersihan diri dan lingkungan rumah/kelas, (3) Olahraga teratur, dan (4) Tidur malam cukup 9–10 jam sehari."
+    }
+  ],
+  "hafalkan": [
+    "Makanan bergizi seimbang terdiri dari sumber tenaga (karbohidrat), zat pembangun (protein), zat pengatur (vitamin & mineral sayur/buah), serta air putih.",
+    "Contoh sumber karbohidrat: nasi, jagung, roti; sumber protein: ikan, telur, daging, tempe, tahu.",
+    "Cuci tangan wajib memakai sabun dan air mengalir sebelum makan, setelah dari toilet, dan setelah bermain.",
+    "Ciri jajanan tidak sehat: dibiarkan terbuka dihinggapi lalat, berwarna terlalu mencolok buatan, dan berbau tengik/basi.",
+    "Anak kelas 2 membutuhkan tidur malam yang cukup agar pertumbuhan dan daya tahan tubuh optimal."
+  ],
+  "tahukahKamu": "Gerakan Cuci Tangan Pakai Sabun Sedunia diperingati setiap tanggal 15 Oktober! Mencuci tangan dengan sabun selama 20 detik (sekitar dua kali menyanyikan lagu Selamat Ulang Tahun pelan) efektif meluruhkan kuman dan virus.",
+  "rangkuman": [
+    "Sarapan pagi bergizi seimbang membuat siswa fokus berpikir dan tidak lemas di kelas.",
+    "Memilih jajanan sehat dan mencuci tangan pakai sabun mencegah sakit perut dan diare.",
+    "Kebersihan diri dan kebersihan lingkungan sekolah saling menjaga kesehatan bersama."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pjok_senam_kebugaran_1796563867099.jpg",
+      "caption": "Siswa SD berolahraga menjaga kebugaran jasmani serta membiasakan pola hidup sehat.",
+      "alt": "Ilustrasi anak SD melakukan aktivitas kebugaran jasmani di lapangan sekolah",
+      "prompt": "Clean flat vector illustration on white background of Indonesian elementary children stretching and doing fitness exercises happily",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-8-1-pg-1",
+      "indikator": "Menentukan sumber karbohidrat zat tenaga",
+      "soal": "Contoh bahan makanan yang kaya karbohidrat sebagai sumber tenaga utama adalah ....",
+      "pilihan": {
+        "A": "nasi, roti, jagung, dan kentang",
+        "B": "minyak goreng dan garam",
+        "C": "permen lolipop warna-warni",
+        "D": "es sirup manis"
+      },
+      "kunci": "A",
+      "pembahasan": "Nasi, roti, jagung, ubi, dan kentang merupakan sumber karbohidrat penyedia tenaga tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-2",
+      "indikator": "Menentukan fungsi zat protein",
+      "soal": "Ikan bandeng, telur, tahu, dan tempe mengandung protein yang berfungsi sebagai ....",
+      "pilihan": {
+        "A": "pewarna alami tubuh",
+        "B": "zat pembangun otot dan membantu pertumbuhan anak",
+        "C": "penghilang rasa haus saja",
+        "D": "penyebab sakit gigi"
+      },
+      "kunci": "B",
+      "pembahasan": "Protein adalah zat pembangun untuk memperbaiki sel dan mendukung pertumbuhan badan dan otak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-3",
+      "indikator": "Menentukan sumber vitamin dan serat",
+      "soal": "Vitamin, mineral, dan serat yang melindungi tubuh dari penyakit paling banyak terdapat dalam ....",
+      "pilihan": {
+        "A": "kerupuk asin saja",
+        "B": "minuman bersoda",
+        "C": "sayur-sayuran dan buah-buahan segar",
+        "D": "gula pasir"
+      },
+      "kunci": "C",
+      "pembahasan": "Sayur dan buah merupakan sumber utama vitamin, mineral, dan serat bagi tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-4",
+      "indikator": "Menentukan waktu wajib cuci tangan",
+      "soal": "Setelah selesai bermain bola di halaman sekolah dan sebelum makan bekal, siswa wajib melakukan ....",
+      "pilihan": {
+        "A": "langsung mengambil roti dengan tangan kotor",
+        "B": "mengelap tangan ke baju teman",
+        "C": "mencelupkan jari ke gelas minum",
+        "D": "cuci tangan memakai sabun dan air bersih mengalir"
+      },
+      "kunci": "D",
+      "pembahasan": "CTPS dengan air mengalir dan sabun membersihkan kuman dan tanah dari tangan sebelum makan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-5",
+      "indikator": "Menghindari jajanan dihinggapi lalat",
+      "soal": "Mengapa jajanan gorengan atau kue yang dibiarkan terbuka dan dihinggapi lalat sebaiknya tidak dibeli?",
+      "pilihan": {
+        "A": "Karena lalat dapat membawa kuman penyakit diare dan sakit perut ke makanan",
+        "B": "Karena lalat membuat kue terasa makin pedas",
+        "C": "Karena makanan terbuka harganya sangat mahal",
+        "D": "Karena kuenya berubah bentuk menjadi persegi"
+      },
+      "kunci": "A",
+      "pembahasan": "Lalat hinggap di tempat kotor lalu memindahkan kuman ke makanan terbuka.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-6",
+      "indikator": "Menentukan kebutuhan air minum sehat",
+      "soal": "Minuman terbaik untuk menjaga kesegaran tubuh dan mengganti keringat sepanjang hari adalah ....",
+      "pilihan": {
+        "A": "minuman kemasan bersoda setiap jam",
+        "B": "air putih bersih matang secukupnya",
+        "C": "kopi hitam pekat",
+        "D": "sirup kental tanpa air"
+      },
+      "kunci": "B",
+      "pembahasan": "Air putih bebas gula berlebih dan menjaga cairan tubuh serta fungsi ginjal tetap sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-7",
+      "indikator": "Mengetahui ciri jajanan berbahaya dari warna",
+      "soal": "Salah satu ciri minuman atau jajanan yang patut diwaspadai mengandung pewarna tekstil berbahaya adalah ....",
+      "pilihan": {
+        "A": "berwarna pucat alami buah asli",
+        "B": "dibungkus rapi dan ada izin resmi",
+        "C": "warnanya sangat mencolok menyala tajam dan menempel sulit hilang di lidah/tangan",
+        "D": "terbuat dari buah pisang kukus"
+      },
+      "kunci": "C",
+      "pembahasan": "Warna sangat mencolok menyala (neon) menandakan risiko penggunaan pewarna non-makanan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-8",
+      "indikator": "Menentukan manfaat sarapan sebelum sekolah",
+      "soal": "Sarapan pagi dengan makanan bergizi sebelum berangkat sekolah sangat penting agar ....",
+      "pilihan": {
+        "A": "mengantuk saat mendengarkan guru",
+        "B": "tidak perlu ikut upacara",
+        "C": "perut terasa nyeri di kelas",
+        "D": "tubuh memiliki tenaga dan otak lebih mudah berkonsentrasi belajar"
+      },
+      "kunci": "D",
+      "pembahasan": "Sarapan mengisi kembali energi tubuh setelah tidur malam sehingga anak fokus belajar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-8-1-pg-9",
+      "indikator": "Menjelaskan bahaya makanan kedaluwarsa",
+      "soal": "Sebelum membeli susu kotak atau roti kemasan di toko, Budi selalu memeriksa tanggal kedaluwarsa. Jika tanggalnya sudah lewat, artinya makanan itu ....",
+      "pilihan": {
+        "A": "sudah tidak layak dikonsumsi dan dapat menyebabkan keracunan",
+        "B": "rasanya menjadi jauh lebih manis",
+        "C": "harganya wajib naik dua kali lipat",
+        "D": "boleh dimakan saat malam hari saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Makanan lewat batas kedaluwarsa berisiko ditumbuhi jamur/bakteri penyebab keracunan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-10",
+      "indikator": "Mengidentifikasi menu 4 sehat bergizi seimbang",
+      "soal": "Manakah pilihan menu makan siang di bawah ini yang paling memenuhi gizi seimbang untuk anak kelas 2?",
+      "pilihan": {
+        "A": "Nasi putih, mi instan, dan kerupuk tanpa sayur",
+        "B": "Nasi putih, ikan bandeng goreng/kukus, tempe, sayur bayam, dan buah pepaya",
+        "C": "Roti cokelat dan lima permen manis",
+        "D": "Kentang goreng saja dengan minuman bersoda"
+      },
+      "kunci": "B",
+      "pembahasan": "Menu ini lengkap memiliki karbohidrat (nasi), protein hewani & nabati (ikan, tempe), sayur (bayam), dan buah (pepaya).",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-11",
+      "indikator": "Menjelaskan posisi kuku dan kebersihan tangan",
+      "soal": "Selain mencuci telapak tangan dengan sabun, bagian tangan yang sering menjadi tempat sembunyi kotoran dan wajib dipotong rutin adalah ....",
+      "pilihan": {
+        "A": "siku luar",
+        "B": "punggung pergelangan",
+        "C": "kuku jari tangan",
+        "D": "tulang jari tengah"
+      },
+      "kunci": "C",
+      "pembahasan": "Kuku panjang menampung debu dan kuman; kuku harus dipotong pendek dan disikat bersih saat cuci tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-12",
+      "indikator": "Menjaga kebersihan lingkungan rumah mencegah DB",
+      "soal": "Cara mencegah nyamuk Aedes aegypti penyebab demam berdarah di rumah adalah gerakan 3M Plus, yaitu ....",
+      "pilihan": {
+        "A": "membuang semua tanaman di taman",
+        "B": "membiarkan kaleng dan ban bekas penuh air hujan",
+        "C": "menutup rapat semua jendela kamar di pagi hari",
+        "D": "menguras bak mandi, menutup tempat air, dan mendaur ulang/mengubur barang bekas"
+      },
+      "kunci": "D",
+      "pembahasan": "3M (Menguras, Menutup, Memanfaatkan/Mendaur ulang barang bekas) memutus perkembangbiakan jentik nyamuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-13",
+      "indikator": "Mengetahui manfaat istirahat tidur cukup bagi pertumbuhan",
+      "soal": "Anak kelas 2 SD membutuhkan waktu tidur malam sekitar 9 hingga 10 jam karena saat tidur ....",
+      "pilihan": {
+        "A": "tubuh memperbaiki sel yang lelah dan hormon pertumbuhan bekerja optimal",
+        "B": "rambut menjadi berhenti tumbuh",
+        "C": "semua makanan di perut langsung hilang",
+        "D": "otak melupakan semua pelajaran sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Tidur nyenyak penting untuk pertumbuhan tinggi badan, pemulihan tenaga, dan daya ingat belajar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-14",
+      "indikator": "Mengidentifikasi sikap etika saat batuk dan bersin",
+      "soal": "Apabila tiba-tiba merasa ingin bersin atau batuk ketika berada di ruang kelas bersama teman, adab hidup sehat yang benar adalah ....",
+      "pilihan": {
+        "A": "mengarahkan bersin tepat ke wajah teman sebangku",
+        "B": "menutup mulut dan hidung memakai tisu atau lipatan siku bagian dalam lalu mencuci tangan",
+        "C": "berlari keluar kelas sambil berteriak",
+        "D": "menghirup udara dengan keras tanpa menutup hidung"
+      },
+      "kunci": "B",
+      "pembahasan": "Menutup dengan tisu atau lipatan siku (bukan telapak tangan terbuka) mencegah percikan kuman menyebar ke teman dan benda sekitar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-15",
+      "indikator": "Memahami bahaya terlalu banyak jajan makanan manis/asin",
+      "soal": "Sering mengonsumsi makanan cepat saji terlalu asin atau jajanan bergula sangat tinggi setiap hari dapat mengakibatkan ....",
+      "pilihan": {
+        "A": "gigi menjadi makin kuat dan putih",
+        "B": "tubuh sangat bugar tanpa olahraga",
+        "C": "risiko kerusakan gigi berlubang serta berat badan berlebih yang tidak sehat",
+        "D": "mata langsung melihat lebih tajam"
+      },
+      "kunci": "C",
+      "pembahasan": "Gula berlebih merusak email gigi dan memicu kegemukan (obesitas) bila tidak diimbangi gerak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-16",
+      "indikator": "Menjaga kebersihan makanan sebelum dimasak atau dimakan",
+      "soal": "Buah apel atau jambu yang baru dibeli dari pasar sebaiknya sebelum dimakan langsung harus ....",
+      "pilihan": {
+        "A": "dilap ke seragam sekolah",
+        "B": "direndam dengan sabun cuci piring pekat",
+        "C": "disimpan di dalam tas sepatu",
+        "D": "dicuci terlebih dahulu di bawah air bersih yang mengalir"
+      },
+      "kunci": "D",
+      "pembahasan": "Mencuci buah dengan air bersih mengalir menghilangkan debu dan sisa pestisida yang menempel di kulit buah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-8-1-pg-17",
+      "indikator": "Menganalisis kebiasaan jajan yang memicu sakit perut",
+      "soal": "Siti sering mengalami sakit perut dan diare setelah jam istirahat sekolah. Setelah diperhatikan, Siti suka membeli es sirop warna mencolok di pinggir jalan tanpa mencuci tangan dahulu. Perubahan kebiasaan sehat untuk Siti adalah ....",
+      "pilihan": {
+        "A": "membawa bekal air putih dan kue buatan rumah, serta selalu cuci tangan pakai sabun sebelum makan",
+        "B": "minum es sirop dua gelas sekaligus setiap istirahat",
+        "C": "hanya mencuci ujung jari telunjuk dengan air selokan",
+        "D": "tidak makan apa-apa dari pagi sampai malam hari"
+      },
+      "kunci": "A",
+      "pembahasan": "Membawa bekal bersih dari rumah dan membiasakan CTPS memutus penyebab infeksi kuman pencernaan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-8-1-pg-18",
+      "indikator": "Menyusun rencana perbaikan pola makan harian anak",
+      "soal": "Edo suka sekali makan nasi dan ayam goreng, tetapi selalu menyisihkan sayur bayam dan menolak makan buah. Kekurangan zat gizi apakah yang bisa dialami Edo?",
+      "pilihan": {
+        "A": "Kekurangan karbohidrat dan tenaga",
+        "B": "Kekurangan vitamin, mineral, dan serat sehingga pencernaan kurang lancar dan daya tahan mudah turun",
+        "C": "Kelebihan sayur hijau dan buah",
+        "D": "Kekurangan protein hewani"
+      },
+      "kunci": "B",
+      "pembahasan": "Sayur dan buah adalah pemasok utama vitamin, mineral, dan serat agar BAB lancar dan tubuh tidak mudah terserang flu.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-8-1-pg-19",
+      "indikator": "Mengidentifikasi kebiasaan salah saat mencuci tangan",
+      "soal": "Rafi mencuci tangan dengan cara hanya mencelupkan ujung jarinya ke dalam semangkuk kecil air yang dipakai bergantian oleh lima temannya tanpa sabun. Mengapa cara itu belum sehat?",
+      "pilihan": {
+        "A": "Karena kuman tetap menempel di tangan tanpa sabun dan air wadah bersama justru menularkan kuman antarteman",
+        "B": "Karena air di mangkuk terlalu dingin",
+        "C": "Karena lima anak terlalu sedikit",
+        "D": "Karena mencuci tangan harus memakai pasir kering"
+      },
+      "kunci": "A",
+      "pembahasan": "CTPS yang benar wajib menggunakan sabun dan air bersih yang mengalir, bukan air diam wadah bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-8-1-pg-20",
+      "indikator": "Menilai kebersihan lingkungan kelas secara menyeluruh",
+      "soal": "Manakah kondisi ruang kelas berikut yang paling mencerminkan penerapan Pola Perilaku Hidup Sehat?",
+      "pilihan": {
+        "A": "Jendela tertutup rapat pengap, tempat sampah penuh meluap, banyak debu di papan tulis",
+        "B": "Lantai bersih, meja rapi, tetapi murid-murid menyembunyikan sampah makanan di laci meja",
+        "C": "Jendela terbuka untuk sirkulasi udara segar, sinar matahari masuk, meja bersih, dan sampah dibuang terpilah setiap hari",
+        "D": "Halaman depan bersih namun toilet kelas berbau dan air menggenang di lantai"
+      },
+      "kunci": "C",
+      "pembahasan": "Kelas sehat memiliki sirkulasi udara dan cahaya matahari cukup, lantai/laci bersih, dan pengelolaan sampah baik.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-8-1-ur-1",
+      "indikator": "Menulis kembali arti makanan bergizi seimbang",
+      "soal": "Tuliskan kembali tiga kelompok zat gizi utama dalam makanan bergizi seimbang beserta fungsi masing-masing!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Karbohidrat sebagai sumber tenaga, 2) Protein sebagai zat pembangun pertumbuhan tubuh, 3) Vitamin dan mineral sebagai zat pengatur pelindung dari penyakit.",
+      "pedoman": "Tiga zat gizi beserta fungsi benar = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-2",
+      "indikator": "Memberi contoh bahan makanan tiap kelompok gizi",
+      "soal": "Tuliskan masing-masing dua contoh makanan untuk: (a) sumber karbohidrat, (b) sumber protein, (c) sumber vitamin dan serat!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "(a) Karbohidrat: nasi dan roti/jagung. (b) Protein: ikan dan telur/tempe. (c) Vitamin & serat: sayur bayam/wortel dan buah pisang/jeruk.",
+      "pedoman": "Lengkap 3 kelompok @2 contoh = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-3",
+      "indikator": "Menulis kembali 4 waktu wajib cuci tangan pakai sabun",
+      "soal": "Tuliskan kembali empat waktu penting di mana anak wajib melakukan cuci tangan pakai sabun dan air mengalir!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Sebelum dan sesudah makan, 2) Sesudah buang air dari toilet, 3) Setelah bermain tanah atau memegang hewan, 4) Setelah batuk/bersin atau menyentuh sampah.",
+      "pedoman": "Empat waktu tepat = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-4",
+      "indikator": "Menyebutkan 3 ciri jajanan sehat vs tidak sehat",
+      "soal": "Tuliskan kembali tiga ciri jajanan yang sehat dan aman dikonsumsi anak sekolah!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Tertutup rapi dan bersih bebas dari lalat dan debu, 2) Warna dan rasa alami tidak menyala berlebihan, 3) Belum melewati tanggal kedaluwarsa.",
+      "pedoman": "Tiga ciri jajanan sehat benar = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-5",
+      "indikator": "Menjelaskan mengapa tidak boleh membeli jajanan terbuka",
+      "soal": "Mengapa jajanan yang terbuka tanpa penutup dan dihinggapi lalat tidak baik kita beli?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena debu jalanan dan lalat dapat membawa kuman penyakit ke makanan sehingga menyebabkan sakit perut dan diare.",
+      "pedoman": "Kuman/debu/lalat + sakit perut/diare = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-6",
+      "indikator": "Menjelaskan cara benar menutup mulut saat batuk/bersin",
+      "soal": "Bagaimana tata cara etika kesehatan yang benar apabila kamu tiba-tiba bersin atau batuk di dalam kelas?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menutup hidung dan mulut menggunakan tisu atau bagian dalam lipatan siku, lalu mencuci tangan pakai sabun agar kuman tidak menular ke teman.",
+      "pedoman": "Tisu atau lipatan siku + cuci tangan = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-7",
+      "indikator": "Menjelaskan gerakan 3M menjaga kebersihan rumah",
+      "soal": "Tuliskan kembali arti dari 3M untuk mencegah penyakit demam berdarah dari nyamuk di rumah!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menguras bak/tempat penampungan air secara rutin, Menutup rapat wadah penampungan air, dan Mendaur ulang/mengubur barang bekas penampung air hujan.",
+      "pedoman": "Menguras (3), Menutup (3), Mendaur ulang/Mengubur (4)."
+    },
+    {
+      "id": "pjok-8-1-ur-8",
+      "indikator": "Menjelaskan pentingnya sarapan pagi sebelum sekolah",
+      "soal": "Apa akibat yang bisa dirasakan siswa jika berangkat sekolah tanpa sarapan pagi terlebih dahulu?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tubuh terasa lemas, perut sakit atau keroncongan, sulit berkonsentrasi mendengar pelajaran, dan cepat lelah.",
+      "pedoman": "Lemas/sulit fokus belajar = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-9",
+      "indikator": "Menjelaskan pentingnya tidur malam cukup bagi kelas 2",
+      "soal": "Mengapa siswa kelas 2 tidak boleh begadang dan harus tidur cukup 9–10 jam di malam hari?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena saat tidur tubuh beristirahat memulihkan tenaga, membantu pertumbuhan badan, serta menjaga fokus dan semangat bangun pagi.",
+      "pedoman": "Pemulihan/pertumbuhan + fokus pagi = skor 10."
+    },
+    {
+      "id": "pjok-8-1-ur-10",
+      "indikator": "Menyusun satu menu makan sehat sederhana untuk bekal",
+      "soal": "Susunlah satu contoh menu bekal sekolah sehat bergizi seimbang lengkap dengan minumannya!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: Nasi hangat, telur dadar atau ikan suwir, tumis wortel/buncis, buah jeruk manis, dan sebotol air putih matang.",
+      "pedoman": "Ada karbohidrat + protein + sayur/buah + air putih = skor 10."
+    }
+  ]
+}

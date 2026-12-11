@@ -1,0 +1,516 @@
+{
+  "id": "bjawa-6-1",
+  "mapelId": "bjawa",
+  "mapel": "Bahasa Jawa (Muatan Lokal Jatim)",
+  "babNo": 6,
+  "babJudul": "Banyu, Bumi, lan Srengenge",
+  "subBabNo": 1,
+  "subBabJudul": "Kegunaan Benda Alam lan Unggah-Ungguh Nyuwun Ngapura",
+  "verifikasi": true,
+  "cp": [
+    "CP Muatan Lokal Bahasa Jawa Fase A (Pergub Jatim No. 19 Tahun 2014)"
+  ],
+  "atp": [
+    "Menjelaskan manfaat benda-benda alam ciptaan Tuhan: banyu (air), bumi (tanah), lan srengenge (matahari).",
+    "Menyebutkan arah terbit dan terbenamnya srengenge (mlethek ing wetan, angslup ing kulon).",
+    "Mempraktikkan unggah-ungguh nyuwun pangapunten (meminta maaf) lan atur panuwun (terima kasih) ing Basa Jawa."
+  ],
+  "modulPorong": "Disusun sesuai Tantri Basa Jawa Timur Kelas 2 Wulangan 6, ATP Sidoarjo, lan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 2 SD/MI",
+      "penulis": "Tim Dinas Pendidikan Provinsi Jawa Timur",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 6 (Hal. 101–122)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Banyu (Toya)",
+      "arti": "Air; zat cair penting kanggo ngombe, adus, umbah-umbah, lan nyirami tanduran.",
+      "contohKalimat": "Banyu ing kali kudu dijaga supaya bening lan ora kena limbah."
+    },
+    {
+      "istilah": "Bumi / Lemah (Siti)",
+      "arti": "Tanah/bumi panggonan uripe manungsa, kewan, lan tanduran.",
+      "contohKalimat": "Sawah ing Sidoarjo nduweni lemah sing subur kanggo nandur pari."
+    },
+    {
+      "istilah": "Srengenge (Surya)",
+      "arti": "Matahari; mlethek (terbit) ing sisih wetan lan angslup (terbenam) ing sisih kulon.",
+      "contohKalimat": "Esuk-esuk srengenge mlethek ing wetan menehi cahya anget."
+    },
+    {
+      "istilah": "Nyuwun Pangapunten",
+      "arti": "Meminta maaf nganggo Basa Krama sing sopan nalika nindakake kaluputan.",
+      "contohKalimat": "Budi matur \"Kula nyuwun pangapunten, Bu\" amarga ora sengaja nyenggol pot kembang."
+    },
+    {
+      "istilah": "Matur Nuwun",
+      "arti": "Ucapan terima kasih marang wong liya sawise ditulungi utawa diwenehi.",
+      "contohKalimat": "Rani ngucap \"Matur nuwun sanget\" sawise diparingi buku gambar anyar."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa sing bakal kedadeyan marang tanduran lan kewan yen ing bumi ora ana banyu lan srengenge?",
+    "Sisih endi arah srengenge mlethek ing wayah esuk lan angslup ing wayah sore?"
+  ],
+  "pengertian": "Banyu (air), bumi (tanah), lan srengenge (matahari) minangka ciptaan Gusti Allah sing gedhe banget paedahe kanggo panguripan. Kita wajib njaga kelestariane kanthi hemat banyu lan ora ngrusak bumi, sarta biasakake nyuwun pangapunten kanthi sopan yen luput.",
+  "contohNyata": [
+    "Ing wayah esuk, srengenge mlethek saka sisih wetan lan sorote anget mbantu ibu mepe krupuk urang lan klambi.",
+    "Banyu kali Porong lan sumur digunakake warga kanggo nyirami sawah lan kaperluan saben dina.",
+    "Tanduran pari lan jagung tuwuh subur ing bumi kanthi bantuan banyu lan cahya srengenge.",
+    "Nalika telat mlebu kelas, Rini matur sopan: \"Nyuwun pangapunten, Bu Guru, kula telat amarga jawah deres.\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Paedahe (Manfaat) Banyu, Bumi, lan Srengenge"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: Benda Alam lan Paedahe ing Wulangan 6",
+      "header": [
+        "Benda Alam (Krama)",
+        "Arah / Ciri",
+        "Paedah (Kegunaan) kanggo Urip"
+      ],
+      "rows": [
+        [
+          "Banyu (Toya)",
+          "Bening, mili saka dhuwur menyang ngisor",
+          "Kanggo ngombe (ngunjuk), adus, umbah-umbah, nyirami tanduran lan sawah"
+        ],
+        [
+          "Bumi / Lemah (Siti)",
+          "Panggonan ngadeg kabeh makhluk",
+          "Panggonan omah, nandur pari-sayuran, sumber bahan pangan lan banyu lemah"
+        ],
+        [
+          "Srengenge (Surya)",
+          "Mlethek ing wetan (esuk), angslup ing kulon (sore)",
+          "Madhangi bumi, ngasilake panas kanggo mepe klambi/gabah, lan mbantu tanduran masak panganan"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Tata Krama Nyuwun Pangapunten lan Matur Nuwun"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tembung Sopan Nyuwun Ngapura (Krama & Ngoko)",
+      "isi": "Marang kanca sakpantaran: \"Sepurane ya, aku ora sengaja.\" Marang Bapak, Ibu, utawa Guru: \"Kula nyuwun pangapunten, Bu/Pak, kula boten sengaja...\" Yen diwenehi utawa ditulungi: \"Matur nuwun sanget.\" Yen kanca njaluk ngapura, kudu gelem ngapura kanthi ikhlas!"
+    }
+  ],
+  "hafalkan": [
+    "Banyu (krama: toya) gunane kanggo ngombe, adus, masak, umbah-umbah, lan nyirami tanduran.",
+    "Bumi (lemah/siti) minangka panggonan urip manungsa, kewan, omah, lan nandur tetuwuhan.",
+    "Srengenge (matahari) mlethek (terbit) ing sisih WETAN lan angslup (terbenam) ing sisih KULON.",
+    "Paedah srengenge: madhangi bumi ing wayah awan, mepe klambi/gabah/iwak asin, lan mbantu tanduran tuwuh.",
+    "Ukara nyuwun ngapura sing sopan marang wong tuwa/guru: \"Kula nyuwun pangapunten...\" lan balesan ditulungi: \"Matur nuwun\"."
+  ],
+  "tahukahKamu": "Ing Basa Jawa, papat arah mata angin utama yaiku: Lor (Utara), Kidul (Selatan), Wetan (Timur), lan Kulon (Barat)! Srengenge mlethek ing Wetan lan angslup ing Kulon.",
+  "rangkuman": [
+    "Banyu, bumi, lan srengenge kudu disyukuri kanthi cara ngirit banyu lan ora ngotori lemah sarta kali.",
+    "Ngerti arah wetan lan kulon gampang ditemokake kanthi ndeleng mlethek lan angslupe srengenge.",
+    "Nyuwun pangapunten nalika salah lan ngucap matur nuwun nalika ditulungi nguwatake paseduluran."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bjawa_karang_kitri_1796984352785.jpg",
+      "caption": "Suasana pekarangan karang kitri ing Jawa Timur sing resik, asri, lan akeh tanduran woh-wohan.",
+      "alt": "Ilustrasi pekarangan rumah Jawa asri berisi tanaman karang kitri dan anak menyapu halaman",
+      "prompt": "Clean flat vector illustration on pure white background of an Indonesian Javanese tidy yard with banana, mango trees, medicinal plants, and child sweeping cleanly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bjawa-6-1-pg-1",
+      "indikator": "Mengetahui arti tembung srengenge",
+      "soal": "Ing Basa Indonesia, tembung Basa Jawa \"srengenge\" tegese yaiku ....",
+      "pilihan": {
+        "A": "matahari",
+        "B": "rembulan",
+        "C": "lintang",
+        "D": "mendhung"
+      },
+      "kunci": "A",
+      "pembahasan": "Srengenge (utawa surya) tegese matahari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-2",
+      "indikator": "Menentukan arah srengenge mlethek esuk",
+      "soal": "Ing wayah esuk, srengenge tansah mlethek (terbit) saka arah sisih ....",
+      "pilihan": {
+        "A": "kulon (barat)",
+        "B": "wetan (timur)",
+        "C": "lor (utara)",
+        "D": "kidul (selatan)"
+      },
+      "kunci": "B",
+      "pembahasan": "Srengenge mlethek ing sisih wetan (timur) nalika esuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-3",
+      "indikator": "Menentukan arah srengenge angslup sore",
+      "soal": "Menjelang magrib ing wayah sore, srengenge angslup (terbenam) ing arah sisih ....",
+      "pilihan": {
+        "A": "wetan (timur)",
+        "B": "kidul (selatan)",
+        "C": "kulon (barat)",
+        "D": "lor (utara)"
+      },
+      "kunci": "C",
+      "pembahasan": "Angslup tegese terbenam, kedadeyan ing sisih kulon (barat) nalika sore.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-4",
+      "indikator": "Mengetahui basa kramane banyu",
+      "soal": "Basa Krama alus kanggo tembung \"banyu\" yaiku ....",
+      "pilihan": {
+        "A": "siti",
+        "B": "watu",
+        "C": "geni",
+        "D": "toya"
+      },
+      "kunci": "D",
+      "pembahasan": "Banyu ing basa krama yaiku toya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-5",
+      "indikator": "Mengetahui kegunaan utama banyu kanggo manungsa",
+      "soal": "Banyu resik ing omah banget dibutuhake saben dina kanggo ....",
+      "pilihan": {
+        "A": "ngombe, adus, masak, lan umbah-umbah",
+        "B": "ngobong kayu garing",
+        "C": "nyoret tembok kelas",
+        "D": "ngrusak buku tulis"
+      },
+      "kunci": "A",
+      "pembahasan": "Banyu dibutuhake manungsa kanggo ngombe, reresik awak, masak, lan nyiram tanduran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-6",
+      "indikator": "Menyebutkan guna srengenge kanggo ibu ing omah",
+      "soal": "Panas cahya srengenge ing wayah awan banget mbantu ibu ing omah kanggo ....",
+      "pilihan": {
+        "A": "ngademake es krim",
+        "B": "mepe klambi teles lan krupuk supaya cepet garing",
+        "C": "nguripake lampu listrik",
+        "D": "ngethok godhong gedhang"
+      },
+      "kunci": "B",
+      "pembahasan": "Panas srengenge nggaringake sandhangan sing mentas diumbah sarta bahan panganan kaya krupuk lan gabah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-7",
+      "indikator": "Menentukan tembung krama nyuwun ngapura",
+      "soal": "Nalika ora sengaja nggulingake wedange Ibu, becike matur kanthi sopan nganggo ukara ....",
+      "pilihan": {
+        "A": "Salahmu dhewe nyeleh gelas ing kene!",
+        "B": "Matur nuwun sanget, Bu.",
+        "C": "Kula nyuwun pangapunten, Bu, boten sengaja nggulingake gelas.",
+        "D": "Aku lunga saiki ya, Bu."
+      },
+      "kunci": "C",
+      "pembahasan": "\"Kula nyuwun pangapunten\" iku tata krama nyuwun ngapura marang wong tuwa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-8",
+      "indikator": "Mengetahui balesan yen ditulungi kanca",
+      "soal": "Sawise ditulungi kanca njupukake potelot sing tiba ing ngisor bangku, kita kudu ngucap ....",
+      "pilihan": {
+        "A": "Sepurane",
+        "B": "Ayo mulih",
+        "C": "Nyuwun pamit",
+        "D": "Matur nuwun"
+      },
+      "kunci": "D",
+      "pembahasan": "Matur nuwun diucapake minangka rasa syukur lan sopan sawise ditulungi wong liya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-6-1-pg-9",
+      "indikator": "Menentukan papat arah mata angin ing Basa Jawa",
+      "soal": "Papat arah mata angin utama ing Basa Jawa kanthi urut (Utara - Selatan - Timur - Barat) yaiku ....",
+      "pilihan": {
+        "A": "Lor - Kidul - Wetan - Kulon",
+        "B": "Wetan - Kulon - Mlethek - Angslup",
+        "C": "Nduwur - Ngisor - Kiwa - Tengen",
+        "D": "Esuk - Awan - Sore - Bengi"
+      },
+      "kunci": "A",
+      "pembahasan": "Lor = Utara, Kidul = Selatan, Wetan = Timur, Kulon = Barat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-10",
+      "indikator": "Menyebutkan peran bumi kanggo tanduran",
+      "soal": "Tanduran pari, jagung, lan wit pelem bisa ngadeg jejeg lan nyerep sari panganan sarta banyu saka ....",
+      "pilihan": {
+        "A": "mega putih ing langit",
+        "B": "lemah ing bumi",
+        "C": "kaca jendela",
+        "D": "gendheng omah"
+      },
+      "kunci": "B",
+      "pembahasan": "Oyot (akar) tanduran nyerep banyu lan unsur hara saka njerone lemah bumi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-11",
+      "indikator": "Mengidentifikasi cara ngirit banyu ing omah",
+      "soal": "Supaya cadhangan banyu sumur ora garing nalika mangsa ketiga (kemarau), tumindak bocah sing becik yaiku ....",
+      "pilihan": {
+        "A": "mbukak kran banyu terus nganti mbludak",
+        "B": "dolanan nyemprot banyu resik ing dalan aspal",
+        "C": "nutup kran kanthi rapet sabubare adus lan wijik",
+        "D": "ora gelem wijik lan adus seminggu"
+      },
+      "kunci": "C",
+      "pembahasan": "Ngirit banyu kanthi nutup kran sabubare dienggo njaga persediaan banyu resik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-12",
+      "indikator": "Mengartekake tembung mlethek lan angslup",
+      "soal": "Tembung \"mlethek\" lan \"angslup\" ing wulangan bab srengenge nduweni teges ....",
+      "pilihan": {
+        "A": "panas lan adhem",
+        "B": "padhang lan udan",
+        "C": "gedhe lan cilik",
+        "D": "terbit (muncul) lan terbenam (tenggelam)"
+      },
+      "kunci": "D",
+      "pembahasan": "Srengenge mlethek = matahari terbit; srengenge angslup = matahari terbenam.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-13",
+      "indikator": "Mengetahui basa krama kanggo tembung mangan sarta nyuwun banyu",
+      "soal": "\"Pak, kula nyuwun toya pethak kangge ngunjuk.\" Tegese \"toya pethak\" ing ukara kasebut yaiku ....",
+      "pilihan": {
+        "A": "banyu putih (air putih)",
+        "B": "kopi ireng",
+        "C": "sega goreng",
+        "D": "teh legi"
+      },
+      "kunci": "A",
+      "pembahasan": "Toya = banyu (air), pethak = putih.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-14",
+      "indikator": "Menjelaskan sebab panas ing wayah awan lan peteng ing wengi",
+      "soal": "Ing wayah bengi bumi dadi peteng lan hawane luwih adhem amarga ....",
+      "pilihan": {
+        "A": "banyu kali mandheg mili",
+        "B": "srengenge wis angslup ing kulon lan ora nyinari sisih bumi kene",
+        "C": "kabeh tanduran padha layu",
+        "D": "lemah bumi owah dadi es"
+      },
+      "kunci": "B",
+      "pembahasan": "Nalika srengenge angslup ing sisih kulon, wayah wengi teka dadi peteng lan sejuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-15",
+      "indikator": "Menentukan sikap ngapura kanca sing salah",
+      "soal": "Kancamu ora sengaja ngidak sepatumu nganti reged banjur langsung matur \"Sepurane ya, aku ora sengaja.\" Sikapmu sing becik yaiku ....",
+      "pilihan": {
+        "A": "nesu banget lan males ngidak sepatune",
+        "B": "ora gelem nyapa nganti seminggu",
+        "C": "ngapura kanthi ikhlas lan ngandhani kanthi alus supaya luwih ngati-ati",
+        "D": "nangis bengok-bengok ing tengah lapangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Ngampuni kanca sing wis gelem ngakoni salah lan nyuwun ngapura njaga kerukunan kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-16",
+      "indikator": "Mengetahui akibat penebangan wit lan polusi lemah",
+      "soal": "Nandur wit-witan ijo ing lemah pekarangan penting kanggo njaga bumi amarga oyot wit bisa ....",
+      "pilihan": {
+        "A": "nggawe omah cepet ambruk",
+        "B": "nyepetake banjir bandhang",
+        "C": "ngilangake srengenge esuk",
+        "D": "nyerep lan nyimpen banyu udan ing njero lemah supaya ora longsor lan ora banjir"
+      },
+      "kunci": "D",
+      "pembahasan": "Wit-witan nyerep banyu udan lan nguwatake struktur lemah bumi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-6-1-pg-17",
+      "indikator": "Memadukan arah mata angin karo wayah sholat/esuk",
+      "soal": "Yen Raka ngadeg ing latar sekolah madhep ngulon (kulon) ing wayah jam 07.00 esuk, mangka cahya srengenge esuk bakal nyinari awake Raka saka sisih ....",
+      "pilihan": {
+        "A": "mburine (sisih wetan)",
+        "B": "ngarepe langsung",
+        "C": "tangan kiwane (sisih kidul)",
+        "D": "tangan tengene (sisih lor)"
+      },
+      "kunci": "A",
+      "pembahasan": "Yen awake dhewe madhep kulon, mangka sisih wetan (panggonan srengenge mlethek esuk) ana ing mburi awak.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-6-1-pg-18",
+      "indikator": "Nganalisis ketergantungan makhluk urip marang 3 benda alam",
+      "soal": "Petani tambak lan petani pari ing Sidoarjo banget gumantung marang banyu, bumi, lan srengenge. Apa akibat paling nyata yen mangsa ketiga dawa banget tanpa udan?",
+      "pilihan": {
+        "A": "Iwak lan pari langsung tuwuh luwih cepet tanpa banyu",
+        "B": "Lemah sawah garing nela, banyu irigasi suda, lan tanduran pari bisa alum yen ora dibantu irigasi",
+        "C": "Srengenge pindah mlethek saka sisih kidul",
+        "D": "Banyu laut malih dadi tawar kabeh"
+      },
+      "kunci": "B",
+      "pembahasan": "Tanduran butuh banyu saliyane lemah subur lan srengenge; kurang banyu ing ketiga nyebabake kekeringan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-6-1-pg-19",
+      "indikator": "Menerapkan unggah-ungguh nyuwun pangapunten ing pacelathon lengkap",
+      "soal": "Lengkapi pacelathon sopan iki: Siti: \"Bu Guru, ... buku tugas kula ketinggalan ing griya.\" Bu Guru: \"Iya Siti, aja dibaleni maneh, sesuk kudu digawa.\" Ukara sing bener kanggo ngisi titik-titik yaiku ....",
+      "pilihan": {
+        "A": "kula matur nuwun sanget",
+        "B": "kowe aja nesu ya",
+        "C": "kula nyuwun pangapunten sanget",
+        "D": "sampeyan salah menehi jadwal"
+      },
+      "kunci": "C",
+      "pembahasan": "Siti ngakoni kesalahan lali nggawa buku tugas, mangka kudu matur \"kula nyuwun pangapunten sanget\".",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-6-1-pg-20",
+      "indikator": "Membedakan sumber banyu resik lan banyu kotor",
+      "soal": "Ing desa ana banyu sumur jernih, banyu udan, lan banyu kalen sing kebak limbah plastik. Yen arep dienggo adus lan masak kulawarga, sing bener yaiku ....",
+      "pilihan": {
+        "A": "langsung njupuk banyu kalen sing reged tanpa diolah",
+        "B": "ora perlu nganggo banyu ngombe saben dina",
+        "C": "mbuwang kabeh sampah ing sumur warga",
+        "D": "nggunakake banyu resik sumur utawa PDAM sing wis dimasak kanggo ngombe lan njaga kali tetep resik"
+      },
+      "kunci": "D",
+      "pembahasan": "Kesehatan kulawarga njaluk banyu resik ora tercemar sarta njaga kalen aja nganti kena limbah.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-6-1-ur-1",
+      "indikator": "Nyebutake paedah banyu kanggo manungsa lan tanduran",
+      "soal": "Tulisen maneh patang kegunaan (paedah) banyu kanggo panguripan saben dina!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Kanggo ngombe, 2) Kanggo adus lan reresik awak, 3) Kanggo masak lan umbah-umbah, 4) Kanggo nyirami tanduran lan sawah.",
+      "pedoman": "Patang kegunaan banyu bener = skor 10."
+    },
+    {
+      "id": "bjawa-6-1-ur-2",
+      "indikator": "Nyebutake arah mlethek lan angslupe srengenge",
+      "soal": "Tulisen maneh ing sisih endi srengenge mlethek lan ing sisih endi srengenge angslup, sarta rong paedahe srengenge!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Srengenge mlethek ing sisih wetan lan angslup ing sisih kulon. Paedahe: madhangi bumi ing wayah awan lan nggaringake klambi utawa gabah.",
+      "pedoman": "Wetan-kulon (5) + 2 paedah (5)."
+    },
+    {
+      "id": "bjawa-6-1-ur-3",
+      "indikator": "Nyebutake papat arah mata angin ing Basa Jawa",
+      "soal": "Tulisen papat arah mata angin utama ing Basa Jawa beserta tegese ing Basa Indonesia!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Lor = Utara, Kidul = Selatan, Wetan = Timur, Kulon = Barat.",
+      "pedoman": "Saben arah bener = 2,5 poin (total 10)."
+    },
+    {
+      "id": "bjawa-6-1-ur-4",
+      "indikator": "Njelasake paedah bumi/lemah",
+      "soal": "Tulisen maneh rong paedahe bumi utawa lemah kanggo manungsa lan tanduran!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Panggonan ngadegake omah lan mlaku manungsa/kewan, 2) Panggonan tuwuh tanduran pangan (pari, sayuran, woh-wohan) lan nyimpen banyu.",
+      "pedoman": "Rong kegunaan bumi sing trep = skor 10."
+    },
+    {
+      "id": "bjawa-6-1-ur-5",
+      "indikator": "Nulis ukara nyuwun pangapunten nganggo Basa Krama",
+      "soal": "Tulisen maneh ukara nyuwun pangapunten nganggo Basa Krama sing sopan marang Bapak utawa Ibu Guru!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "\"Pak/Bu, kula nyuwun pangapunten amargi boten sengaja nindakake kaluputan.\"",
+      "pedoman": "Memuat kula nyuwun pangapunten sopan = skor 10."
+    },
+    {
+      "id": "bjawa-6-1-ur-6",
+      "indikator": "Nyebutake basa krama toya, siti, lan surya",
+      "soal": "Tulisen basa kramane utawa jeneng aluse tembung: (a) banyu, (b) lemah, (c) srengenge!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) toya, (b) siti, (c) surya.",
+      "pedoman": "Toya (4), siti (3), surya (3)."
+    },
+    {
+      "id": "bjawa-6-1-ur-7",
+      "indikator": "Nyebutake rong cara ngirit banyu",
+      "soal": "Kepriye carane ngirit banyu resik nalika ana ing omah lan sekolah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Nutup kran kanthi rapet sawise wijik utawa adus, lan nganggo banyu sakcukupe ora kanggo dolanan.",
+      "pedoman": "Tutup kran + nganggo sakcukupe = skor 10."
+    },
+    {
+      "id": "bjawa-6-1-ur-8",
+      "indikator": "Njelasake sikap yen kanca njaluk ngapura",
+      "soal": "Kepriye sikapmu yen ana kanca sing ora sengaja nabrak kowe banjur dheweke langsung njaluk ngapura?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Ngapura kanthi ikhlas lan alus sarta ora nesu utawa mbales nabrak.",
+      "pedoman": "Ikhlas ngapura lan ora males = skor 10."
+    },
+    {
+      "id": "bjawa-6-1-ur-9",
+      "indikator": "Njelasake cara njaga bumi aja nganti banjir",
+      "soal": "Sebutna rong cara njaga bumi supaya ora gampang kebanjiran nalika udan deres!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Ora mbuwang sampah ing kali/selokan lan gelem nandur wit-witan ing pekarangan.",
+      "pedoman": "Ora mbuwang sampah ing kali + nandur wit = skor 10."
+    },
+    {
+      "id": "bjawa-6-1-ur-10",
+      "indikator": "Nulis ucapan matur nuwun sawise ditulungi",
+      "soal": "Tulisen siji ukara matur nuwun sing sopan marang Ibu amarga wis disiyapake sarapan esuk!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "\"Matur nuwun sanget, Bu, sampun nyiyapake sarapan ingkang eco kangge kula.\"",
+      "pedoman": "Ukara matur nuwun sopan = skor 10."
+    }
+  ]
+}

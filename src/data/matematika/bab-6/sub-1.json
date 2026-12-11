@@ -1,0 +1,525 @@
+{
+  "id": "matematika-6-1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 6,
+  "babJudul": "Pengukuran (Berat dan Waktu)",
+  "subBabNo": 1,
+  "subBabJudul": "Berat Benda dan Membaca Jam",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Pengukuran Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Membandingkan berat benda dengan istilah lebih berat, lebih ringan, dan sama berat.",
+    "Mengukur berat benda memakai satuan tidak baku (misalnya kelereng, balok, atau koin).",
+    "Membaca dan menunjukkan tanda waktu jam tepat (pukul 07.00) dan setengah jam (pukul 07.30) pada jam analog serta digital.",
+    "Menentukan lama waktu (durasi) suatu kegiatan dalam satuan jam."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas II",
+      "penulis": "Dara Retno Wulan & Rasfaniwaty",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2022,
+      "halaman": "Bab 6 (Hal. 171–204)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Timbangan Sederhana",
+      "arti": "Alat ukur untuk membandingkan berat dua benda (lengan timbangan yang turun menandakan benda lebih berat).",
+      "contohKalimat": "Sisi timbangan yang berisi mangga turun ke bawah karena lebih berat daripada apel."
+    },
+    {
+      "istilah": "Satuan Tidak Baku",
+      "arti": "Alat ukur yang belum tetap standar internasional, seperti kelereng, koin logam, atau balok mainan.",
+      "contohKalimat": "Berat 1 kotak pensil sama dengan 12 butir kelereng."
+    },
+    {
+      "istilah": "Jam Analog",
+      "arti": "Jam yang menggunakan jarum pendek (penunjuk jam) dan jarum panjang (penunjuk menit).",
+      "contohKalimat": "Pada jam analog pukul 08.00, jarum pendek di angka 8 dan jarum panjang di angka 12."
+    },
+    {
+      "istilah": "Setengah Jam (30 Menit)",
+      "arti": "Waktu ketika jarum panjang menunjuk tepat ke angka 6 (lewat 30 menit).",
+      "contohKalimat": "Pukul 07.30 dibaca pukul tujuh lebih tiga puluh menit atau setengah delapan."
+    },
+    {
+      "istilah": "Durasi (Lama Kegiatan)",
+      "arti": "Selisih waktu antara jam selesai dikurangi jam mulai suatu kegiatan.",
+      "contohKalimat": "Belajar dari pukul 19.00 sampai pukul 20.00 berlangsung selama 1 jam."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa di timbangan dua lengan, benda yang lebih berat posisinya selalu berada di bawah?",
+    "Ke angka berapakah jarum panjang jam mengarah ketika waktu menunjukkan pukul setengah delapan?"
+  ],
+  "pengertian": "Pengukuran di Bab 6 membahas dua hal: (1) Berat benda menggunakan perbandingan lebih berat, lebih ringan, sama berat, dan satuan tidak baku (kelereng/koin); serta (2) Waktu menggunakan jam analog dan digital untuk membaca jam tepat (.00), setengah jam (.30), pagi/siang/sore/malam, dan lama kegiatan.",
+  "contohNyata": [
+    "Pada timbangan gantungan baju, 1 buku tulis setara dengan 15 kelereng sedangkan 1 penghapus setara 3 kelereng, jadi buku lebih berat.",
+    "Rafi berangkat ke SDN di Porong pukul 06.30 (jarum panjang di angka 6, jarum pendek antara 6 dan 7).",
+    "Bel pulang sekolah berbunyi pukul 11.00 (jarum pendek di angka 11, jarum panjang di angka 12).",
+    "Jika ayah memanen ikan bandeng mulai pukul 07.00 hingga pukul 10.00, lamanya kegiatan adalah 10 - 7 = 3 jam."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Membandingkan Berat Benda dan Satuan Tidak Baku"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Saat menimbang dengan timbangan jungkat-jungkit atau timbangan dua lengan: sisi yang TURUN ke bawah berisi benda yang LEBIH BERAT, sedangkan sisi yang NAIK ke atas berisi benda yang LEBIH RINGAN. Jika kedua sisi sejajar lurus, artinya kedua benda SAMA BERAT. Ingat: benda besar tidak selalu lebih berat (misalnya kantong kapas besar lebih ringan daripada batu kecil)."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Membaca Jarum Jam Analog (Jam Tepat dan Setengah Jam)"
+    },
+    {
+      "tipe": "visualMatematika",
+      "visualJenis": "jam",
+      "judul": "Contoh Posisi Jarum Jam Pukul 07.00, Pukul 09.00, dan Pukul 07.30"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Aturan Emas Membaca Jam Analog & Waktu 24 Jam",
+      "header": [
+        "Jenis Waktu",
+        "Jarum Pendek (Jam)",
+        "Jarum Panjang (Menit)",
+        "Contoh Penulisan"
+      ],
+      "rows": [
+        [
+          "Jam Tepat (.00)",
+          "Tepat menunjuk angka jam",
+          "Tepat di angka 12",
+          "Pukul 07.00 (tujuh tepat)"
+        ],
+        [
+          "Setengah Jam (.30)",
+          "Di tengah antara dua angka jam",
+          "Tepat di angka 6",
+          "Pukul 07.30 (setengah delapan)"
+        ],
+        [
+          "Menghitung Lama Waktu",
+          "1 jam = 60 menit",
+          "1/2 jam = 30 menit",
+          "Mulai 08.00 -> Selesai 10.00 = 2 jam"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Membedakan Pagi, Siang, Sore, dan Malam"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tips SIBER Membaca Waktu",
+      "isi": "Dalam sehari ada 24 jam (jarum jam berputar penuh 2 kali: 12 jam pagi–siang dan 12 jam siang–malam). Pukul 06.00 pagi untuk sarapan, pukul 12.00 siang saat matahari di atas kepala, pukul 16.00 (4 sore) untuk bermain, dan pukul 21.00 (9 malam) waktunya tidur."
+    }
+  ],
+  "hafalkan": [
+    "Pada timbangan lengan: benda yang turun posisinya lebih berat; yang naik lebih ringan; yang sejajar sama berat.",
+    "Satuan ukur berat tidak baku contohnya butir kelereng, koin logam, balok kayu, dan sendok.",
+    "Jarum pendek menunjukkan JAM; jarum panjang menunjukkan MENIT (1 jam = 60 menit).",
+    "Jam tepat: jarum panjang selalu di angka 12; Setengah jam: jarum panjang selalu di angka 6 (lewat 30 menit).",
+    "Lama kegiatan (durasi) dihitung dengan mengurangkan waktu selesai dengan waktu mulai."
+  ],
+  "tahukahKamu": "Pada zaman dahulu sebelum jam mekanik ditemukan, manusia mengukur waktu memakai jam matahari (bayangan tongkat) dan jam pasir!",
+  "rangkuman": [
+    "Berat benda dapat dibandingkan dengan melihat sisi timbangan yang turun atau diukur dengan satuan tidak baku.",
+    "Membaca jam analog selalu memperhatikan jarum pendek (jam) terlebih dahulu baru jarum panjang (menit).",
+    "Mengetahui lama kegiatan melatih anak disiplin mengatur waktu belajar dan istirahat."
+  ],
+  "gambar": [],
+  "alasanTanpaGambar": "Menggunakan diagram vektor SVG presisi agar pecahan, jarum jam analog, balok nilai tempat puluhan-satuan, serta diagram turus dan gambar terbaca 100% akurat.",
+  "pilgan": [
+    {
+      "id": "matematika-6-1-pg-1",
+      "indikator": "Menentukan posisi benda lebih berat pada timbangan",
+      "soal": "Pada timbangan dua lengan, sisi sebelah kiri turun ke bawah sedangkan sisi kanan naik ke atas. Hal itu berarti benda di sebelah kiri ....",
+      "pilihan": {
+        "A": "lebih berat daripada benda di kanan",
+        "B": "lebih ringan daripada benda di kanan",
+        "C": "sama berat dengan benda di kanan",
+        "D": "hilang dari timbangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Benda yang lebih berat selalu menarik sisi timbangan turun ke bawah.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-2",
+      "indikator": "Menentukan fungsi jarum jam",
+      "soal": "Pada jam analog, jarum pendek berfungsi untuk menunjukkan ....",
+      "pilihan": {
+        "A": "detik",
+        "B": "jam",
+        "C": "hari",
+        "D": "tanggal"
+      },
+      "kunci": "B",
+      "pembahasan": "Jarum pendek menunjukkan jam, sedangkan jarum panjang menunjukkan menit.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-3",
+      "indikator": "Membaca jam tepat pukul 08.00",
+      "soal": "Jarum pendek menunjuk angka 8 dan jarum panjang tepat menunjuk angka 12. Jam tersebut menunjukkan pukul ....",
+      "pilihan": {
+        "A": "08.30",
+        "B": "12.08",
+        "C": "08.00",
+        "D": "07.30"
+      },
+      "kunci": "C",
+      "pembahasan": "Jarum pendek di 8 dan jarum panjang di 12 dibaca pukul 08.00.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-4",
+      "indikator": "Menentukan posisi jarum panjang pada setengah jam",
+      "soal": "Jika waktu menunjukkan pukul 06.30 pagi, maka jarum panjang pada jam analog menunjuk tepat ke angka ....",
+      "pilihan": {
+        "A": "12",
+        "B": "3",
+        "C": "9",
+        "D": "6"
+      },
+      "kunci": "D",
+      "pembahasan": "Lewat 30 menit (setengah jam) ditunjukkan jarum panjang tepat di angka 6.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-5",
+      "indikator": "Menyebutkan 1 jam dalam menit",
+      "soal": "Satu jam penuh terdiri atas berapa menit?",
+      "pilihan": {
+        "A": "60 menit",
+        "B": "30 menit",
+        "C": "24 menit",
+        "D": "100 menit"
+      },
+      "kunci": "A",
+      "pembahasan": "1 jam = 60 menit; setengah jam = 30 menit.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-6",
+      "indikator": "Mengidentifikasi satuan ukur berat tidak baku",
+      "soal": "Berikut ini yang merupakan alat ukur berat satuan tidak baku adalah ....",
+      "pilihan": {
+        "A": "meteran pita dan penggaris",
+        "B": "kelereng dan uang koin logam",
+        "C": "jam tangan digital",
+        "D": "termometer suhu badan"
+      },
+      "kunci": "B",
+      "pembahasan": "Kelereng, koin, atau balok mainan digunakan sebagai satuan berat tidak baku di kelas 2.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-7",
+      "indikator": "Menentukan kondisi timbangan sama berat",
+      "soal": "Sebuah buku paket ditaruh di piring timbangan kiri dan 10 kelereng di piring kanan. Posisi kedua lengan timbangan tampak sejajar lurus. Artinya ....",
+      "pilihan": {
+        "A": "buku jauh lebih berat",
+        "B": "kelereng lebih berat",
+        "C": "berat buku sama berat dengan 10 kelereng",
+        "D": "timbangan sedang rusak"
+      },
+      "kunci": "C",
+      "pembahasan": "Posisi seimbang sejajar menandakan berat benda di kedua sisi sama.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-8",
+      "indikator": "Menghitung durasi 1 jam",
+      "soal": "Siti mulai membaca buku dongeng pukul 15.00 dan selesai pukul 16.00. Lama Siti membaca adalah ....",
+      "pilihan": {
+        "A": "30 menit",
+        "B": "2 jam",
+        "C": "3 jam",
+        "D": "1 jam"
+      },
+      "kunci": "D",
+      "pembahasan": "16.00 - 15.00 = 1 jam.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-6-1-pg-9",
+      "indikator": "Membandingkan berat tiga benda dengan satuan kelereng",
+      "soal": "Berat tempat pensil = 14 kelereng. Berat kotak krayon = 20 kelereng. Berat rautan = 4 kelereng. Benda yang paling berat adalah ....",
+      "pilihan": {
+        "A": "kotak krayon",
+        "B": "tempat pensil",
+        "C": "rautan",
+        "D": "semuanya sama berat"
+      },
+      "kunci": "A",
+      "pembahasan": "Nilai terbesar adalah 20 kelereng milik kotak krayon.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-10",
+      "indikator": "Mengurutkan benda dari paling ringan",
+      "soal": "Berat apel = 8 koin, mangga = 15 koin, jambu = 5 koin. Urutan buah dari yang PALING RINGAN ke paling berat adalah ....",
+      "pilihan": {
+        "A": "mangga, apel, jambu",
+        "B": "jambu, apel, mangga",
+        "C": "apel, jambu, mangga",
+        "D": "mangga, jambu, apel"
+      },
+      "kunci": "B",
+      "pembahasan": "5 koin (jambu) < 8 koin (apel) < 15 koin (mangga).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-11",
+      "indikator": "Membaca jam setengah sepuluh",
+      "soal": "Jarum panjang berada di angka 6, dan jarum pendek terletak di antara angka 9 dan 10. Jam tersebut menunjukkan pukul ....",
+      "pilihan": {
+        "A": "06.30",
+        "B": "10.30",
+        "C": "09.30",
+        "D": "09.00"
+      },
+      "kunci": "C",
+      "pembahasan": "Di antara 9 dan 10 artinya sudah lewat pukul 9 dan menuju 10, ditambah jarum panjang di angka 6 = pukul 09.30 (setengah sepuluh).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-12",
+      "indikator": "Menentukan waktu 2 jam setelah jam awal",
+      "soal": "Sekarang pukul 07.00 pagi. Dua jam kemudian adalah pukul ....",
+      "pilihan": {
+        "A": "05.00",
+        "B": "08.00",
+        "C": "10.00",
+        "D": "09.00"
+      },
+      "kunci": "D",
+      "pembahasan": "07.00 + 2 jam = pukul 09.00.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-13",
+      "indikator": "Memahami konsep ukuran vs berat benda",
+      "soal": "Sebuah bantal kapas besar ditaruh di kiri dan sebuah batu kali kecil yang padat di kanan, ternyata sisi batu turun lebih rendah. Kesimpulannya adalah ....",
+      "pilihan": {
+        "A": "benda yang ukurannya lebih kecil dapat lebih berat daripada benda besar yang ringan isinya",
+        "B": "semua benda besar pasti lebih berat",
+        "C": "bantal kapas lebih berat dari batu",
+        "D": "batu selalu lebih ringan dari kapas"
+      },
+      "kunci": "A",
+      "pembahasan": "Berat bergantung pada massa jenis bahan benda, bukan hanya ukurannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-14",
+      "indikator": "Menghitung lama kegiatan beberapa jam",
+      "soal": "Anak-anak kerja bakti membersihkan taman mulai pukul 07.30 dan selesai pukul 09.30. Lama kerja bakti berlangsung adalah ....",
+      "pilihan": {
+        "A": "1 jam",
+        "B": "2 jam",
+        "C": "3 jam",
+        "D": "4 jam"
+      },
+      "kunci": "B",
+      "pembahasan": "Dari 07.30 ke 08.30 adalah 1 jam, ke 09.30 menjadi 2 jam.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-15",
+      "indikator": "Menentukan gambar jam untuk pukul 16.00 (4 sore)",
+      "soal": "Pada pukul 4 sore (16.00), jarum pendek menunjuk angka 4 dan jarum panjang menunjuk angka ....",
+      "pilihan": {
+        "A": "4",
+        "B": "6",
+        "C": "12",
+        "D": "8"
+      },
+      "kunci": "C",
+      "pembahasan": "Jam tepat pukul 4 sore berarti menit 00 sehingga jarum panjang di angka 12.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-16",
+      "indikator": "Menentukan waktu mulai berdasarkan durasi",
+      "soal": "Rani bermain bulu tangkis selama 1 jam dan selesai pada pukul 17.00 sore. Rani mulai bermain pada pukul ....",
+      "pilihan": {
+        "A": "18.00",
+        "B": "15.00",
+        "C": "14.00",
+        "D": "16.00"
+      },
+      "kunci": "D",
+      "pembahasan": "17.00 dikurangi 1 jam = pukul 16.00.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-6-1-pg-17",
+      "indikator": "Menghitung jumlah kelereng gabungan dua benda",
+      "soal": "Berat 1 botol minum kosong = 6 kelereng. Berat 1 kotak pensil = 10 kelereng. Jika botol dan kotak pensil ditimbang bersama di satu sisi, diperlukan ... kelereng agar timbangan seimbang.",
+      "pilihan": {
+        "A": "16 kelereng",
+        "B": "4 kelereng",
+        "C": "12 kelereng",
+        "D": "20 kelereng"
+      },
+      "kunci": "A",
+      "pembahasan": "Total berat gabungan = 6 + 10 = 16 kelereng.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-6-1-pg-18",
+      "indikator": "Menghitung selisih durasi setengah jam",
+      "soal": "Budi mulai belajar malam pada pukul 19.00 dan berhenti beristirahat pada pukul 19.30. Lama waktu belajar Budi adalah ....",
+      "pilihan": {
+        "A": "15 menit",
+        "B": "30 menit (setengah jam)",
+        "C": "1 jam penuh",
+        "D": "2 jam"
+      },
+      "kunci": "B",
+      "pembahasan": "Dari pukul 19.00 hingga 19.30 tepat berlangsung 30 menit atau setengah jam.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-6-1-pg-19",
+      "indikator": "Menghitung berat 1 buku dari berat beberapa buku identik",
+      "soal": "Dua buah buku tulis yang ukurannya sama persis ditimbang bersama dan beratnya sama dengan 18 butir kelereng. Berat 1 buah buku tulis tersebut sama dengan ....",
+      "pilihan": {
+        "A": "6 kelereng",
+        "B": "8 kelereng",
+        "C": "9 kelereng",
+        "D": "36 kelereng"
+      },
+      "kunci": "C",
+      "pembahasan": "Karena 2 buku sama = 18 kelereng, maka 1 buku = 18 : 2 = 9 kelereng.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-6-1-pg-20",
+      "indikator": "Menentukan waktu selesai melewati setengah jam dan 1 jam",
+      "soal": "Latihan pramuka di halaman sekolah dimulai pukul 14.30 dan berlangsung selama 1 jam 30 menit. Latihan pramuka selesai tepat pada pukul ....",
+      "pilihan": {
+        "A": "15.30",
+        "B": "15.00",
+        "C": "16.30",
+        "D": "16.00"
+      },
+      "kunci": "D",
+      "pembahasan": "14.30 + 30 menit = 15.00; lalu + 1 jam lagi = pukul 16.00.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-6-1-ur-1",
+      "indikator": "Menulis kembali aturan membaca posisi timbangan",
+      "soal": "Tuliskan kembali arti dari posisi lengan timbangan: (a) lengan turun ke bawah, (b) lengan naik ke atas, (c) kedua lengan sejajar lurus!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "(a) Turun berarti lebih berat, (b) Naik berarti lebih ringan, (c) Sejajar lurus berarti sama berat.",
+      "pedoman": "Turun lebih berat (3), Naik lebih ringan (3), Sejajar sama berat (4)."
+    },
+    {
+      "id": "matematika-6-1-ur-2",
+      "indikator": "Menulis kembali contoh satuan berat tidak baku",
+      "soal": "Tuliskan tiga contoh benda yang dapat dipakai sebagai satuan ukur berat tidak baku!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kelereng, uang koin logam, balok kayu kecil, atau klip/batu seukuran sama.",
+      "pedoman": "Tiga benda satuan tidak baku yang seragam = skor 10."
+    },
+    {
+      "id": "matematika-6-1-ur-3",
+      "indikator": "Menuliskan fungsi jarum pendek dan jarum panjang",
+      "soal": "Tuliskan kembali kegunaan jarum pendek dan jarum panjang pada jam analog!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Jarum pendek menunjukkan JAM, sedangkan jarum panjang menunjukkan MENIT.",
+      "pedoman": "Pendek = jam (5) + panjang = menit (5)."
+    },
+    {
+      "id": "matematika-6-1-ur-4",
+      "indikator": "Menuliskan posisi jarum jam pukul 09.00 dan 07.30",
+      "soal": "Dimanakah letak jarum pendek dan jarum panjang pada pukul 09.00 serta pada pukul 07.30?",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Pukul 09.00: jarum pendek di angka 9, jarum panjang di angka 12. Pukul 07.30: jarum pendek di antara angka 7 dan 8, jarum panjang di angka 6.",
+      "pedoman": "Pukul 09.00 (5) + pukul 07.30 (5)."
+    },
+    {
+      "id": "matematika-6-1-ur-5",
+      "indikator": "Menuliskan konversi jam dan menit dasar",
+      "soal": "Tuliskan kembali: (a) 1 jam sama dengan berapa menit? (b) 1/2 jam sama dengan berapa menit? (c) 1 hari sama dengan berapa jam?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) 1 jam = 60 menit, (b) 1/2 jam = 30 menit, (c) 1 hari = 24 jam.",
+      "pedoman": "60 menit (3), 30 menit (3), 24 jam (4)."
+    },
+    {
+      "id": "matematika-6-1-ur-6",
+      "indikator": "Mengurutkan berat 3 benda memakai koin",
+      "soal": "Hasil timbangan: Tas = 25 balok, Tempat minum = 12 balok, Kotak pensil = 18 balok. Urutkan dari yang PALING BERAT ke paling ringan!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Tas (25 balok), Kotak pensil (18 balok), Tempat minum (12 balok).",
+      "pedoman": "Urutan Tas -> Kotak pensil -> Tempat minum = skor 10."
+    },
+    {
+      "id": "matematika-6-1-ur-7",
+      "indikator": "Menghitung berat gabungan benda",
+      "soal": "Berat 1 bungkus kerupuk udang = 8 kelereng, dan berat 1 kotak susu = 11 kelereng. Berapa kelereng total berat kedua benda tersebut?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "8 + 11 = 19 butir kelereng.",
+      "pedoman": "Langkah & jawaban 19 kelereng = skor 10."
+    },
+    {
+      "id": "matematika-6-1-ur-8",
+      "indikator": "Menghitung lama kegiatan belajar di sekolah",
+      "soal": "Pelajaran Matematika dimulai pukul 08.00 dan selesai pukul 10.00. Berapa jam lama pelajaran tersebut?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "10.00 - 08.00 = 2 jam (atau 120 menit).",
+      "pedoman": "2 jam = skor 10."
+    },
+    {
+      "id": "matematika-6-1-ur-9",
+      "indikator": "Menentukan waktu selesai kegiatan",
+      "soal": "Ayah berangkat menyiram kebun pukul 06.30 dan selesai 2 jam kemudian. Pukul berapakah ayah selesai?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "06.30 + 2 jam = pukul 08.30.",
+      "pedoman": "Pukul 08.30 = skor 10."
+    },
+    {
+      "id": "matematika-6-1-ur-10",
+      "indikator": "Menjelaskan mengapa benda besar bisa lebih ringan",
+      "soal": "Tuliskan satu contoh benda yang ukurannya besar tetapi lebih ringan daripada benda yang lebih kecil!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: Kantong plastik penuh kapas atau bantal busa berukuran besar lebih ringan daripada sebongkah batu atau besi kecil.",
+      "pedoman": "Perbandingan dua benda nyata yang benar = skor 10."
+    }
+  ]
+}

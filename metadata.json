@@ -1,0 +1,6 @@
+{
+  "name": "Dunia Belajar Kotak — MauPintar",
+  "description": "Aplikasi belajar interaktif bertema blok pixel untuk SD/MI Kelas 2 Semester Genap (Kurikulum Merdeka Fase A) konteks Porong, Sidoarjo, lengkap dengan materi hafalan, 20 PG per sub bab dengan Mode Ujian Aman, 10 uraian cetak A4, dan pemandu suara MauPintar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

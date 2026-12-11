@@ -1,0 +1,528 @@
+{
+  "id": "bindo-5-1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 5,
+  "babJudul": "Berteman dalam Keragaman",
+  "subBabNo": 1,
+  "subBabJudul": "Tanda Koma, Kata Ajaib, dan Lawan Kata",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Menyimak, Membaca & Menulis Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Memahami pesan fabel \"Rahasia Kaki Itik\" tentang menerima perbedaan teman.",
+    "Menggunakan tanda koma (,) dengan tepat dalam perincian dan sebelum kata \"tetapi\".",
+    "Menggunakan empat kata ajaib (tolong, maaf, terima kasih, permisi) dalam percakapan santun.",
+    "Menentukan pasangan lawan kata (antonim) dari kosakata sehari-hari."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Keluargaku Unik untuk SD Kelas II",
+      "penulis": "Widjati Hartiningtyas & Eni Priyanti",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 5 (Hal. 101–126)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Fabel",
+      "arti": "Cerita fiksi yang tokoh-tokohnya adalah hewan yang dapat berbicara dan berperilaku seperti manusia.",
+      "contohKalimat": "Cerita \"Rahasia Kaki Itik\" termasuk fabel yang mengajarkan sifat saling menghargai."
+    },
+    {
+      "istilah": "Tanda Koma (,)",
+      "arti": "Tanda baca untuk memberi jeda singkat, memisahkan kata perincian, atau diletakkan sebelum kata \"tetapi\".",
+      "contohKalimat": "Ibu membeli bayam, wortel, dan kentang di Pasar Porong."
+    },
+    {
+      "istilah": "Empat Kata Ajaib",
+      "arti": "Kata santun yang meluluhkan hati: Tolong, Maaf, Terima kasih, dan Permisi.",
+      "contohKalimat": "Ucapkan \"Tolong\" saat butuh bantuan dan \"Terima kasih\" setelah dibantu."
+    },
+    {
+      "istilah": "Antonim (Lawan Kata)",
+      "arti": "Dua kata yang memiliki makna saling berlawanan.",
+      "contohKalimat": "Antonim dari kata \"bersih\" adalah \"kotor\", sedangkan antonim \"panjang\" adalah \"pendek\"."
+    },
+    {
+      "istilah": "Kata Benda & Kata Sifat",
+      "arti": "Kata benda menyatakan nama benda/orang; kata sifat menjelaskan keadaan atau bentuk benda.",
+      "contohKalimat": "Pada frasa \"kaki berselaput\", kaki adalah kata benda dan berselaput menjelaskan sifatnya."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa kaki itik memiliki selaput sedangkan kaki ayam tidak berselaput?",
+    "Bagaimana perasaanmu jika teman berbicara memakai kata \"tolong\" dan \"terima kasih\"?"
+  ],
+  "pengertian": "Dalam berteman dengan berbagai perbedaan (seperti fabel \"Rahasia Kaki Itik\"), kita memakai bahasa yang santun dengan empat kata ajaib: tolong, maaf, terima kasih, dan permisi. Dalam penulisan kalimat, kita juga memakai tanda koma (,) untuk perincian serta memahami antonim (lawan kata).",
+  "contohNyata": [
+    "Memakai tanda koma perincian: \"Di dalam tas Dina ada buku, pensil, penggaris, dan penghapus.\"",
+    "Memakai tanda koma sebelum kata tetapi: \"Itik tidak pandai memanjat, tetapi itik pandai berenang.\"",
+    "Budi berkata, \"Permisi, Pak Guru, saya izin mengambil bola yang masuk ke ruang guru.\"",
+    "Saat menulis cerita tentang perbedaan siang dan malam, siswa mengenal antonim terang >< gelap."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pesan Fabel \"Rahasia Kaki Itik\""
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Dalam buku Bahasa Indonesia Kelas 2 terdapat fabel berjudul \"Rahasia Kaki Itik\". Itik awalnya merasa malu karena kakinya datar dan berselaput sehingga sering diejek burung lain. Namun suatu hari, saat anak ayam jatuh ke kolam air, hanya kaki berselaput Itik yang mampu berenang cepat menolongnya! Setiap ciptaan Tuhan punya keistimewaan masing-masing."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Aturan Pemakaian Tanda Koma (,)"
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Dua Aturan Tanda Koma untuk Kelas 2 SD:",
+      "items": [
+        "Perincian (lebih dari dua hal): letakkan tanda koma di antara unsur-unsur yang disebut berturut-turut. Contoh: \"Rani menyukai buah mangga, apel, dan pisang.\"",
+        "Sebelum kata penghubung pertentangan (\"tetapi\" dan \"melainkan\"): beri tanda koma sebelum kata tersebut. Contoh: \"Adik ingin ikut ke pasar, tetapi hari sedang hujan.\""
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Empat Kata Ajaib dan Daftar Antonim Penting"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tabel Ringkasan SIBER: Kata Ajaib & Pasangan Lawan Kata",
+      "header": [
+        "4 Kata Ajaib & Kegunaannya",
+        "Pasangan Lawan Kata (Antonim)"
+      ],
+      "rows": [
+        [
+          "Tolong -> saat meminta bantuan orang lain",
+          "Besar >< Kecil | Tinggi >< Pendek"
+        ],
+        [
+          "Maaf -> saat berbuat salah atau tidak sengaja",
+          "Panjang >< Pendek | Tebal >< Tipis"
+        ],
+        [
+          "Terima kasih -> setelah menerima bantuan/hadiah",
+          "Rajin >< Malas | Pandai >< Bodoh"
+        ],
+        [
+          "Permisi -> saat melewati depan orang tua atau masuk ruang",
+          "Jauh >< Dekat | Cepat >< Lambat"
+        ]
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Fabel adalah cerita pendek yang tokoh-tokohnya adalah hewan yang berperilaku seperti manusia.",
+    "Pesan fabel \"Rahasia Kaki Itik\": jangan mengejek perbedaan karena setiap makhluk punya keistimewaan.",
+    "Tanda koma (,) dipakai memisahkan perincian lebih dari dua benda dan sebelum kata \"tetapi\".",
+    "Empat kata ajaib dalam berbahasa santun: Tolong, Maaf, Terima kasih, dan Permisi.",
+    "Antonim (lawan kata): panjang >< pendek, rajin >< malas, jauh >< dekat, bersih >< kotor, berani >< takut."
+  ],
+  "tahukahKamu": "Selain 4 kata ajaib, mengucapkan \"Permisi, Bu\" sambil sedikit membungkukkan badan saat berjalan melewati orang yang lebih tua merupakan budaya santun khas Jawa Timur!",
+  "rangkuman": [
+    "Cerita fabel membantu kita memahami nilai kerukunan dan menghargai kelebihan setiap teman.",
+    "Penggunaan tanda koma (,) membuat kalimat perincian dan kalimat majemuk pertentangan jelas dibaca.",
+    "Membiasakan kata ajaib serta memahami lawan kata memperkaya kemampuan berbicara dan menulis siswa."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bahasa_pasar_tradisional_1796563865202.jpg",
+      "caption": "Suasana ramah anak SD berinteraksi sopan dengan kata ajaib dan mengembangkan hobi di lingkungan Sidoarjo.",
+      "alt": "Ilustrasi vektor suasana pasar tradisional Sidoarjo dan interaksi ramah",
+      "prompt": "Clean flat educational vector illustration on white background showing polite Indonesian children at a clean Sidoarjo community stall",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bindo-5-1-pg-1",
+      "indikator": "Menyebutkan pengertian fabel",
+      "soal": "Cerita rekaan yang tokoh-tokohnya adalah hewan yang dapat berbicara seperti manusia disebut ....",
+      "pilihan": {
+        "A": "fabel",
+        "B": "pantun",
+        "C": "kamus",
+        "D": "pengumuman"
+      },
+      "kunci": "A",
+      "pembahasan": "Fabel adalah dongeng dengan tokoh binatang yang bertingkah laku seperti manusia.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-2",
+      "indikator": "Menentukan pesan cerita \"Rahasia Kaki Itik\"",
+      "soal": "Kelebihan kaki berselaput pada Itik dalam fabel \"Rahasia Kaki Itik\" sangat berguna untuk ....",
+      "pilihan": {
+        "A": "memanjat batang pohon kelapa",
+        "B": "berenang cepat di air",
+        "C": "menggali lubang di batu keras",
+        "D": "terbang tinggi di atas awan"
+      },
+      "kunci": "B",
+      "pembahasan": "Selaput pada kaki itik berfungsi seperti dayung untuk berenang di air.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-3",
+      "indikator": "Memilih kata ajaib saat butuh bantuan",
+      "soal": "Ketika tidak dapat menjangkau buku di rak yang tinggi, kata ajaib yang kamu ucapkan kepada kakak adalah ....",
+      "pilihan": {
+        "A": "Maaf",
+        "B": "Permisi",
+        "C": "Tolong",
+        "D": "Selamat"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata \"Tolong\" digunakan saat kita meminta bantuan orang lain dengan sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-4",
+      "indikator": "Memilih kata ajaib setelah diberi sesuatu",
+      "soal": "Setelah Ibu Guru mengembalikan buku tugasmu dengan nilai bagus, kamu wajib mengucapkan ....",
+      "pilihan": {
+        "A": "Permisi, Bu",
+        "B": "Maaf, Bu",
+        "C": "Tolong, Bu",
+        "D": "Terima kasih, Bu"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata \"Terima kasih\" diucapkan sesudah menerima pemberian atau pertolongan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-5",
+      "indikator": "Menentukan antonim kata bersih",
+      "soal": "Lawan kata (antonim) dari kata \"bersih\" adalah ....",
+      "pilihan": {
+        "A": "kotor",
+        "B": "rapi",
+        "C": "wangi",
+        "D": "indah"
+      },
+      "kunci": "A",
+      "pembahasan": "Antonim berarti lawan kata; lawan dari bersih adalah kotor.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-6",
+      "indikator": "Menentukan antonim kata rajin",
+      "soal": "Budi adalah siswa yang rajin membaca. Antonim dari kata \"rajin\" adalah ....",
+      "pilihan": {
+        "A": "tekun",
+        "B": "malas",
+        "C": "cepat",
+        "D": "pandai"
+      },
+      "kunci": "B",
+      "pembahasan": "Lawan kata (antonim) dari rajin adalah malas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-7",
+      "indikator": "Menentukan tanda baca sebelum kata tetapi",
+      "soal": "Penulisan kalimat sebelum kata sambung \"tetapi\" harus diberi tanda baca ....",
+      "pilihan": {
+        "A": "tanda tanya (?)",
+        "B": "tanda seru (!)",
+        "C": "tanda koma (,)",
+        "D": "tanda titik (.)"
+      },
+      "kunci": "C",
+      "pembahasan": "Sesuai EYD, tanda koma selalu diletakkan sebelum kata \"tetapi\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-8",
+      "indikator": "Memilih kata ajaib saat lewat depan orang tua",
+      "soal": "Saat hendak berjalan melewati dua orang guru yang sedang berdiri di teras sekolah, kata santun yang diucapkan adalah ....",
+      "pilihan": {
+        "A": "Terima kasih",
+        "B": "Tolong",
+        "C": "Maaf sekali",
+        "D": "Permisi"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata \"Permisi\" diucapkan saat melintas di depan orang lain atau hendak masuk ruangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-5-1-pg-9",
+      "indikator": "Memperbaiki tanda koma dalam perincian",
+      "soal": "Penulisan tanda koma pada kalimat perincian yang paling benar di bawah ini adalah ....",
+      "pilihan": {
+        "A": "Rina membawa pensil, penghapus, dan penggaris.",
+        "B": "Rina membawa pensil penghapus dan, penggaris.",
+        "C": "Rina, membawa pensil penghapus, dan penggaris.",
+        "D": "Rina membawa, pensil penghapus dan penggaris."
+      },
+      "kunci": "A",
+      "pembahasan": "Tanda koma memisahkan setiap benda yang dirinci: pensil, penghapus, dan penggaris.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-10",
+      "indikator": "Memperbaiki kalimat memakai kata tetapi",
+      "soal": "Penggunaan tanda koma sebelum kata \"tetapi\" yang tepat terdapat pada kalimat ....",
+      "pilihan": {
+        "A": "Adik suka es krim tetapi, tidak boleh makan banyak.",
+        "B": "Adik suka es krim, tetapi tidak boleh makan terlalu banyak.",
+        "C": "Adik, suka es krim tetapi tidak boleh makan banyak.",
+        "D": "Adik suka, es krim tetapi tidak boleh makan banyak."
+      },
+      "kunci": "B",
+      "pembahasan": "Tanda koma diletakkan tepat sebelum kata \"tetapi\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-11",
+      "indikator": "Menentukan antonim kata jauh",
+      "soal": "Jarak rumah Edo dari sekolah sangat jauh, sedangkan rumah Rani sangat ....",
+      "pilihan": {
+        "A": "lebar",
+        "B": "tinggi",
+        "C": "dekat",
+        "D": "panjang"
+      },
+      "kunci": "C",
+      "pembahasan": "Lawan kata (antonim) dari jauh adalah dekat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-12",
+      "indikator": "Menentukan kata sifat dalam kalimat",
+      "soal": "Pada kalimat \"Kelinci putih melompat lincah di taman\", kata yang menunjukkan ciri sifat kelinci adalah ....",
+      "pilihan": {
+        "A": "kelinci",
+        "B": "melompat",
+        "C": "taman",
+        "D": "putih dan lincah"
+      },
+      "kunci": "D",
+      "pembahasan": "Putih (warna) dan lincah (keadaan) merupakan kata sifat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-13",
+      "indikator": "Mengidentifikasi ucapan meminta maaf yang santun",
+      "soal": "Sinta tidak sengaja menjatuhkan botol minum milik Lani hingga tumpah. Kalimat santun yang tepat diucapkan Sinta adalah ....",
+      "pilihan": {
+        "A": "Maafkan aku, Lani, aku tidak sengaja menjatuhkan botolmu. Mari kubantu lap.",
+        "B": "Salahmu sendiri menaruh botol di pinggir meja!",
+        "C": "Permisi, Lani, botolmu jatuh sendiri tadi.",
+        "D": "Terima kasih sudah membawa botol minum."
+      },
+      "kunci": "A",
+      "pembahasan": "Meminta maaf dengan tulus dan menawarkan bantuan memperbaiki kesalahan adalah sikap santun.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-14",
+      "indikator": "Menentukan antonim kata gelap",
+      "soal": "Ketika lampu dinyalakan, kamar yang tadinya gelap segera menjadi ....",
+      "pilihan": {
+        "A": "sempit",
+        "B": "terang",
+        "C": "dingin",
+        "D": "sunyi"
+      },
+      "kunci": "B",
+      "pembahasan": "Lawan kata dari gelap adalah terang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-15",
+      "indikator": "Memahami makna sikap tidak pilih-pilih teman",
+      "soal": "Pesan moral yang dapat kita petik setelah membaca fabel \"Rahasia Kaki Itik\" adalah ....",
+      "pilihan": {
+        "A": "hewan berkaki selaput selalu lebih hebat daripada semua burung",
+        "B": "ayam sebaiknya tidak pernah dekat-dekat dengan kolam",
+        "C": "setiap makhluk punya kelebihan berbeda sehingga tidak boleh saling mengejek",
+        "D": "itik harus mengganti bentuk kakinya agar sama seperti ayam"
+      },
+      "kunci": "C",
+      "pembahasan": "Cerita ini mengajarkan menghargai keunikan setiap individu dan tidak merendahkan yang berbeda.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-16",
+      "indikator": "Mengidentifikasi penggunaan tanda baca di akhir kalimat tanya",
+      "soal": "Kalimat yang menggunakan tanda baca paling tepat di bawah ini adalah ....",
+      "pilihan": {
+        "A": "Siapa nama teman sebangkumu.",
+        "B": "Siapa nama teman sebangkumu!",
+        "C": "Siapa nama teman sebangkumu,",
+        "D": "Siapa nama teman sebangkumu?"
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat tanya yang dimulai kata \"Siapa\" diakhiri dengan tanda tanya (?).",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-5-1-pg-17",
+      "indikator": "Mengoreksi dua kesalahan tanda koma sekaligus",
+      "soal": "Perhatikan kalimat acak: \"ibu membeli mangga apel dan pisang tetapi tidak membeli jeruk\". Penulisan yang benar dengan huruf kapital dan koma adalah ....",
+      "pilihan": {
+        "A": "Ibu membeli mangga, apel, dan pisang, tetapi tidak membeli jeruk.",
+        "B": "Ibu membeli, mangga apel dan pisang tetapi, tidak membeli jeruk.",
+        "C": "ibu membeli mangga, apel, dan pisang tetapi tidak membeli jeruk.",
+        "D": "Ibu membeli mangga apel, dan pisang, tetapi tidak membeli jeruk."
+      },
+      "kunci": "A",
+      "pembahasan": "Huruf pertama kapital (\"Ibu\"), koma di antara perincian (\"mangga, apel, dan pisang\"), serta koma sebelum \"tetapi\".",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-5-1-pg-18",
+      "indikator": "Menganalisis percakapan menggunakan dua kata ajaib",
+      "soal": "Ayah: \"Nak, ... ambilkan kacamata ayah di meja.\" Budi: \"Baik, Yah, ini kacamatanya.\" Ayah: \"... ya, Nak.\" Kata yang tepat melengkapi bagian rumpang secara berurutan adalah ....",
+      "pilihan": {
+        "A": "maaf; permisi",
+        "B": "tolong; terima kasih",
+        "C": "permisi; maaf",
+        "D": "terima kasih; tolong"
+      },
+      "kunci": "B",
+      "pembahasan": "Meminta bantuan memakai \"tolong\" dan membalas setelah dibantu memakai \"terima kasih\".",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-5-1-pg-19",
+      "indikator": "Menentukan dua pasang antonim sekaligus",
+      "soal": "Pasangan dua kata yang KEDUANYA merupakan lawan kata (antonim) yang tepat adalah ....",
+      "pilihan": {
+        "A": "panjang >< lebar dan tinggi >< luas",
+        "B": "rajin >< tekun dan bersih >< suci",
+        "C": "tebal >< tipis dan berani >< takut",
+        "D": "panas >< hangat dan dingin >< sejuk"
+      },
+      "kunci": "C",
+      "pembahasan": "Tebal >< tipis serta berani >< takut adalah pasangan lawan kata, sedangkan pilihan lain banyak berupa sinonim/tidak berlawanan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-5-1-pg-20",
+      "indikator": "Menghubungkan tanda koma dengan makna kalimat",
+      "soal": "Perhatikan kalimat: \"Ayah memancing ikan lele bandeng dan gurami di tambak Sidoarjo.\" Jumlah jenis ikan yang dipancing ayah ada ....",
+      "pilihan": {
+        "A": "1 jenis ikan saja",
+        "B": "2 jenis ikan saja",
+        "C": "4 jenis ikan",
+        "D": "3 jenis ikan, sehingga perlu koma setelah kata lele dan bandeng"
+      },
+      "kunci": "D",
+      "pembahasan": "Ada 3 jenis ikan (lele, bandeng, dan gurami), maka penulisan yang benar memakai koma di antara lele, bandeng, dan gurami.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-5-1-ur-1",
+      "indikator": "Menulis kembali pengertian fabel",
+      "soal": "Tuliskan kembali arti dari fabel dan sebutkan pesan dari cerita \"Rahasia Kaki Itik\"!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Fabel adalah cerita dengan tokoh hewan yang berperilaku seperti manusia. Pesan cerita \"Rahasia Kaki Itik\" adalah kita tidak boleh mengejek perbedaan fisik karena setiap makhluk punya kelebihan.",
+      "pedoman": "Arti fabel (5) + pesan moral (5)."
+    },
+    {
+      "id": "bindo-5-1-ur-2",
+      "indikator": "Menuliskan empat kata ajaib beserta waktu pemakaiannya",
+      "soal": "Tuliskan kembali empat kata ajaib beserta kapan masing-masing kata itu diucapkan!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Tolong: saat butuh bantuan, 2) Maaf: saat berbuat salah, 3) Terima kasih: setelah ditolong/diberi, 4) Permisi: saat melintas depan orang atau masuk ruangan.",
+      "pedoman": "Empat kata beserta fungsi tepat = skor 10."
+    },
+    {
+      "id": "bindo-5-1-ur-3",
+      "indikator": "Menjelaskan dua aturan tanda koma",
+      "soal": "Tuliskan kembali dua aturan penggunaan tanda koma (,) yang dipelajari di Bab 5!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Memisahkan kata-kata dalam perincian lebih dari dua benda, 2) Diletakkan sebelum kata penghubung \"tetapi\" atau \"melainkan\".",
+      "pedoman": "Perincian (5) + sebelum kata tetapi (5)."
+    },
+    {
+      "id": "bindo-5-1-ur-4",
+      "indikator": "Memperbaiki kalimat perincian dengan tanda koma",
+      "soal": "Salin dan lengkapi kalimat ini dengan huruf kapital serta tanda koma yang benar: \"siti membeli pensil buku dan penggaris di koperasi sekolah\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Siti membeli pensil, buku, dan penggaris di koperasi sekolah.",
+      "pedoman": "Huruf kapital Siti + tanda koma setelah pensil dan buku + titik akhir = skor 10."
+    },
+    {
+      "id": "bindo-5-1-ur-5",
+      "indikator": "Memperbaiki kalimat dengan kata tetapi",
+      "soal": "Salin kembali kalimat berikut dengan tanda koma dan titik yang benar: \"Edo ingin bermain layang-layang tetapi angin belum bertiup\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Edo ingin bermain layang-layang, tetapi angin belum bertiup.",
+      "pedoman": "Koma sebelum tetapi + titik akhir = skor 10."
+    },
+    {
+      "id": "bindo-5-1-ur-6",
+      "indikator": "Menuliskan 5 pasang antonim",
+      "soal": "Tuliskan kembali lawan kata (antonim) dari lima kata berikut: (a) panjang, (b) bersih, (c) rajin, (d) jauh, (e) berani!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "(a) pendek, (b) kotor, (c) malas, (d) dekat, (e) takut/penakut.",
+      "pedoman": "Masing-masing 2 poin (total 10)."
+    },
+    {
+      "id": "bindo-5-1-ur-7",
+      "indikator": "Membuat dialog memakai kata tolong dan terima kasih",
+      "soal": "Buatlah dua baris percakapan singkat antara kamu dan temanmu yang memakai kata \"tolong\" dan \"terima kasih\"!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Rafi: \"Dika, tolong ambilkan penggarisku yang jatuh.\" Dika: \"Ini penggarismu, Rafi.\" Rafi: \"Terima kasih, Dika!\"",
+      "pedoman": "Memuat tolong dan terima kasih dengan santun = skor 10."
+    },
+    {
+      "id": "bindo-5-1-ur-8",
+      "indikator": "Menulis kembali antonim tebal dan gelap",
+      "soal": "Tuliskan kembali arti dari antonim dan sebutkan antonim dari kata \"tebal\" serta \"gelap\"!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Antonim adalah lawan kata. Antonim dari tebal adalah tipis, dan antonim dari gelap adalah terang.",
+      "pedoman": "Arti antonim (4) + tipis (3) + terang (3)."
+    },
+    {
+      "id": "bindo-5-1-ur-9",
+      "indikator": "Menuliskan contoh kalimat memakai kata sifat",
+      "soal": "Tuliskan satu kalimat sederhana yang menggambarkan warna atau bentuk benda kesukaanmu di rumah!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Contoh: \"Saya mempunyai tas sekolah berwarna biru cerah yang sangat kuat.\"",
+      "pedoman": "Kalimat utuh benar dengan huruf kapital, titik, dan kata sifat = skor 10."
+    },
+    {
+      "id": "bindo-5-1-ur-10",
+      "indikator": "Menuliskan kalimat santun permintaan maaf",
+      "soal": "Tuliskan ucapan permintaan maaf yang sopan jika kamu tidak sengaja menginjak kaki temanmu saat bermain!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "\"Maafkan aku, teman, aku tidak sengaja menginjak kakimu. Apakah kakimu sakit?\"",
+      "pedoman": "Santun dan mengandung kata maaf = skor 10."
+    }
+  ]
+}

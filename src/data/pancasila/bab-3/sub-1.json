@@ -1,0 +1,546 @@
+{
+  "id": "pancasila-3-1",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 3,
+  "babJudul": "Aku dan Teman-Temanku",
+  "subBabNo": 1,
+  "subBabJudul": "Menghargai Keberagaman dan Hidup Rukun",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Bhinneka Tunggal Ika Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Mengidentifikasi keragaman identitas diri dan teman (hobi, ciri fisik, suku bangsa, dan agama).",
+    "Menyebutkan 6 agama resmi yang diakui di Indonesia beserta tempat ibadah dan hari besarnya.",
+    "Menjelaskan arti semboyan Bhinneka Tunggal Ika serta menerapkannya dalam hidup rukun."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas II",
+      "penulis": "Resha Hadi Sucipto, dkk.",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 3 (Hal. 79–116)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Keberagaman",
+      "arti": "Perbedaan yang ada pada diri manusia, seperti ciri fisik, kegemaran, suku, dan agama.",
+      "contohKalimat": "Keberagaman teman di kelas 2 membuat suasana belajar menjadi lebih kaya."
+    },
+    {
+      "istilah": "Toleransi",
+      "arti": "Sikap saling menghormati dan menghargai perbedaan orang lain.",
+      "contohKalimat": "Kita menjaga ketenangan saat teman beragama lain sedang beribadah sebagai bentuk toleransi."
+    },
+    {
+      "istilah": "Bhinneka Tunggal Ika",
+      "arti": "Semboyan bangsa Indonesia yang artinya \"Berbeda-beda tetapi tetap satu jua\".",
+      "contohKalimat": "Semboyan Bhinneka Tunggal Ika tertulis pada pita yang dicengkeram Burung Garuda."
+    },
+    {
+      "istilah": "Hobi (Kegemaran)",
+      "arti": "Kegiatan yang disukai dan dilakukan dengan hati senang di waktu luang.",
+      "contohKalimat": "Hobi Rani membaca buku, sedangkan hobi Dika bermain sepak bola."
+    },
+    {
+      "istilah": "Rukun",
+      "arti": "Hidup damai, bersatu, saling menolong, dan tidak bertengkar.",
+      "contohKalimat": "Meski berasal dari suku berbeda, siswa di Porong selalu bermain dengan rukun."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apakah hobi dan makanan kesukaanmu sama persis dengan teman sebangkumu?",
+    "Bagaimana caramu bersikap ketika temanmu merayakan hari raya keagamaannya?"
+  ],
+  "pengertian": "Keberagaman adalah perbedaan yang dimiliki setiap orang, mulai dari ciri fisik (rambut, warna kulit, tinggi badan), kegemaran (hobi), suku bangsa, hingga agama. Sikap saling menghargai perbedaan disebut toleransi agar tercipta hidup rukun sesuai semboyan Bhinneka Tunggal Ika.",
+  "contohNyata": [
+    "Di SDN Porong, ada siswa yang gemar menggambar, ada yang suka futsal, dan semuanya tetap berteman akrab.",
+    "Rafi yang berasal dari Suku Jawa bermain bersama Made dari Suku Bali dan Ucok dari Suku Batak tanpa membeda-bedakan.",
+    "Saat Hari Raya Nyepi atau Natal, tetangga yang berbeda agama saling menjaga ketenangan dan memberi ucapan ramah.",
+    "Ketika teman tidak sengaja terjatuh saat bermain lompat tali, semua teman segera menolong tanpa memilih suku."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Keragaman Identitas Diri dan Teman"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Tuhan menciptakan setiap anak dengan keunikan masing-masing. Ada anak berambut lurus dan ada yang keriting; ada yang berkulit sawo matang dan ada yang kuning langsat; ada yang suka membaca puisi dan ada yang gemar menari. Semua perbedaan fisik maupun hobi tidak boleh dijadikan bahan ejekan karena setiap orang memiliki kelebihan masing-masing."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Enam Agama di Indonesia dan Tempat Ibadahnya"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Tabel Hafalan SIBER: 6 Agama Resmi di Indonesia",
+      "header": [
+        "Agama",
+        "Tempat Ibadah",
+        "Kitab Suci",
+        "Contoh Hari Besar"
+      ],
+      "rows": [
+        [
+          "Islam",
+          "Masjid / Musala",
+          "Al-Qur'an",
+          "Idulfitri, Iduladha"
+        ],
+        [
+          "Kristen Protestan",
+          "Gereja",
+          "Alkitab",
+          "Natal, Paskah"
+        ],
+        [
+          "Katolik",
+          "Gereja",
+          "Alkitab",
+          "Natal, Paskah"
+        ],
+        [
+          "Hindu",
+          "Pura",
+          "Weda",
+          "Nyepi, Galungan"
+        ],
+        [
+          "Buddha",
+          "Wihara",
+          "Tripitaka",
+          "Waisak"
+        ],
+        [
+          "Konghucu",
+          "Klenteng",
+          "Sishu Wujing",
+          "Imlek, Cap Go Meh"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Semboyan Bhinneka Tunggal Ika"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Arti Semboyan Negara Kita",
+      "isi": "Di kaki lambang negara Garuda Pancasila terdapat pita bertuliskan \"Bhinneka Tunggal Ika\" yang artinya \"Berbeda-beda tetapi tetap satu jua\". Manfaat hidup rukun dalam keberagaman antara lain: punya banyak teman, terhindar dari pertengkaran, tugas cepat selesai, dan kelas menjadi damai."
+    }
+  ],
+  "hafalkan": [
+    "Semboyan negara Indonesia adalah Bhinneka Tunggal Ika, artinya berbeda-beda tetapi tetap satu jua.",
+    "Toleransi adalah sikap saling menghormati dan menghargai perbedaan agama, suku, ciri fisik, serta hobi.",
+    "Enam tempat ibadah resmi di Indonesia: Masjid (Islam), Gereja (Kristen & Katolik), Pura (Hindu), Wihara (Buddha), Klenteng (Konghucu).",
+    "Hari besar keagamaan: Idulfitri (Islam), Natal (Kristen/Katolik), Nyepi (Hindu), Waisak (Buddha), Imlek (Konghucu).",
+    "Manfaat hidup rukun: memiliki banyak teman, suasana damai, dan tidak terjadi pertengkaran."
+  ],
+  "tahukahKamu": "Di Kabupaten Sidoarjo juga terdapat tempat ibadah bersejarah yang hidup berdampingan dengan damai, seperti Masjid Agung Sidoarjo, gereja, pura di wilayah Porong/Candi, dan klenteng Teng Swie Bio di Krian.",
+  "rangkuman": [
+    "Setiap teman memiliki ciri fisik, hobi, suku, dan agama yang berbeda dan patut dihargai.",
+    "Indonesia mengakui enam agama resmi yang hidup berdampingan dengan toleransi.",
+    "Menghargai perbedaan sesuai sila Persatuan Indonesia dan semboyan Bhinneka Tunggal Ika."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pancasila_gotong_royong_1796563862110.jpg",
+      "caption": "Siswa SD berbeda suku dan agama bekerja sama merawat taman sekolah dengan rukun.",
+      "alt": "Ilustrasi anak SD Indonesia gotong royong dan hidup rukun di sekolah",
+      "prompt": "Clean flat vector educational illustration on white background of diverse Indonesian elementary school children working together happily cleaning and watering the school garden",
+      "model": "imagen-3-generate-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pancasila-3-1-pg-1",
+      "indikator": "Menyebutkan arti semboyan Bhinneka Tunggal Ika",
+      "soal": "Arti dari semboyan bangsa Indonesia \"Bhinneka Tunggal Ika\" adalah ....",
+      "pilihan": {
+        "A": "berbeda-beda tetapi tetap satu jua",
+        "B": "bersama-sama menjadi yang terkaya",
+        "C": "sama semua tanpa ada perbedaan",
+        "D": "kuat sendiri tanpa bantuan orang lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Bhinneka Tunggal Ika berarti berbeda-beda (suku, bahasa, agama, budaya) tetapi tetap satu kesatuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-2",
+      "indikator": "Menyebutkan jumlah agama resmi di Indonesia",
+      "soal": "Jumlah agama resmi yang diakui oleh pemerintah di Indonesia ada ....",
+      "pilihan": {
+        "A": "4 agama",
+        "B": "6 agama",
+        "C": "5 agama",
+        "D": "8 agama"
+      },
+      "kunci": "B",
+      "pembahasan": "Ada 6 agama resmi di Indonesia: Islam, Kristen, Katolik, Hindu, Buddha, dan Konghucu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-3",
+      "indikator": "Menyebutkan tempat ibadah umat Hindu",
+      "soal": "Umat beragama Hindu melaksanakan ibadah persembahyangan di ....",
+      "pilihan": {
+        "A": "Masjid",
+        "B": "Wihara",
+        "C": "Pura",
+        "D": "Gereja"
+      },
+      "kunci": "C",
+      "pembahasan": "Tempat ibadah umat Hindu adalah Pura.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-4",
+      "indikator": "Menyebutkan tempat ibadah umat Buddha",
+      "soal": "Tempat ibadah bagi umat beragama Buddha disebut ....",
+      "pilihan": {
+        "A": "Klenteng",
+        "B": "Pura",
+        "C": "Masjid",
+        "D": "Wihara"
+      },
+      "kunci": "D",
+      "pembahasan": "Umat Buddha beribadah di Wihara.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-5",
+      "indikator": "Menyebutkan hari besar umat Konghucu",
+      "soal": "Tahun Baru Imlek dirayakan sebagai hari besar keagamaan oleh umat ....",
+      "pilihan": {
+        "A": "Konghucu",
+        "B": "Hindu",
+        "C": "Islam",
+        "D": "Kristen"
+      },
+      "kunci": "A",
+      "pembahasan": "Hari raya Imlek dan Cap Go Meh dirayakan oleh umat Konghucu di Klenteng.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-6",
+      "indikator": "Menentukan sikap terhadap perbedaan fisik teman",
+      "soal": "Teman sebangkumu memiliki rambut keriting sedangkan rambutmu lurus. Sikapmu yang benar adalah ....",
+      "pilihan": {
+        "A": "mengejek bentuk rambutnya",
+        "B": "tetap berteman akrab dan tidak mengejek",
+        "C": "memintanya pindah bangku jauh darimu",
+        "D": "menertawakannya di depan kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Perbedaan ciri fisik adalah ciptaan Tuhan yang wajib dihormati dan tidak boleh diejek.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-7",
+      "indikator": "Menyebutkan arti toleransi",
+      "soal": "Sikap saling menghormati dan menghargai perbedaan yang ada pada diri orang lain disebut ....",
+      "pilihan": {
+        "A": "egois",
+        "B": "sombong",
+        "C": "toleransi",
+        "D": "curang"
+      },
+      "kunci": "C",
+      "pembahasan": "Toleransi adalah sikap saling menghargai perbedaan agama, suku, pendapat, dan ciri fisik.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-8",
+      "indikator": "Menyebutkan hari besar umat Islam",
+      "soal": "Hari Raya Idulfitri dan Iduladha merupakan hari besar umat beragama ....",
+      "pilihan": {
+        "A": "Buddha",
+        "B": "Hindu",
+        "C": "Katolik",
+        "D": "Islam"
+      },
+      "kunci": "D",
+      "pembahasan": "Umat Islam merayakan Idulfitri dan Iduladha serta beribadah di Masjid.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-3-1-pg-9",
+      "indikator": "Menentukan letak pita Bhinneka Tunggal Ika",
+      "soal": "Tulisan semboyan Bhinneka Tunggal Ika tercantum pada bagian pita yang dicengkeram oleh ....",
+      "pilihan": {
+        "A": "Burung Garuda Pancasila",
+        "B": "tugu pahlawan",
+        "C": "bendera merah putih",
+        "D": "monumen kota"
+      },
+      "kunci": "A",
+      "pembahasan": "Burung Garuda Pancasila mencengkeram pita putih bertuliskan Bhinneka Tunggal Ika.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-10",
+      "indikator": "Menyebutkan tempat ibadah dan kitab suci Konghucu",
+      "soal": "Umat Konghucu melaksanakan sembahyang di ....",
+      "pilihan": {
+        "A": "Pura",
+        "B": "Klenteng",
+        "C": "Wihara",
+        "D": "Masjid"
+      },
+      "kunci": "B",
+      "pembahasan": "Klenteng (Litang) adalah tempat ibadah umat beragama Konghucu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-11",
+      "indikator": "Menyebutkan hari raya umat Buddha dan Hindu",
+      "soal": "Pasangan hari raya dan agama yang paling tepat di bawah ini adalah ....",
+      "pilihan": {
+        "A": "Waisak — Hindu",
+        "B": "Nyepi — Kristen",
+        "C": "Waisak — Buddha",
+        "D": "Natal — Konghucu"
+      },
+      "kunci": "C",
+      "pembahasan": "Waisak adalah hari besar Buddha, Nyepi hari besar Hindu, dan Natal hari besar Kristen/Katolik.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-12",
+      "indikator": "Menghormati perbedaan hobi teman",
+      "soal": "Rani suka bermain congklak sedangkan Sinta suka menggambar. Agar tetap rukun saat jam istirahat, mereka dapat ....",
+      "pilihan": {
+        "A": "bertengkar memaksa memilih satu hobi saja",
+        "B": "saling memusuhi sampai pulang sekolah",
+        "C": "menjelekkan kesukaan masing-masing",
+        "D": "bergantian bermain atau saling mendukung kegemaran teman"
+      },
+      "kunci": "D",
+      "pembahasan": "Menghargai hobi teman dan mau bermain bergantian menjaga kerukunan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-13",
+      "indikator": "Menyebutkan sikap saat teman beribadah",
+      "soal": "Ketika tetanggamu yang beragama berbeda sedang merayakan ibadah dengan khidmat, sikapmu sebaiknya ....",
+      "pilihan": {
+        "A": "menjaga ketenangan dan tidak membuat suara gaduh",
+        "B": "menyalakan petasan di depan rumahnya",
+        "C": "berteriak keras mengajak bermain",
+        "D": "mengintip dan menertawakan caranya berdoa"
+      },
+      "kunci": "A",
+      "pembahasan": "Memberi ketenangan saat orang lain beribadah merupakan contoh toleransi beragama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-14",
+      "indikator": "Menentukan pengamalan sila ke-3 Pancasila",
+      "soal": "Hidup rukun bersatu bersama teman yang berbeda daerah asal sesuai dengan pengamalan Pancasila sila ke- ....",
+      "pilihan": {
+        "A": "satu",
+        "B": "tiga (Persatuan Indonesia)",
+        "C": "empat",
+        "D": "lima"
+      },
+      "kunci": "B",
+      "pembahasan": "Sila ketiga Pancasila berbunyi \"Persatuan Indonesia\" yang mengajarkan kerukunan dalam perbedaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-15",
+      "indikator": "Menyebutkan manfaat berteman dengan siapa saja",
+      "soal": "Salah satu manfaat tidak memilih-milih teman berdasarkan suku atau kekayaan adalah ....",
+      "pilihan": {
+        "A": "sering bertengkar di lapangan",
+        "B": "dikeluarkan dari kelompok belajar",
+        "C": "memiliki banyak sahabat dan suasana kelas terasa damai",
+        "D": "merasa sendirian saat istirahat"
+      },
+      "kunci": "C",
+      "pembahasan": "Berteman tulus tanpa membeda-bedakan memperbanyak sahabat dan menciptakan suasana kelas damai.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-16",
+      "indikator": "Mengidentifikasi asal daerah suku di Indonesia",
+      "soal": "Siti dari Suku Jawa, Made dari Suku Bali, dan Edo dari Suku Papua berada dalam satu kelompok piket. Hal ini menunjukkan Indonesia memiliki keberagaman ....",
+      "pilihan": {
+        "A": "cuaca",
+        "B": "mata uang",
+        "C": "jenis kendaraan",
+        "D": "suku bangsa dan budaya"
+      },
+      "kunci": "D",
+      "pembahasan": "Jawa, Bali, dan Papua adalah contoh keberagaman suku bangsa di Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-3-1-pg-17",
+      "indikator": "Menyelesaikan perbedaan pendapat saat kerja kelompok",
+      "soal": "Saat kerja kelompok menghias kelas, Budi ingin memakai kertas merah sedangkan Dayu ingin memakai kertas biru. Cara terbaik menyelesaikan perbedaan tersebut adalah ....",
+      "pilihan": {
+        "A": "bermusyawarah dengan tenang dan memadukan kertas merah serta biru agar indah",
+        "B": "Budi membuang kertas milik Dayu keluar kelas",
+        "C": "tidak jadi mengerjakan tugas kelompok sama sekali",
+        "D": "beradu mulut sampai bel pulang berbunyi"
+      },
+      "kunci": "A",
+      "pembahasan": "Musyawarah dan saling menghargai pendapat menghasilkan keputusan adil bagi semua.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-3-1-pg-18",
+      "indikator": "Menolak tindakan perundungan karena logat bahasa",
+      "soal": "Ada murid pindahan baru dari luar pulau Jawa yang logat bicaranya terdengar berbeda. Sebagai ketua kelas yang baik, sikapmu adalah ....",
+      "pilihan": {
+        "A": "menirukan logatnya untuk bahan tertawaan kelas",
+        "B": "menyambut ramah, mengajaknya berkenalan, dan mencegah teman lain mengejeknya",
+        "C": "melarangnya berbicara saat diskusi kelas",
+        "D": "membiarkannya duduk sendirian di pojok belakang"
+      },
+      "kunci": "B",
+      "pembahasan": "Menyambut teman baru dengan ramah tanpa mengejek logat daerahnya adalah teladan Bhinneka Tunggal Ika.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-3-1-pg-19",
+      "indikator": "Menghubungkan keberagaman dengan kekuatan persatuan",
+      "soal": "Pepatah mengatakan \"Bersatu kita teguh, bercerai kita runtuh\". Makna pepatah ini bagi siswa kelas 2 adalah ....",
+      "pilihan": {
+        "A": "siswa harus selalu memakai baju yang sama persis warnanya",
+        "B": "anak kelas 2 tidak boleh berbicara dengan siswa kelas lain",
+        "C": "jika kita rukun meski berbeda-beda, pekerjaan berat menjadi ringan dan kelas menjadi kuat",
+        "D": "jika berbeda pendapat maka harus berhenti berteman"
+      },
+      "kunci": "C",
+      "pembahasan": "Persatuan dalam keberagaman membuat kelompok menjadi kuat, rukun, dan pekerjaan cepat selesai.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-3-1-pg-20",
+      "indikator": "Menyimpulkan tujuan mengenal identitas teman",
+      "soal": "Mengapa penting bagi kita mengenal nama, kesukaan, dan agama teman-teman di kelas?",
+      "pilihan": {
+        "A": "Agar bisa memilih teman yang kaya saja",
+        "B": "Supaya mudah mencari kesalahan teman",
+        "C": "Supaya tahu makanan siapa yang boleh diambil tanpa izin",
+        "D": "Agar tumbuh rasa saling menyayangi, menghargai, dan berhati-hati menjaga perasaan teman"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengenal perbedaan teman menumbuhkan empati, rasa hormat, dan mencegah salah paham.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-3-1-ur-1",
+      "indikator": "Menulis kembali arti Bhinneka Tunggal Ika",
+      "soal": "Tuliskan kembali bunyi dan arti dari semboyan negara Indonesia \"Bhinneka Tunggal Ika\"!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Bhinneka Tunggal Ika artinya \"Berbeda-beda tetapi tetap satu jua\".",
+      "pedoman": "Arti tepat = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-2",
+      "indikator": "Menuliskan arti keberagaman dan toleransi",
+      "soal": "Tuliskan kembali arti dari keberagaman dan arti dari toleransi!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Keberagaman adalah perbedaan yang dimiliki manusia (ciri fisik, hobi, suku, agama). Toleransi adalah sikap saling menghormati dan menghargai perbedaan tersebut.",
+      "pedoman": "Keberagaman (5) + toleransi (5)."
+    },
+    {
+      "id": "pancasila-3-1-ur-3",
+      "indikator": "Menuliskan 6 agama resmi dan tempat ibadahnya",
+      "soal": "Tuliskan keenam agama resmi di Indonesia beserta nama tempat ibadahnya masing-masing!",
+      "tulisKembali": true,
+      "jumlahGaris": 5,
+      "skor": 10,
+      "kunci": "1) Islam: Masjid/Musala, 2) Kristen Protestan: Gereja, 3) Katolik: Gereja, 4) Hindu: Pura, 5) Buddha: Wihara, 6) Konghucu: Klenteng.",
+      "pedoman": "Lengkap 6 pasang = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-4",
+      "indikator": "Menuliskan hari besar keagamaan di Indonesia",
+      "soal": "Tuliskan nama hari besar keagamaan bagi umat Islam, Kristen/Katolik, Hindu, Buddha, dan Konghucu!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Islam: Idulfitri/Iduladha; Kristen & Katolik: Natal/Paskah; Hindu: Nyepi; Buddha: Waisak; Konghucu: Imlek.",
+      "pedoman": "Satu agama benar = 2 poin (total 10)."
+    },
+    {
+      "id": "pancasila-3-1-ur-5",
+      "indikator": "Menyebutkan 3 contoh keragaman teman di kelas",
+      "soal": "Sebutkan tiga contoh perbedaan (keberagaman) yang ada di antara teman-temanmu di kelas 2!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Perbedaan hobi/kegemaran, 2) Perbedaan ciri fisik (tinggi badan/jenis rambut), 3) Perbedaan suku bangsa atau agama.",
+      "pedoman": "Tiga contoh perbedaan yang santun = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-6",
+      "indikator": "Menuliskan 3 manfaat hidup rukun",
+      "soal": "Tuliskan tiga manfaat hidup rukun bersama teman meski memiliki perbedaan!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Memiliki banyak teman, 2) Suasana belajar menjadi damai dan nyaman, 3) Pekerjaan bersama cepat selesai tanpa bertengkar.",
+      "pedoman": "Tiga manfaat tepat = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-7",
+      "indikator": "Menunjukkan sikap terhadap teman berbeda hobi",
+      "soal": "Temanmu suka bermain layang-layang sedangkan kamu suka bermain bola. Bagaimana sikapmu agar tetap rukun?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menghargai hobi teman, tidak mengejek permainannya, dan bisa bermain bergantian dengan adil.",
+      "pedoman": "Menghargai + bermain bergantian = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-8",
+      "indikator": "Menjelaskan sikap terhadap siswa pindahan",
+      "soal": "Bagaimana sikapmu jika ada teman baru dari luar daerah yang cara berbicaranya berbeda?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menyambut dengan ramah, mau mengajaknya bermain, dan tidak mengejek logat bicaranya.",
+      "pedoman": "Ramah dan tidak mengejek = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-9",
+      "indikator": "Menyebutkan contoh toleransi di lingkungan rumah",
+      "soal": "Berikan dua contoh sikap toleransi kepada tetangga yang berbeda agama!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Menjaga ketenangan saat tetangga sedang beribadah, mengucapkan salam atau selamat hari raya dengan sopan, dan tetap saling membantu jika ada kerja bakti.",
+      "pedoman": "Dua contoh sikap toleransi tepat = skor 10."
+    },
+    {
+      "id": "pancasila-3-1-ur-10",
+      "indikator": "Menjelaskan akibat jika tidak saling menghargai",
+      "soal": "Apa akibat yang terjadi di sekolah jika siswa saling mengejek perbedaan fisik atau suku?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Terjadi pertengkaran, teman menjadi sedih dan sakit hati, serta suasana kelas tidak nyaman.",
+      "pedoman": "Menyebutkan pertengkaran/sakit hati/tidak nyaman = skor 10."
+    }
+  ]
+}

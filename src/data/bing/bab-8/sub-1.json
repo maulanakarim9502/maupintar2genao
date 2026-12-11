@@ -1,0 +1,542 @@
+{
+  "id": "bing-8-1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris (Opsional)",
+  "babNo": 8,
+  "babJudul": "The Elephant Is Big",
+  "subBabNo": 1,
+  "subBabJudul": "Animals and Their Sizes (Hewan dan Ukurannya)",
+  "verifikasi": true,
+  "cp": [
+    "CP Bahasa Inggris Fase A (Menyimak–Berbicara dan Membaca–Memirsa)"
+  ],
+  "atp": [
+    "Mengenal kosakata nama-nama hewan dalam Bahasa Inggris (elephant, mouse, cat, rabbit, tiger, lion, bird, duck, goat).",
+    "Mendeskripsikan ukuran dan sifat hewan menggunakan kata sifat (big, small, fat, thin, strong, fast, slow).",
+    "Membandingkan dua hewan berdasarkan ukuran tubuhnya dalam kalimat sederhana."
+  ],
+  "modulPorong": "Disusun sesuai My Next Words Grade 2 Unit 8, ATP Sidoarjo, dan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 2 – Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 8: The Elephant Is Big (Hal. 87–98)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Elephant & Mouse",
+      "arti": "Elephant = gajah (tubuhnya besar); Mouse = tikus (tubuhnya kecil).",
+      "contohKalimat": "The elephant is big, and the mouse is small."
+    },
+    {
+      "istilah": "Big & Small",
+      "arti": "Big artinya besar; Small artinya kecil.",
+      "contohKalimat": "A cow is big. An ant is small."
+    },
+    {
+      "istilah": "Fat & Thin",
+      "arti": "Fat artinya gemuk; Thin artinya kurus.",
+      "contohKalimat": "The duck is fat, while the stork is thin."
+    },
+    {
+      "istilah": "Tiger, Lion & Rabbit",
+      "arti": "Tiger = harimau; Lion = singa; Rabbit = kelinci.",
+      "contohKalimat": "The lion is strong. The rabbit is cute and fast."
+    },
+    {
+      "istilah": "Fast & Slow",
+      "arti": "Fast artinya cepat; Slow artinya lambat.",
+      "contohKalimat": "A horse is fast, but a turtle is slow."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu melihat gajah atau harimau di kebun binatang? Bagaimana ukuran tubuh gajah dibandingkan kucing?",
+    "Hewan apa yang berlari cepat dan hewan apa yang berjalan lambat?"
+  ],
+  "pengertian": "Pada Unit 8 \"The Elephant Is Big\", kita mengenal berbagai nama hewan (animals) dalam Bahasa Inggris dan mendeskripsikan ukuran serta ciri tubuhnya menggunakan kata sifat seperti big (besar), small (kecil), fat (gemuk), thin (kurus), strong (kuat), fast (cepat), dan slow (lambat).",
+  "contohNyata": [
+    "Saat berkunjung ke Kebun Binatang Surabaya bersama keluarga dari Porong: \"Look! The elephant is big, and the bird is small.\"",
+    "Melihat kuda dan kura-kura: \"The horse is fast, but the turtle is slow.\"",
+    "Mengamati kucing peliharaan di rumah: \"I have a cat. My cat is fat and cute.\"",
+    "Kalimat tanya jawab: \"Is the mouse big?\" -> \"No, it is not. It is small.\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Nama-Nama Hewan (Animals) dalam Bahasa Inggris"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Di sekitar kita dan di kebun binatang terdapat berbagai macam hewan dengan ukuran tubuh yang berbeda-beda. Ada hewan yang bertubuh sangat besar seperti gajah, ada pula yang kecil seperti burung dan tikus."
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kosakata Hewan dan Ukuran/Ciri Tubuhnya",
+      "header": [
+        "Nama Hewan",
+        "Arti",
+        "Ukuran / Ciri Umum",
+        "Contoh Kalimat"
+      ],
+      "rows": [
+        [
+          "Elephant",
+          "Gajah",
+          "Big & Strong",
+          "The elephant is big."
+        ],
+        [
+          "Mouse / Ant",
+          "Tikus / Semut",
+          "Small",
+          "The mouse is small."
+        ],
+        [
+          "Cat / Rabbit",
+          "Kucing / Kelinci",
+          "Cute / Fast",
+          "The rabbit is fast."
+        ],
+        [
+          "Lion / Tiger",
+          "Singa / Harimau",
+          "Strong & Fast",
+          "The lion is strong."
+        ],
+        [
+          "Duck / Cow",
+          "Bebek / Sapi",
+          "Fat / Big",
+          "The cow is big and fat."
+        ],
+        [
+          "Turtle / Snail",
+          "Kura-kura / Siput",
+          "Slow",
+          "The turtle is slow."
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat \"The + [Animal] + is + [Adjective]\""
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Cara Mendeskripsikan Satu Hewan dan Kata Ganti \"It\"",
+      "isi": "• Pola dasar: The [hewan] + is + [kata sifat]. Contoh: \"The tiger is strong.\"\n• Untuk hewan (satu ekor), kata gantinya adalah \"It\" (bukan He/She). Contoh: \"Look at the bird! It is small.\"\n• Pasangan lawan kata ukuran hewan: big (besar) >< small (kecil), fat (gemuk) >< thin (kurus), fast (cepat) >< slow (lambat)."
+    }
+  ],
+  "hafalkan": [
+    "Elephant = gajah, Lion = singa, Tiger = harimau, Rabbit = kelinci, Mouse = tikus.",
+    "Bird = burung, Duck = bebek, Cat = kucing, Goat = kambing, Turtle = kura-kura.",
+    "Big = besar >< Small = kecil; Fat = gemuk >< Thin = kurus.",
+    "Fast = cepat >< Slow = lambat; Strong = kuat.",
+    "Kata ganti untuk satu ekor hewan adalah \"It\" (contoh: It is a big elephant)."
+  ],
+  "tahukahKamu": "Gajah (elephant) adalah hewan darat terbesar di dunia, sedangkan cheetah adalah hewan darat pelari paling cepat (the fastest land animal)!",
+  "rangkuman": [
+    "Unit 8 mengajarkan nama-nama hewan dan kata sifat ukuran serta kecepatan dalam Bahasa Inggris.",
+    "Gunakan \"The [animal] is [adjective]\" atau \"It is [adjective]\" untuk satu ekor hewan.",
+    "Pasangan antonim penting: big >< small, fat >< thin, dan fast >< slow."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bing_keluarga_hewan_1796984352390.jpg",
+      "caption": "Ilustrasi anggota keluarga ramah dan berbagai hewan dengan ciri ukuran tubuhnya.",
+      "alt": "Ilustrasi keluarga Indonesia dan hewan seperti gajah, jerapah, dan kucing",
+      "prompt": "Clean flat vector illustration on pure white background showing a cheerful family and friendly animals like an elephant, giraffe, and cat for Grade 2 English learning",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-8-1-pg-1",
+      "indikator": "Menyebutkan arti kata elephant",
+      "soal": "\"The elephant is big.\" Arti kata \"elephant\" adalah ....",
+      "pilihan": {
+        "A": "gajah",
+        "B": "singa",
+        "C": "jerapah",
+        "D": "kelinci"
+      },
+      "kunci": "A",
+      "pembahasan": "Elephant berarti gajah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-2",
+      "indikator": "Menentukan ukuran kata sifat big dan small",
+      "soal": "Gajah bertubuh besar, sedangkan tikus bertubuh kecil. Kata \"kecil\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "big",
+        "B": "small",
+        "C": "fat",
+        "D": "strong"
+      },
+      "kunci": "B",
+      "pembahasan": "Small berarti kecil, lawan kata dari big (besar).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-3",
+      "indikator": "Menyebutkan arti kata tiger",
+      "soal": "Nama hewan buas berbelang oranye dan hitam yang disebut \"tiger\" dalam Bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "singa",
+        "B": "kambing",
+        "C": "harimau",
+        "D": "bebek"
+      },
+      "kunci": "C",
+      "pembahasan": "Tiger berarti harimau, sedangkan lion berarti singa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-4",
+      "indikator": "Menentukan bahasa Inggris kelinci",
+      "soal": "Hewan bertelinga panjang yang suka makan wortel dan melompat adalah kelinci, yaitu ....",
+      "pilihan": {
+        "A": "cat",
+        "B": "duck",
+        "C": "mouse",
+        "D": "rabbit"
+      },
+      "kunci": "D",
+      "pembahasan": "Rabbit berarti kelinci.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-5",
+      "indikator": "Menentukan lawan kata fat",
+      "soal": "Lawan kata (antonim) dari kata sifat \"fat\" (gemuk) adalah ....",
+      "pilihan": {
+        "A": "thin",
+        "B": "big",
+        "C": "fast",
+        "D": "strong"
+      },
+      "kunci": "A",
+      "pembahasan": "Fat (gemuk) berlawanan arti dengan thin (kurus).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-6",
+      "indikator": "Menentukan sifat kura-kura (slow)",
+      "soal": "Kura-kura berjalan dengan lambat. Kalimat Bahasa Inggris yang tepat adalah: \"The turtle is ....\"",
+      "pilihan": {
+        "A": "fast",
+        "B": "slow",
+        "C": "big",
+        "D": "strong"
+      },
+      "kunci": "B",
+      "pembahasan": "Slow artinya lambat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-7",
+      "indikator": "Menentukan sifat harimau/singa (strong)",
+      "soal": "\"The lion is strong.\" Arti kata \"strong\" adalah ....",
+      "pilihan": {
+        "A": "lemah",
+        "B": "kecil",
+        "C": "kuat",
+        "D": "lambat"
+      },
+      "kunci": "C",
+      "pembahasan": "Strong berarti kuat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-8",
+      "indikator": "Menyebutkan bahasa Inggris bebek",
+      "soal": "Hewan yang suka berenang di kolam dan bersuara kwek-kwek dalam Bahasa Inggris disebut ....",
+      "pilihan": {
+        "A": "cat",
+        "B": "bird",
+        "C": "goat",
+        "D": "duck"
+      },
+      "kunci": "D",
+      "pembahasan": "Duck berarti bebek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-8-1-pg-9",
+      "indikator": "Menggunakan kata ganti It untuk hewan",
+      "soal": "Lengkapi kalimat berikut: \"Look at the cat! ... is fat and cute.\"",
+      "pilihan": {
+        "A": "It",
+        "B": "He",
+        "C": "They",
+        "D": "We"
+      },
+      "kunci": "A",
+      "pembahasan": "Kata ganti standar untuk satu ekor hewan dalam Bahasa Inggris adalah \"It\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-10",
+      "indikator": "Membandingkan dua hewan berdasarkan ukuran",
+      "soal": "A cow is big, but a mouse is .... Kata yang tepat melengkapi kalimat adalah ....",
+      "pilihan": {
+        "A": "fat",
+        "B": "small",
+        "C": "strong",
+        "D": "tall"
+      },
+      "kunci": "B",
+      "pembahasan": "Sapi (cow) besar, sedangkan tikus (mouse) kecil (small).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-11",
+      "indikator": "Menentukan lawan kata fast",
+      "soal": "A horse runs fast, while a snail moves .... Lawan kata \"fast\" adalah ....",
+      "pilihan": {
+        "A": "big",
+        "B": "thin",
+        "C": "slow",
+        "D": "small"
+      },
+      "kunci": "C",
+      "pembahasan": "Fast (cepat) adalah lawan kata dari slow (lambat).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-12",
+      "indikator": "Menyusun kata acak tentang hewan",
+      "soal": "Susunlah kata berikut menjadi kalimat yang benar: \"small - The - bird - is\".",
+      "pilihan": {
+        "A": "Small is the bird.",
+        "B": "Bird the is small.",
+        "C": "Is the bird small.",
+        "D": "The bird is small."
+      },
+      "kunci": "D",
+      "pembahasan": "Urutan yang benar adalah: The bird is small.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-13",
+      "indikator": "Menjawab pertanyaan Yes/No tentang ukuran hewan",
+      "soal": "Rani: \"Is the ant big?\"\nBimo: \"No, it is not. It is ....\"",
+      "pilihan": {
+        "A": "small",
+        "B": "fat",
+        "C": "strong",
+        "D": "tall"
+      },
+      "kunci": "A",
+      "pembahasan": "Semut (ant) tidak besar, ukurannya kecil (small).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-14",
+      "indikator": "Mengelompokkan hewan bertubuh besar",
+      "soal": "Manakah pasangan hewan yang sama-sama bertubuh besar (big)?",
+      "pilihan": {
+        "A": "mouse and ant",
+        "B": "elephant and cow",
+        "C": "bird and cat",
+        "D": "duck and rabbit"
+      },
+      "kunci": "B",
+      "pembahasan": "Elephant (gajah) dan cow (sapi) sama-sama bertubuh besar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-15",
+      "indikator": "Menentukan kata kerja to be untuk satu hewan",
+      "soal": "\"The goat ... thin.\" To be yang benar untuk melengkapi kalimat tersebut adalah ....",
+      "pilihan": {
+        "A": "am",
+        "B": "are",
+        "C": "is",
+        "D": "were"
+      },
+      "kunci": "C",
+      "pembahasan": "Satu ekor kambing (the goat) merupakan subjek tunggal sehingga memakai \"is\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-16",
+      "indikator": "Menerjemahkan kalimat Bahasa Inggris tentang hewan",
+      "soal": "Arti kalimat \"The rabbit is fast, but the turtle is slow\" adalah ....",
+      "pilihan": {
+        "A": "Kelinci itu besar, tetapi kura-kura itu kecil.",
+        "B": "Kelinci itu lambat, tetapi kura-kura itu cepat.",
+        "C": "Kelinci itu kurus, tetapi kura-kura itu gemuk.",
+        "D": "Kelinci itu cepat, tetapi kura-kura itu lambat."
+      },
+      "kunci": "D",
+      "pembahasan": "Fast = cepat, slow = lambat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-8-1-pg-17",
+      "indikator": "Memahami bacaan pendek tentang kebun binatang",
+      "soal": "Bacalah teks singkat berikut:\n\"Today I go to the zoo. I see an elephant. It is big and strong. Beside it, there is a small mouse.\"\nHewan manakah yang berukuran kecil menurut teks?",
+      "pilihan": {
+        "A": "The mouse",
+        "B": "The elephant",
+        "C": "The zoo",
+        "D": "The lion"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat terakhir berbunyi \"there is a small mouse\" (ada tikus kecil).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-8-1-pg-18",
+      "indikator": "Memilih kalimat deskripsi yang logis dan benar",
+      "soal": "Manakah pernyataan dalam Bahasa Inggris di bawah ini yang BENAR menurut kenyataan ukuran hewan?",
+      "pilihan": {
+        "A": "The mouse is bigger than the elephant.",
+        "B": "The elephant is big, and the ant is small.",
+        "C": "The turtle is very fast.",
+        "D": "The tiger is small and weak."
+      },
+      "kunci": "B",
+      "pembahasan": "Gajah memang besar (big) dan semut kecil (small).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-8-1-pg-19",
+      "indikator": "Melengkapi dialog tanya jawab ciri hewan",
+      "soal": "A: \"What animal is big and has a long trunk?\"\nB: \"It is ....\"",
+      "pilihan": {
+        "A": "a duck",
+        "B": "a cat",
+        "C": "an elephant",
+        "D": "a mouse"
+      },
+      "kunci": "C",
+      "pembahasan": "Hewan besar yang memiliki belalai panjang (long trunk) adalah gajah (an elephant).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-8-1-pg-20",
+      "indikator": "Mengoreksi pasangan lawan kata hewan",
+      "soal": "Di antara pasangan kata sifat di bawah ini, manakah yang BUKAN pasangan lawan kata yang tepat?",
+      "pilihan": {
+        "A": "big >< small",
+        "B": "fat >< thin",
+        "C": "fast >< slow",
+        "D": "big >< strong"
+      },
+      "kunci": "D",
+      "pembahasan": "Big (besar) bukan lawan kata dari strong (kuat); lawan kata big adalah small.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-8-1-ur-1",
+      "indikator": "Menulis kembali lima nama hewan Bahasa Inggris",
+      "soal": "Tuliskan kembali lima nama hewan dalam Bahasa Inggris beserta artinya dalam Bahasa Indonesia!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Elephant = gajah, 2) Lion = singa, 3) Tiger = harimau, 4) Rabbit = kelinci, 5) Mouse = tikus (atau cat/duck/bird).",
+      "pedoman": "Lima hewan + arti tepat = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-2",
+      "indikator": "Menulis kembali tiga pasang lawan kata sifat hewan",
+      "soal": "Tuliskan kembali tiga pasang lawan kata sifat untuk mendeskripsikan hewan dalam Bahasa Inggris!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Big >< Small, 2) Fat >< Thin, 3) Fast >< Slow.",
+      "pedoman": "Tiga pasang antonim tepat = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-3",
+      "indikator": "Menulis kembali kalimat deskripsi gajah dan tikus",
+      "soal": "Tuliskan kembali dua kalimat Bahasa Inggris yang menggambarkan ukuran gajah dan tikus!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The elephant is big. The mouse is small.",
+      "pedoman": "Dua kalimat lengkap dan tepat = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-4",
+      "indikator": "Menyusun kembali kata acak tentang ukuran hewan",
+      "soal": "Susunlah dan tuliskan kembali kata acak berikut: \"is - The - lion - strong\".",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The lion is strong.",
+      "pedoman": "Urutan dan kapitalisasi benar = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-5",
+      "indikator": "Menulis kembali terjemahan kalimat Bahasa Inggris",
+      "soal": "Salin dan tuliskan artinya dalam Bahasa Indonesia: \"The rabbit is fast, and the turtle is slow.\"",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kelinci itu cepat, dan kura-kura itu lambat.",
+      "pedoman": "Terjemahan akurat = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-6",
+      "indikator": "Menulis kembali kata ganti untuk satu ekor hewan",
+      "soal": "Tuliskan kembali kata ganti yang dipakai untuk satu ekor hewan dalam Bahasa Inggris dan buat satu contoh kalimatnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kata gantinya adalah \"It\". Contoh: It is a big elephant (atau It is small).",
+      "pedoman": "Menyebut \"It\" (5) + contoh kalimat (5) = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-7",
+      "indikator": "Memilih kata sifat big atau small untuk hewan",
+      "soal": "Isilah dengan \"big\" atau \"small\": (a) An ant is .... (b) A cow is ....",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "(a) An ant is small. (b) A cow is big.",
+      "pedoman": "Dua isian benar = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-8",
+      "indikator": "Menerjemahkan kalimat ke Bahasa Inggris",
+      "soal": "Terjemahkan ke dalam Bahasa Inggris: \"Bebek itu gemuk.\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The duck is fat.",
+      "pedoman": "Kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-9",
+      "indikator": "Menjawab pertanyaan Yes/No tentang hewan",
+      "soal": "Jawablah pertanyaan ini: \"Is the tiger strong?\" (Jawab dengan benar dalam Bahasa Inggris)",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Yes, it is.",
+      "pedoman": "Yes, it is = skor 10."
+    },
+    {
+      "id": "bing-8-1-ur-10",
+      "indikator": "Membedakan ukuran dua hewan dalam satu kalimat",
+      "soal": "Buatlah satu kalimat perbandingan sederhana antara gajah dan semut dalam Bahasa Inggris!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "The elephant is big, but the ant is small.",
+      "pedoman": "Kalimat logis dan tata bahasa benar = skor 10."
+    }
+  ]
+}

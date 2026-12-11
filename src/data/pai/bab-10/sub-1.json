@@ -1,0 +1,514 @@
+{
+  "id": "pai-10-1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 10,
+  "babJudul": "Asyiknya Belajar Kisah Teladan",
+  "subBabNo": 1,
+  "subBabJudul": "Kisah Teladan Nabi Ibrahim a.s.",
+  "verifikasi": true,
+  "agama": "islam",
+  "cp": [
+    "Elemen Sejarah Peradaban Islam Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menceritakan latar belakang kehidupan Nabi Ibrahim a.s. dan gelar mulianya.",
+    "Menjelaskan kecerdasan Nabi Ibrahim a.s. dalam mencari Tuhan melalui pengamatan bintang, bulan, dan matahari.",
+    "Menjelaskan keberanian Nabi Ibrahim a.s. berdakwah kepada Raja Namrud serta mukjizat api menjadi dingin.",
+    "Meneladani sifat jujur, kritis, berani, taat kepada Allah, serta semangat berkurban bersama Nabi Ismail a.s."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas II",
+      "penulis": "A. Zainal Abidin & Siti Kusrini",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Bab 10 (Hal. 217–240)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Khalilullah",
+      "arti": "Kekasih Allah Swt. (gelar mulia bagi Nabi Ibrahim a.s.).",
+      "contohKalimat": "Karena keteguhan imannya, Nabi Ibrahim a.s. mendapat gelar Khalilullah."
+    },
+    {
+      "istilah": "Abul Anbiya",
+      "arti": "Bapak para nabi, karena banyak nabi lahir dari keturunan Nabi Ibrahim a.s.",
+      "contohKalimat": "Nabi Ismail, Nabi Ishaq, hingga Nabi Muhammad saw. adalah keturunan Abul Anbiya."
+    },
+    {
+      "istilah": "Berhala",
+      "arti": "Patung batu atau kayu yang disembah sebagai tuhan oleh kaum musyrik zaman dahulu.",
+      "contohKalimat": "Nabi Ibrahim a.s. menasihati ayahnya Azar agar tidak membuat dan menyembah berhala."
+    },
+    {
+      "istilah": "Mukjizat",
+      "arti": "Kejadian luar biasa yang diberikan Allah Swt. hanya kepada nabi dan rasul.",
+      "contohKalimat": "Api besar Raja Namrud menjadi dingin adalah mukjizat Nabi Ibrahim a.s."
+    },
+    {
+      "istilah": "Ulul Azmi",
+      "arti": "Lima rasul pilihan yang memiliki kesabaran dan keteguhan hati luar biasa.",
+      "contohKalimat": "Nabi Ibrahim a.s. termasuk salah satu dari lima rasul Ulul Azmi."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa berhala dari batu tidak pantas disebut sebagai Tuhan?",
+    "Bagaimana sikap kita jika diajak melakukan perbuatan salah meski banyak orang melakukannya?"
+  ],
+  "pengertian": "Nabi Ibrahim a.s. adalah rasul pilihan bergelar Khalilullah (kekasih Allah) dan Abul Anbiya (bapak para nabi). Beliau menjadi teladan karena kecerdasannya mencari kebenaran tentang Allah Yang Maha Esa, keberaniannya melawan penyembahan berhala Raja Namrud, dan ketaatannya menjalankan perintah Allah.",
+  "contohNyata": [
+    "Seperti Nabi Ibrahim a.s. yang suka mengamati bintang dan bulan, siswa kelas 2 rajin bertanya dan berpikir saat belajar sains dan agama.",
+    "Rafi berani mengingatkan temannya yang hendak memetik bunga taman sekolah karena berani membela kebenaran dengan santun.",
+    "Ketika kalah lomba lari, Budi tetap sabar dan tidak putus asa meneladani kesabaran Nabi Ibrahim a.s.",
+    "Saat Iduladha di Sidoarjo, keluarga Muslim meneladani pengorbanan Nabi Ibrahim a.s. dan Nabi Ismail a.s. dengan berkurban."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Pencarian Tuhan oleh Nabi Ibrahim a.s."
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Nabi Ibrahim lahir di Negeri Babilonia pada masa Raja Namrud yang zalim, sedangkan ayahnya Azar bekerja sebagai pembuat patung berhala. Sejak kecil, beliau berpikir kritis dan menolak menyembah patung batu karena patung tidak bisa melihat, berbicara, ataupun menolong manusia."
+    },
+    {
+      "tipe": "daftar",
+      "judul": "Langkah Cerdas Nabi Ibrahim a.s. Mengamati Alam:",
+      "items": [
+        "Melihat bintang di malam hari: saat bintang tenggelam, Ibrahim sadar bintang bukan Tuhan.",
+        "Melihat bulan purnama yang terang: saat bulan menghilang menjelang pagi, bulan juga bukan Tuhan.",
+        "Melihat matahari yang besar dan terang: saat matahari terbenam di sore hari, matahari pun bukan Tuhan.",
+        "Kesimpulan mulia: Tuhan sejati hanyalah Allah Swt. yang menciptakan langit, bumi, bintang, bulan, dan matahari."
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Keberanian dan Mukjizat Api Menjadi Dingin"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Nabi Ibrahim menghancurkan berhala-berhala kecil untuk menyadarkan kaumnya dan menyisakan satu patung terbesar dengan kapak di lehernya. Ketika Raja Namrud menghukumnya dengan membakar di api besar, Allah Swt. memberi mukjizat sehingga api menjadi dingin dan menyelamatkannya."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "3. Ketaatan Berkurban Bersama Nabi Ismail a.s."
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Keteladanan Keluarga Nabi Ibrahim a.s.",
+      "isi": "Allah Swt. menguji ketaatan Nabi Ibrahim a.s. dan putranya Nabi Ismail a.s. melalui perintah berkurban dalam mimpi. Keduanya ikhlas mematuhi perintah Allah, hingga akhirnya Allah Swt. mengganti Nabi Ismail dengan seekor sembelihan domba yang besar. Peristiwa ini menjadi awal ibadah kurban setiap Iduladha."
+    }
+  ],
+  "hafalkan": [
+    "Nabi Ibrahim a.s. bergelar Khalilullah (kekasih Allah) dan Abul Anbiya (bapak para nabi).",
+    "Ayah Nabi Ibrahim a.s. bernama Azar (pembuat berhala), dan raja zalim pada zamannya adalah Raja Namrud.",
+    "Bintang, bulan, dan matahari semuanya terbenam, sehingga bukan Tuhan; Tuhan sejati adalah Allah Swt.",
+    "Mukjizat Nabi Ibrahim a.s.: diselamatkan Allah Swt. dari api besar Raja Namrud karena api menjadi dingin.",
+    "Sikap teladan Nabi Ibrahim a.s.: rajin berpikir kritis mencari kebenaran, berani membela kebenaran, santun berdakwah, dan taat berkurban."
+  ],
+  "tahukahKamu": "Bersama putranya Nabi Ismail a.s., Nabi Ibrahim a.s. juga meninggikan bangunan Ka'bah di Kota Makkah yang kini menjadi kiblat salat seluruh umat Islam di dunia.",
+  "rangkuman": [
+    "Nabi Ibrahim a.s. menggunakan akalnya untuk mengenal Allah Yang Maha Esa sebagai Pencipta alam.",
+    "Allah selalu menolong hamba-Nya yang berani membela kebenaran seperti mukjizat api menjadi dingin.",
+    "Ketaatan Nabi Ibrahim a.s. dan Nabi Ismail a.s. melahirkan syariat ibadah kurban di hari raya Iduladha."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pai_doa_salat_1796984351013.jpg",
+      "caption": "Anak-anak SD belajar mengaji, berzikir, dan berdoa dengan tertib sesuai ajaran Islam.",
+      "alt": "Ilustrasi anak muslim Indonesia membaca Al-Quran, berzikir, dan berdoa dengan khusyuk",
+      "prompt": "Clean flat vector illustration on pure white background of Indonesian grade 2 Muslim boy and girl praying and reading Quran neatly",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pai-10-1-pg-1",
+      "indikator": "Menyebutkan gelar Khalilullah Nabi Ibrahim a.s.",
+      "soal": "Gelar mulia bagi Nabi Ibrahim a.s. yang artinya \"Kekasih Allah\" adalah ....",
+      "pilihan": {
+        "A": "Khalilullah",
+        "B": "Kalimullah",
+        "C": "Habibullah",
+        "D": "Ruhullah"
+      },
+      "kunci": "A",
+      "pembahasan": "Nabi Ibrahim a.s. mendapat gelar Khalilullah yang artinya kekasih Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-2",
+      "indikator": "Menyebutkan arti gelar Abul Anbiya",
+      "soal": "Nabi Ibrahim a.s. disebut juga Abul Anbiya yang memiliki arti ....",
+      "pilihan": {
+        "A": "raja seluruh negeri",
+        "B": "bapak para nabi",
+        "C": "penjaga ka'bah",
+        "D": "pembuat perahu besar"
+      },
+      "kunci": "B",
+      "pembahasan": "Abul Anbiya berarti bapak para nabi karena banyak nabi lahir dari keturunan beliau.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-3",
+      "indikator": "Menyebutkan nama ayah Nabi Ibrahim a.s.",
+      "soal": "Ayah Nabi Ibrahim a.s. yang bekerja sebagai pembuat patung berhala bernama ....",
+      "pilihan": {
+        "A": "Namrud",
+        "B": "Fir'aun",
+        "C": "Azar",
+        "D": "Abrahah"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayah Nabi Ibrahim a.s. bernama Azar yang mahir memahat patung berhala.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-4",
+      "indikator": "Menyebutkan nama raja zalim pada masa Nabi Ibrahim a.s.",
+      "soal": "Raja sombong yang menentang dakwah Nabi Ibrahim a.s. dan menghukumnya dibakar api bernama Raja ....",
+      "pilihan": {
+        "A": "Jalut",
+        "B": "Thalut",
+        "C": "Qarun",
+        "D": "Namrud"
+      },
+      "kunci": "D",
+      "pembahasan": "Raja Namrud memimpin Babilonia dengan sombong dan memerintahkan pembakaran Nabi Ibrahim a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-5",
+      "indikator": "Menyebutkan mukjizat Nabi Ibrahim a.s.",
+      "soal": "Mukjizat yang Allah Swt. berikan saat Nabi Ibrahim a.s. dilempar ke kobaran api besar adalah ....",
+      "pilihan": {
+        "A": "api terasa dingin dan menyejukkan sehingga beliau selamat",
+        "B": "api berubah menjadi batu bata",
+        "C": "Nabi Ibrahim bisa terbang memakai sayap",
+        "D": "istana raja berubah menjadi danau"
+      },
+      "kunci": "A",
+      "pembahasan": "Allah memerintahkan api agar menjadi dingin dan membawa keselamatan bagi Nabi Ibrahim a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-6",
+      "indikator": "Menyebutkan benda langit yang diamati Nabi Ibrahim a.s.",
+      "soal": "Untuk membuktikan siapa Tuhan yang sebenarnya, Nabi Ibrahim a.s. mengamati benda langit berupa ....",
+      "pilihan": {
+        "A": "pelangi, awan, dan petir",
+        "B": "bintang, bulan, dan matahari",
+        "C": "gunung, sungai, dan batu",
+        "D": "komet dan hujan salju"
+      },
+      "kunci": "B",
+      "pembahasan": "Nabi Ibrahim mengamati bintang, bulan, dan matahari yang semuanya muncul lalu tenggelam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-7",
+      "indikator": "Menyebutkan putra Nabi Ibrahim a.s. dalam kisah kurban",
+      "soal": "Putra Nabi Ibrahim a.s. yang sangat taat ketika menerima perintah kurban dan bersama membangun Ka'bah adalah ....",
+      "pilihan": {
+        "A": "Nabi Yusuf a.s.",
+        "B": "Nabi Musa a.s.",
+        "C": "Nabi Ismail a.s.",
+        "D": "Nabi Daud a.s."
+      },
+      "kunci": "C",
+      "pembahasan": "Nabi Ismail a.s. bersama ayahandanya Nabi Ibrahim a.s. menunjukkan ketaatan luar biasa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-8",
+      "indikator": "Menyebutkan hewan pengganti dalam peristiwa kurban",
+      "soal": "Ketika Nabi Ibrahim dan Nabi Ismail ikhlas menjalankan perintah Allah, Allah mengganti Ismail dengan seekor ....",
+      "pilihan": {
+        "A": "kuda putih",
+        "B": "burung elang",
+        "C": "rusa tanduk emas",
+        "D": "domba besar (kibas)"
+      },
+      "kunci": "D",
+      "pembahasan": "Allah Swt. mengganti Nabi Ismail a.s. dengan seekor sembelihan domba yang besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-10-1-pg-9",
+      "indikator": "Menjelaskan alasan matahari bukan Tuhan",
+      "soal": "Mengapa Nabi Ibrahim a.s. menyimpulkan bahwa bintang, bulan, dan matahari bukanlah Tuhan?",
+      "pilihan": {
+        "A": "Karena semuanya berubah, muncul sementara, lalu tenggelam",
+        "B": "Karena ukurannya terlalu kecil untuk dilihat",
+        "C": "Karena tidak bisa bersinar di siang hari",
+        "D": "Karena takut kepada Raja Namrud"
+      },
+      "kunci": "A",
+      "pembahasan": "Tuhan Yang Maha Kuasa bersifat kekal dan tidak mungkin tenggelam atau hilang seperti matahari.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-10",
+      "indikator": "Menjelaskan strategi Nabi Ibrahim menyadarkan penyembah berhala",
+      "soal": "Setelah menghancurkan berhala-berhala kecil di tempat pemujaan, kapak Nabi Ibrahim a.s. dikalungkan di leher ....",
+      "pilihan": {
+        "A": "pintu istana kerajaan",
+        "B": "patung berhala yang paling besar",
+        "C": "pohon kurma di kebun",
+        "D": "kuda milik penjaga kota"
+      },
+      "kunci": "B",
+      "pembahasan": "Tujuannya agar kaumnya berpikir sendiri bahwa patung besar pun tidak mampu bergerak atau menjaga dirinya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-11",
+      "indikator": "Memahami sikap berdakwah kepada ayah",
+      "soal": "Meskipun ayahnya bernama Azar membuat patung berhala, Nabi Ibrahim a.s. menasihatinya dengan cara yang ....",
+      "pilihan": {
+        "A": "kasar dan membentak-bentak",
+        "B": "mengejek di depan tetangga",
+        "C": "santun, lemah lembut, dan penuh kasih sayang",
+        "D": "pergi meninggalkan tanpa berkata apa pun"
+      },
+      "kunci": "C",
+      "pembahasan": "Nabi Ibrahim selalu menggunakan kata-kata santun \"Wahai ayahku\" saat mengajak kepada kebenaran.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-12",
+      "indikator": "Mengenal bangunan suci yang dibangun Nabi Ibrahim dan Ismail",
+      "soal": "Bangunan suci kiblat umat Islam di Kota Makkah yang dibangun kembali oleh Nabi Ibrahim dan Nabi Ismail adalah ....",
+      "pilihan": {
+        "A": "Masjid Nabawi",
+        "B": "Masjid Al-Aqsa",
+        "C": "Candi Babilonia",
+        "D": "Ka'bah"
+      },
+      "kunci": "D",
+      "pembahasan": "Nabi Ibrahim a.s. dan Nabi Ismail a.s. bersama-sama meninggikan pondasi Ka'bah di Makkah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-13",
+      "indikator": "Mengenal kelompok rasul Ulul Azmi",
+      "soal": "Nabi Ibrahim a.s. termasuk golongan rasul yang memiliki keteguhan hati luar biasa yang disebut ....",
+      "pilihan": {
+        "A": "Ulul Azmi",
+        "B": "Khatamul Anbiya",
+        "C": "Ashabul Kahfi",
+        "D": "Khulafaur Rasyidin"
+      },
+      "kunci": "A",
+      "pembahasan": "Lima rasul Ulul Azmi ialah Nuh, Ibrahim, Musa, Isa, dan Muhammad saw.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-14",
+      "indikator": "Mengenal nama negeri asal Nabi Ibrahim a.s.",
+      "soal": "Pada masa mudanya, Nabi Ibrahim a.s. berdakwah menentang berhala di negeri ....",
+      "pilihan": {
+        "A": "Mesir",
+        "B": "Babilonia",
+        "C": "Yaman",
+        "D": "Andalusia"
+      },
+      "kunci": "B",
+      "pembahasan": "Nabi Ibrahim a.s. lahir dan mulai berdakwah di Babilonia pada masa Raja Namrud.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-15",
+      "indikator": "Menyebutkan sifat yang diteladani saat berdiskusi",
+      "soal": "Sikap cerdas Nabi Ibrahim a.s. dalam mengamati alam dan menanyakan kebenaran melatih kita untuk menjadi anak yang ....",
+      "pilihan": {
+        "A": "mudah percaya berita bohong tanpa berpikir",
+        "B": "malas bertanya kepada guru di kelas",
+        "C": "kritis, gemar belajar, dan selalu mencari kebenaran",
+        "D": "senang membantah orang tua dengan marah"
+      },
+      "kunci": "C",
+      "pembahasan": "Nabi Ibrahim gemar menggunakan akal sehat untuk mengenal keagungan ciptaan Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-16",
+      "indikator": "Menjelaskan arti mukjizat",
+      "soal": "Kejadian luar biasa seperti api yang terasa dingin hanya diberikan Allah Swt. kepada nabi dan rasul yang disebut ....",
+      "pilihan": {
+        "A": "sihir",
+        "B": "khayalan",
+        "C": "keberuntungan",
+        "D": "mukjizat"
+      },
+      "kunci": "D",
+      "pembahasan": "Mukjizat adalah kejadian luar biasa di luar kebiasaan akal manusia yang diberikan Allah kepada nabi/rasul.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-10-1-pg-17",
+      "indikator": "Menerapkan keberanian membela kebenaran di sekolah",
+      "soal": "Kamu melihat teman memetik bunga dan menginjak rumput taman sekolah padahal dilarang. Sikap meneladani keberanian santun Nabi Ibrahim adalah ....",
+      "pilihan": {
+        "A": "mengingatkannya dengan sopan bahwa bunga itu harus dirawat bersama",
+        "B": "ikut memetik semua bunga sebelum ketahuan guru",
+        "C": "memukul teman itu dengan penggaris kayu",
+        "D": "diam saja lalu ikut menertawakannya"
+      },
+      "kunci": "A",
+      "pembahasan": "Meneladani Nabi Ibrahim berarti berani mencegah hal salah dengan ucapan yang sopan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-10-1-pg-18",
+      "indikator": "Mengaitkan kisah kurban dengan kepedulian sosial",
+      "soal": "Hikmah ibadah kurban yang dicontohkan Nabi Ibrahim a.s. dan Nabi Ismail a.s. bagi masyarakat sekitar kita adalah ....",
+      "pilihan": {
+        "A": "mengumpulkan daging hanya untuk dimakan keluarga sendiri",
+        "B": "melatih keikhlasan beribadah dan berbagi kebahagiaan daging kepada tetangga serta fakir miskin",
+        "C": "memamerkan harga hewan ternak kepada teman",
+        "D": "membuang bagian daging yang tidak disukai"
+      },
+      "kunci": "B",
+      "pembahasan": "Kurban mengajarkan ketaatan kepada Allah Swt. dan kepedulian berbagi kepada sesama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-10-1-pg-19",
+      "indikator": "Menganalisis kesabaran Nabi Ibrahim saat diuji",
+      "soal": "Meskipun diusir dari negerinya dan diancam hukuman berat oleh Raja Namrud, Nabi Ibrahim tetap teguh menyembah Allah karena ....",
+      "pilihan": {
+        "A": "beliau memiliki pasukan tentara paling banyak",
+        "B": "beliau ingin merebut tahta istana Raja Namrud",
+        "C": "keyakinannya kepada kekuasaan Allah Swt. lebih besar daripada rasa takut kepada manusia",
+        "D": "ayahnya mendukung dakwahnya sejak awal"
+      },
+      "kunci": "C",
+      "pembahasan": "Iman yang kuat menjadikan Nabi Ibrahim a.s. tidak gentar menghadapi ancaman penguasa zalim.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-10-1-pg-20",
+      "indikator": "Menyimpulkan keteladanan Nabi Ibrahim saat menyembah Tuhan",
+      "soal": "Pelajaran paling penting dari kisah Nabi Ibrahim a.s. menghancurkan berhala yang terbuat dari batu adalah ....",
+      "pilihan": {
+        "A": "semua patung hiasan taman harus dirusak setiap hari",
+        "B": "kita boleh merusak barang milik teman secara diam-diam",
+        "C": "hanya manusia yang kuat membawa kapak yang menang",
+        "D": "benda mati buatan manusia tidak layak disembah karena hanya Allah Swt. Tuhan Yang Maha Esa"
+      },
+      "kunci": "D",
+      "pembahasan": "Inti ajaran seluruh nabi adalah tauhid: menyembah hanya Allah Swt., bukan patung atau benda mati.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-10-1-ur-1",
+      "indikator": "Menulis kembali dua gelar Nabi Ibrahim a.s.",
+      "soal": "Tuliskan kembali dua gelar mulia Nabi Ibrahim a.s. beserta arti masing-masing!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Khalilullah artinya Kekasih Allah Swt. 2) Abul Anbiya artinya Bapak para Nabi.",
+      "pedoman": "Khalilullah + arti (5), Abul Anbiya + arti (5)."
+    },
+    {
+      "id": "pai-10-1-ur-2",
+      "indikator": "Menuliskan nama ayah dan raja masa Nabi Ibrahim a.s.",
+      "soal": "Siapakah nama ayah Nabi Ibrahim a.s. dan siapa nama raja zalim yang memusuhinya?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Ayah Nabi Ibrahim bernama Azar (pembuat berhala), sedangkan raja zalim yang menghukumnya bernama Raja Namrud.",
+      "pedoman": "Azar (5) + Raja Namrud (5)."
+    },
+    {
+      "id": "pai-10-1-ur-3",
+      "indikator": "Menceritakan pencarian Tuhan lewat benda langit",
+      "soal": "Sebutkan tiga benda langit yang diamati Nabi Ibrahim a.s. dan mengapa ketiganya bukan Tuhan!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Bintang, bulan, dan matahari. Ketiganya bukan Tuhan karena muncul sementara lalu tenggelam atau menghilang, sedangkan Tuhan bersifat kekal.",
+      "pedoman": "Menyebutkan 3 benda langit (5) + alasan tenggelam/tidak kekal (5)."
+    },
+    {
+      "id": "pai-10-1-ur-4",
+      "indikator": "Menuliskan mukjizat Nabi Ibrahim a.s.",
+      "soal": "Tuliskan kembali mukjizat luar biasa yang Allah Swt. berikan ketika Nabi Ibrahim a.s. dibakar oleh Raja Namrud!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Allah Swt. menjadikan api yang sangat panas itu dingin dan menyelamatkan Nabi Ibrahim a.s. sehingga tubuhnya tidak terbakar sedikit pun.",
+      "pedoman": "Api menjadi dingin dan menyelamatkan Nabi Ibrahim = skor 10."
+    },
+    {
+      "id": "pai-10-1-ur-5",
+      "indikator": "Menuliskan peristiwa kurban bersama Nabi Ismail a.s.",
+      "soal": "Ceritakan secara singkat ketaatan Nabi Ibrahim a.s. dan putranya Nabi Ismail a.s. yang menjadi asal ibadah kurban!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "Allah menguji Nabi Ibrahim untuk mengurbankan Nabi Ismail. Keduanya ikhlas taat pada perintah Allah, lalu Allah mengganti Ismail dengan seekor domba besar.",
+      "pedoman": "Ketaatan keduanya (5) + diganti domba (5)."
+    },
+    {
+      "id": "pai-10-1-ur-6",
+      "indikator": "Menyebutkan sikap teladan Nabi Ibrahim a.s.",
+      "soal": "Tuliskan empat sikap terpuji Nabi Ibrahim a.s. yang dapat diteladani siswa kelas 2!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Cerdas dan suka berpikir mencari kebenaran, 2) Berani membela kebenaran, 3) Santun berbicara kepada orang tua, 4) Sabar dan taat menjalankan perintah Allah.",
+      "pedoman": "Empat sifat teladan benar = skor 10."
+    },
+    {
+      "id": "pai-10-1-ur-7",
+      "indikator": "Menjelaskan mengapa berhala tidak pantas disembah",
+      "soal": "Mengapa patung berhala yang dibuat manusia tidak pantas disembah?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Karena patung adalah benda mati buatan tangan manusia yang tidak bisa mendengar, melihat, berbicara, atau menolong dirinya sendiri.",
+      "pedoman": "Menjelaskan benda mati tidak berdaya = skor 10."
+    },
+    {
+      "id": "pai-10-1-ur-8",
+      "indikator": "Menuliskan nama bangunan kiblat di Makkah",
+      "soal": "Apa nama bangunan suci di Kota Makkah yang ditinggikan bersama oleh Nabi Ibrahim a.s. dan Nabi Ismail a.s.?",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Ka'bah (Baitullah) di Masjidil Haram, Kota Makkah.",
+      "pedoman": "Menyebutkan Ka'bah = skor 10."
+    },
+    {
+      "id": "pai-10-1-ur-9",
+      "indikator": "Menerapkan keberanian santun di kelas",
+      "soal": "Bagaimana caramu meneladani keberanian Nabi Ibrahim a.s. ketika ada teman berbuat curang atau merusak fasilitas kelas?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Berani menegur dan mengingatkan teman dengan kata-kata yang sopan serta melaporkan kepada guru jika diperlukan.",
+      "pedoman": "Tegur sopan/berani membela kebenaran = skor 10."
+    },
+    {
+      "id": "pai-10-1-ur-10",
+      "indikator": "Menghubungkan kisah kurban dengan Iduladha",
+      "soal": "Apa manfaat berbagi daging kurban kepada tetangga sekitar saat hari raya Iduladha?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Melatih keikhlasan, mempererat kerukunan bertetangga, dan membantu warga kurang mampu ikut bergembira.",
+      "pedoman": "Ikhlas + berbagi kebahagiaan/kerukunan = skor 10."
+    }
+  ]
+}

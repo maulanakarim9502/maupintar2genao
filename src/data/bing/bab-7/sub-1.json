@@ -1,0 +1,536 @@
+{
+  "id": "bing-7-1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris (Opsional)",
+  "babNo": 7,
+  "babJudul": "She Is My Sister",
+  "subBabNo": 1,
+  "subBabJudul": "Describing Family Members (Mendeskripsikan Keluarga)",
+  "verifikasi": true,
+  "cp": [
+    "CP Bahasa Inggris Fase A (Menyimak–Berbicara dan Membaca–Memirsa)"
+  ],
+  "atp": [
+    "Mengenal dan mengucapkan kata sifat (adjectives) sederhana untuk mendeskripsikan anggota keluarga.",
+    "Menggunakan kalimat \"He/She is + adjective\" (tall, short, handsome, beautiful, cute, kind, smart, young, old).",
+    "Mengidentifikasi lawan kata dari kata sifat sederhana dalam Bahasa Inggris."
+  ],
+  "modulPorong": "Disusun sesuai My Next Words Grade 2 Unit 7, ATP Sidoarjo, dan gaya modul Sigap Belajar (SIBER)",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 2 – Student's Book for Elementary School",
+      "penulis": "EYLC Team",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 7: She Is My Sister (Hal. 75–86)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tall & Short",
+      "arti": "Tall artinya tinggi; Short artinya pendek.",
+      "contohKalimat": "My father is tall, and my little brother is short."
+    },
+    {
+      "istilah": "Handsome & Beautiful",
+      "arti": "Handsome artinya tampan/gagah (untuk laki-laki); Beautiful artinya cantik (untuk perempuan).",
+      "contohKalimat": "My brother is handsome. My mother is beautiful."
+    },
+    {
+      "istilah": "Cute & Smart",
+      "arti": "Cute artinya lucu/menggemaskan; Smart artinya pintar/cerdas.",
+      "contohKalimat": "My baby sister is cute. My big brother is smart."
+    },
+    {
+      "istilah": "Young & Old",
+      "arti": "Young artinya muda; Old artinya tua.",
+      "contohKalimat": "My sister is young. My grandfather is old."
+    },
+    {
+      "istilah": "Kind & Happy",
+      "arti": "Kind artinya baik hati; Happy artinya senang/bahagia.",
+      "contohKalimat": "My grandmother is very kind."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana ciri fisik ayah atau ibumu? Apakah beliau tinggi atau ramah?",
+    "Kata sifat Bahasa Inggris apa yang cocok untuk memuji adik bayimu yang lucu?"
+  ],
+  "pengertian": "Pada Unit 7 \"She Is My Sister\", kita belajar mendeskripsikan (menggambarkan) ciri fisik dan sifat baik anggota keluarga menggunakan kata sifat (adjectives) dalam Bahasa Inggris, seperti tall, short, handsome, beautiful, cute, smart, kind, young, dan old.",
+  "contohNyata": [
+    "Memuji ibu saat memakai kebaya di acara sekolah Sidoarjo: \"My mother is beautiful and kind.\"",
+    "Menceritakan kakak laki-laki yang suka membantu belajar: \"He is my brother. He is tall and smart.\"",
+    "Menggambarkan kakek dan adik bayi: \"My grandfather is old, and my baby sister is young and cute.\"",
+    "Membuat kalimat tanya: \"Is your father tall?\" -> \"Yes, he is.\""
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Kata Sifat (Adjectives) untuk Menggambarkan Keluarga"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Setiap anggota keluarga memiliki ciri khas yang berbeda. Ada yang bertubuh tinggi, ada yang masih kecil dan lucu, dan semuanya memiliki sifat yang baik. Pelajari daftar kata sifat dan pasangannya dalam tabel berikut!"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Kata Sifat Deskripsi Orang dan Lawan Katanya",
+      "header": [
+        "Kata Sifat",
+        "Arti",
+        "Lawan Kata",
+        "Arti Lawan Kata"
+      ],
+      "rows": [
+        [
+          "Tall",
+          "Tinggi",
+          "Short",
+          "Pendek"
+        ],
+        [
+          "Young",
+          "Muda",
+          "Old",
+          "Tua"
+        ],
+        [
+          "Smart",
+          "Pintar / Cerdas",
+          "Kind (sifat baik)",
+          "Baik hati / Ramah"
+        ],
+        [
+          "Handsome",
+          "Tampan (laki-laki)",
+          "Beautiful",
+          "Cantik (perempuan)"
+        ],
+        [
+          "Happy",
+          "Senang / Gembira",
+          "Sad",
+          "Sedih"
+        ]
+      ]
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Pola Kalimat Deskripsi Anggota Keluarga"
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Rumus Kalimat Deskripsi (Subject + is + Adjective)",
+      "isi": "• Pola: He/She/My [keluarga] + is + [kata sifat]\n• Contoh laki-laki: \"He is my father. He is tall and handsome.\"\n• Contoh perempuan: \"She is my sister. She is cute and smart.\"\n• Kalimat negatif: \"He is not old. He is young.\" (Dia tidak tua. Dia masih muda.)"
+    }
+  ],
+  "hafalkan": [
+    "Tall = tinggi >< Short = pendek (lawan kata).",
+    "Young = muda >< Old = tua (lawan kata).",
+    "Handsome = tampan (dipakai untuk laki-laki); Beautiful = cantik (dipakai untuk perempuan).",
+    "Cute = lucu/menggemaskan, Kind = baik hati, Smart = pintar.",
+    "Pola kalimat: \"She is beautiful\" (Dia cantik) atau \"He is tall\" (Dia tinggi)."
+  ],
+  "tahukahKamu": "Dalam Bahasa Inggris, kata \"handsome\" biasa dipakai untuk memuji laki-laki (father, brother, grandfather), sedangkan \"beautiful\" dipakai untuk memuji perempuan (mother, sister, grandmother)!",
+  "rangkuman": [
+    "Kata sifat (adjectives) membantu kita menjelaskan ciri fisik dan sifat baik anggota keluarga.",
+    "Pasangan lawan kata penting di Unit 7 adalah tall >< short dan young >< old.",
+    "Kalimat deskripsi sederhana memakai to be \"is\" setelah He, She, atau satu anggota keluarga."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bing_keluarga_hewan_1796984352390.jpg",
+      "caption": "Ilustrasi anggota keluarga ramah dan berbagai hewan dengan ciri ukuran tubuhnya.",
+      "alt": "Ilustrasi keluarga Indonesia dan hewan seperti gajah, jerapah, dan kucing",
+      "prompt": "Clean flat vector illustration on pure white background showing a cheerful family and friendly animals like an elephant, giraffe, and cat for Grade 2 English learning",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "bing-7-1-pg-1",
+      "indikator": "Menyebutkan arti kata tall",
+      "soal": "\"My father is tall.\" Arti kata \"tall\" adalah ....",
+      "pilihan": {
+        "A": "tinggi",
+        "B": "pendek",
+        "C": "gemuk",
+        "D": "tua"
+      },
+      "kunci": "A",
+      "pembahasan": "Tall berarti tinggi (untuk tinggi badan orang atau pohon).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-2",
+      "indikator": "Menyebutkan lawan kata tall",
+      "soal": "Lawan kata (antonim) dari kata sifat \"tall\" (tinggi) adalah ....",
+      "pilihan": {
+        "A": "young",
+        "B": "short",
+        "C": "smart",
+        "D": "kind"
+      },
+      "kunci": "B",
+      "pembahasan": "Tall (tinggi) berlawanan arti dengan short (pendek).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-3",
+      "indikator": "Menentukan kata sifat beautiful untuk mother",
+      "soal": "Kalimat pujian yang paling tepat untuk ibu adalah: \"My mother is very ... (cantik).\"",
+      "pilihan": {
+        "A": "handsome",
+        "B": "old",
+        "C": "beautiful",
+        "D": "short"
+      },
+      "kunci": "C",
+      "pembahasan": "Beautiful berarti cantik dan biasa digunakan untuk perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-4",
+      "indikator": "Menentukan kata sifat handsome untuk laki-laki",
+      "soal": "Arti dari kata \"handsome\" pada kalimat \"My brother is handsome\" adalah ....",
+      "pilihan": {
+        "A": "baik hati",
+        "B": "lucu",
+        "C": "pintar",
+        "D": "tampan"
+      },
+      "kunci": "D",
+      "pembahasan": "Handsome berarti tampan atau gagah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-5",
+      "indikator": "Menyebutkan arti kata cute",
+      "soal": "Adik bayi yang masih kecil tampak lucu dan menggemaskan. Kata \"lucu\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "cute",
+        "B": "old",
+        "C": "sad",
+        "D": "tall"
+      },
+      "kunci": "A",
+      "pembahasan": "Cute artinya lucu atau menggemaskan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-6",
+      "indikator": "Menentukan arti kata smart",
+      "soal": "\"Rina always gets 100 in math. She is smart.\" Arti kata \"smart\" adalah ....",
+      "pilihan": {
+        "A": "tinggi",
+        "B": "pintar",
+        "C": "tua",
+        "D": "pendek"
+      },
+      "kunci": "B",
+      "pembahasan": "Smart artinya pintar atau cerdas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-7",
+      "indikator": "Menyebutkan arti kata old dan young",
+      "soal": "\"My grandfather is 75 years old. He is ....\" Kata yang tepat untuk kakek adalah ....",
+      "pilihan": {
+        "A": "cute",
+        "B": "young",
+        "C": "old",
+        "D": "short"
+      },
+      "kunci": "C",
+      "pembahasan": "Kakek berusia 75 tahun menggambarkan usia tua (old).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-8",
+      "indikator": "Menentukan arti kata kind",
+      "soal": "Nenek selalu menolong dan memberi senyuman ramah. Kata Bahasa Inggris untuk \"baik hati\" adalah ....",
+      "pilihan": {
+        "A": "sad",
+        "B": "old",
+        "C": "short",
+        "D": "kind"
+      },
+      "kunci": "D",
+      "pembahasan": "Kind artinya baik hati atau ramah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-7-1-pg-9",
+      "indikator": "Menentukan lawan kata young",
+      "soal": "Pasangan lawan kata yang tepat untuk kata \"young\" (muda) adalah ....",
+      "pilihan": {
+        "A": "old",
+        "B": "tall",
+        "C": "cute",
+        "D": "happy"
+      },
+      "kunci": "A",
+      "pembahasan": "Young (muda) adalah lawan kata dari old (tua).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-10",
+      "indikator": "Menggunakan to be is dengan tepat",
+      "soal": "Lengkapi kalimat berikut: \"She ... my sister. She ... kind and smart.\"",
+      "pilihan": {
+        "A": "am - am",
+        "B": "is - is",
+        "C": "are - is",
+        "D": "is - are"
+      },
+      "kunci": "B",
+      "pembahasan": "Subjek tunggal \"She\" selalu berpasangan dengan to be \"is\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-11",
+      "indikator": "Memilih kata sifat sesuai konteks paman",
+      "soal": "My uncle is 25 years old. He is still ... (masih muda).",
+      "pilihan": {
+        "A": "old",
+        "B": "short",
+        "C": "young",
+        "D": "sad"
+      },
+      "kunci": "C",
+      "pembahasan": "Usia 25 tahun masih muda, sehingga kata sifat yang tepat adalah young.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-12",
+      "indikator": "Menyusun kalimat deskripsi dari kata acak",
+      "soal": "Susunlah kata berikut menjadi kalimat yang benar: \"is - My - grandmother - kind\".",
+      "pilihan": {
+        "A": "Kind is my grandmother.",
+        "B": "Grandmother kind is my.",
+        "C": "Is my grandmother kind.",
+        "D": "My grandmother is kind."
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat berita yang tepat berpola Subjek (My grandmother) + is + Kata Sifat (kind).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-13",
+      "indikator": "Menjawab pertanyaan Yes/No tentang ciri fisik",
+      "soal": "Siti: \"Is your father short?\"\nDodi: \"No, he is not. He is ....\" (tinggi)",
+      "pilihan": {
+        "A": "tall",
+        "B": "cute",
+        "C": "old",
+        "D": "sad"
+      },
+      "kunci": "A",
+      "pembahasan": "Karena tidak pendek (\"not short\"), maka lawan katanya adalah tinggi (\"tall\").",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-14",
+      "indikator": "Membedakan penggunaan handsome dan beautiful",
+      "soal": "Manakah penggunaan kata sifat yang PALING TEPAT untuk kakak laki-laki?",
+      "pilihan": {
+        "A": "My brother is beautiful.",
+        "B": "My brother is handsome.",
+        "C": "My sister is handsome.",
+        "D": "My aunt is handsome."
+      },
+      "kunci": "B",
+      "pembahasan": "Brother adalah laki-laki sehingga menggunakan \"handsome\", sedangkan sister dan aunt memakai \"beautiful\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-15",
+      "indikator": "Menentukan kata sifat perasaan",
+      "soal": "Today is my birthday! My family and I feel very ... (bahagia/senang).",
+      "pilihan": {
+        "A": "sad",
+        "B": "old",
+        "C": "happy",
+        "D": "short"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada hari ulang tahun, perasaan yang muncul adalah senang/bahagia (happy).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-16",
+      "indikator": "Memahami kalimat negatif dengan is not",
+      "soal": "Arti dari kalimat \"My baby brother is not tall\" adalah ....",
+      "pilihan": {
+        "A": "Adik laki-lakiku sangat tinggi.",
+        "B": "Adik laki-lakiku sudah tua.",
+        "C": "Adik laki-lakiku sangat tampan.",
+        "D": "Adik laki-lakiku tidak tinggi."
+      },
+      "kunci": "D",
+      "pembahasan": "\"is not tall\" berarti tidak tinggi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-7-1-pg-17",
+      "indikator": "Menjawab soal pemahaman teks pendek deskripsi keluarga",
+      "soal": "Bacalah teks berikut:\n\"This is Ali. He is my big brother. He is 14 years old. He is tall, smart, and handsome.\"\nDari teks tersebut, manakah pernyataan yang BENAR tentang Ali?",
+      "pilihan": {
+        "A": "Ali tinggi, pintar, dan tampan.",
+        "B": "Ali adalah adik perempuan.",
+        "C": "Ali sudah kakek-kakek dan pendek.",
+        "D": "Ali tidak pintar dan tidak tinggi."
+      },
+      "kunci": "A",
+      "pembahasan": "Teks menyebutkan Ali adalah big brother (kakak laki-laki) yang tall (tinggi), smart (pintar), dan handsome (tampan).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-7-1-pg-18",
+      "indikator": "Melengkapi dialog tentang deskripsi ibu",
+      "soal": "Lani: \"Look at the photo. Who is she?\"\nUdin: \"She is my mother. She is ... and ....\"",
+      "pilihan": {
+        "A": "handsome - father",
+        "B": "beautiful - kind",
+        "C": "uncle - tall",
+        "D": "brother - cute"
+      },
+      "kunci": "B",
+      "pembahasan": "Untuk mendeskripsikan ibu digunakan dua kata sifat yang sesuai untuk perempuan, yaitu beautiful (cantik) dan kind (baik hati).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-7-1-pg-19",
+      "indikator": "Menilai kebenaran pasangan antonim Bahasa Inggris",
+      "soal": "Pasangan kata sifat dan lawan katanya di bawah ini yang BENAR adalah ....",
+      "pilihan": {
+        "A": "tall >< young",
+        "B": "smart >< old",
+        "C": "happy >< sad",
+        "D": "cute >< kind"
+      },
+      "kunci": "C",
+      "pembahasan": "Happy (senang) berlawanan dengan sad (sedih).",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-7-1-pg-20",
+      "indikator": "Mengoreksi kalimat deskripsi keluarga",
+      "soal": "Budi ingin menulis kalimat: \"Kakekku tua tetapi baik hati.\" Terjemahan Bahasa Inggris yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "My grandfather is young and sad.",
+        "B": "My grandmother is old but kind.",
+        "C": "My grandfather is short and cute.",
+        "D": "My grandfather is old, but he is kind."
+      },
+      "kunci": "D",
+      "pembahasan": "Kakek = grandfather, tua = old, tetapi = but, baik hati = kind.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-7-1-ur-1",
+      "indikator": "Menulis kembali lima kata sifat dan artinya",
+      "soal": "Tuliskan kembali lima kata sifat Bahasa Inggris untuk anggota keluarga beserta artinya dalam Bahasa Indonesia!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Tall = tinggi, 2) Short = pendek, 3) Beautiful = cantik, 4) Handsome = tampan, 5) Kind = baik hati (atau smart/cute/young/old).",
+      "pedoman": "Lima kata sifat + arti tepat = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-2",
+      "indikator": "Menulis kembali dua pasangan lawan kata sifat",
+      "soal": "Tuliskan kembali dua pasang lawan kata (antonim) kata sifat dalam Bahasa Inggris beserta artinya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Tall (tinggi) >< Short (pendek). 2) Young (muda) >< Old (tua) atau Happy (senang) >< Sad (sedih).",
+      "pedoman": "Dua pasang antonim tepat + arti = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-3",
+      "indikator": "Menulis kembali perbedaan handsome dan beautiful",
+      "soal": "Tuliskan kembali perbedaan penggunaan kata \"handsome\" dan \"beautiful\" beserta contoh kalimatnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Handsome dipakai untuk laki-laki (contoh: He is handsome). Beautiful dipakai untuk perempuan (contoh: She is beautiful).",
+      "pedoman": "Penjelasan (5) + 2 contoh (5) = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-4",
+      "indikator": "Menulis kembali pola kalimat deskripsi anggota keluarga",
+      "soal": "Tuliskan kembali dua kalimat dalam Bahasa Inggris untuk menggambarkan ayah dan kakak perempuanmu!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "My father is tall and handsome. My sister is cute and smart.",
+      "pedoman": "Dua kalimat lengkap dan benar = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-5",
+      "indikator": "Menyusun kembali kata acak menjadi kalimat deskripsi",
+      "soal": "Susunlah dan tuliskan kembali menjadi kalimat yang benar: \"is - beautiful - She - kind - and\".",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "She is beautiful and kind.",
+      "pedoman": "Kalimat tersusun tepat = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-6",
+      "indikator": "Menulis kembali terjemahan kalimat deskripsi",
+      "soal": "Tuliskan kembali arti kalimat berikut dalam Bahasa Indonesia: \"My grandfather is old, and my little sister is young.\"",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kakekku tua, dan adik perempuanku masih muda.",
+      "pedoman": "Terjemahan utuh dan akurat = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-7",
+      "indikator": "Memilih kata sifat tepat untuk kalimat rumpang",
+      "soal": "Lengkapi dengan \"tall\" atau \"short\": A giraffe is ..., but a rabbit is ....",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "A giraffe is tall, but a rabbit is short.",
+      "pedoman": "Dua kata sifat tepat = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-8",
+      "indikator": "Mengubah kalimat menjadi bentuk negatif",
+      "soal": "Ubahlah kalimat \"My brother is short\" menjadi kalimat negatif (tidak pendek)!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "My brother is not short.",
+      "pedoman": "Menambahkan \"not\" setelah \"is\" dengan benar = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-9",
+      "indikator": "Menerjemahkan kalimat Bahasa Indonesia ke Bahasa Inggris",
+      "soal": "Terjemahkan ke dalam Bahasa Inggris: \"Ibuku cantik dan baik hati.\"",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "My mother is beautiful and kind.",
+      "pedoman": "Kalimat tepat = skor 10."
+    },
+    {
+      "id": "bing-7-1-ur-10",
+      "indikator": "Menjawab pertanyaan pemahaman singkat",
+      "soal": "Read: \"Rudi always helps his friends and studies hard.\" Sebutkan dua kata sifat Bahasa Inggris yang cocok untuk Rudi!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Kind (baik hati) dan smart (pintar) atau helpful.",
+      "pedoman": "Dua kata sifat sesuai = skor 10."
+    }
+  ]
+}

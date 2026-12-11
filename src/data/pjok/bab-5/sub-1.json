@@ -1,0 +1,520 @@
+{
+  "id": "pjok-5-1",
+  "mapelId": "pjok",
+  "mapel": "PJOK (Olahraga & Kesehatan)",
+  "babNo": 5,
+  "babJudul": "Aktivitas Gerak Berirama",
+  "subBabNo": 1,
+  "subBabJudul": "Langkah Kaki dan Ayunan Lengan Berirama",
+  "verifikasi": true,
+  "cp": [
+    "Elemen Keterampilan dan Pengetahuan Gerak Fase A (BSKAP 032/H/KR/2024)"
+  ],
+  "atp": [
+    "Menjelaskan pengertian aktivitas gerak berirama beserta pengiringnya.",
+    "Mempraktikkan variasi gerak melangkahkan kaki (ke depan, belakang, samping) mengikuti ketukan.",
+    "Mempraktikkan variasi ayunan lengan serta gabungan langkah kaki dan ayunan lengan secara kompak."
+  ],
+  "modulPorong": "Disusun sesuai CP/ATP Kabupaten Sidoarjo dan gaya modul pendamping Sigap Belajar (SIBER) Kelas 2 Semester Genap",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas II",
+      "penulis": "Muhajir & Agus Gunawan",
+      "penerbit": "Kemendikbudristek (SIBI)",
+      "tahun": 2021,
+      "halaman": "Unit 5 (Hal. 149–178)"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Gerak Berirama",
+      "arti": "Rangkaian gerakan tubuh (langkah kaki dan ayunan lengan) yang dilakukan selaras mengikuti irama/ketukan.",
+      "contohKalimat": "Setiap Jumat pagi siswa SDN di Porong mengikuti senam gerak berirama di lapangan."
+    },
+    {
+      "istilah": "Irama / Ketukan",
+      "arti": "Bunyi teratur yang menjadi pemandu kecepatan gerak, bisa dari hitungan (1–8), tepuk tangan, atau lagu.",
+      "contohKalimat": "Guru menghitung satu sampai delapan agar langkah semua siswa serempak."
+    },
+    {
+      "istilah": "Keluwesan & Kekompakan",
+      "arti": "Gerakan badan yang tidak kaku (luwes) serta serasi bersama seluruh anggota kelompok (kompak).",
+      "contohKalimat": "Kelompok Budi berlatih agar ayunan tangan dan langkah kaki tampak kompak."
+    },
+    {
+      "istilah": "Pemanasan (Warming Up)",
+      "arti": "Gerakan peregangan ringan sebelum olahraga utama agar otot siap dan tidak cedera.",
+      "contohKalimat": "Sebelum melakukan senam irama, kelas 2 melakukan pemanasan selama lima menit."
+    },
+    {
+      "istilah": "Pendinginan (Cooling Down)",
+      "arti": "Gerakan pelan dan tarik napas setelah selesai berolahraga agar detak jantung kembali tenang.",
+      "contohKalimat": "Pendinginan di akhir pelajaran PJOK membuat napas kembali teratur."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana rasanya senam bersama teman jika gerakannya seirama dengan musik yang ceria?",
+    "Mengapa kita tidak boleh langsung berlari cepat atau melompat keras tanpa pemanasan terlebih dahulu?"
+  ],
+  "pengertian": "Aktivitas gerak berirama adalah gerakan tubuh yang memadukan langkah kaki, ayunan lengan, dan sikap badan secara luwes mengikuti hitungan, tepukan, atau musik. Tujuannya melatih kelenturan, keseimbangan, koordinasi gerak, serta kekompakan.",
+  "contohNyata": [
+    "Siswa kelas 2 melangkah ke depan dan ke belakang mengikuti lagu anak dengan hitungan 1 sampai 8.",
+    "Siti mengayunkan kedua lengan ke samping kiri dan kanan sejajar bahu sambil menekuk lutut ringan.",
+    "Sebelum senam dimulai, siswa memimpin pemanasan dari kepala hingga pergelangan kaki.",
+    "Kelompok senam kelas 2 berbaris rapi agar semua teman bergerak bersamaan secara serasi."
+  ],
+  "materi": [
+    {
+      "tipe": "subjudul",
+      "isi": "1. Unsur Utama dan Pengiring Gerak Berirama"
+    },
+    {
+      "tipe": "paragraf",
+      "isi": "Gerak berirama menggabungkan gerak lokomotor (berpindah tempat seperti melangkah ke depan, samping, serong) dan gerak nonlokomotor (mengayun lengan atau meliuk di tempat). Gerak ini dapat diiringi oleh lagu anak gembira, hitungan guru (1-2-3-4-5-6-7-8), peluit, atau tepukan tangan berirama."
+    },
+    {
+      "tipe": "subjudul",
+      "isi": "2. Variasi Langkah Kaki dan Ayunan Lengan"
+    },
+    {
+      "tipe": "tabel",
+      "judul": "Ringkasan SIBER: Teknik Dasar Gerak Berirama Kelas 2",
+      "header": [
+        "Jenis Gerakan",
+        "Cara Melakukan yang Benar"
+      ],
+      "rows": [
+        [
+          "Langkah Biasa / Depan",
+          "Berdiri tegak tangan di pinggang, langkahkan kaki kiri lalu kanan bergantian sesuai ketukan"
+        ],
+        [
+          "Langkah Samping (Kiri/Kanan)",
+          "Langkahkan kaki kanan ke samping, rapatkan kaki kiri di sampingnya, lalu balik ke kiri"
+        ],
+        [
+          "Ayunan Satu / Dua Lengan",
+          "Ayunkan lengan ke depan–belakang atau ke samping secara rileks dengan siku sedikit lentur"
+        ],
+        [
+          "Kombinasi Langkah & Lengan",
+          "Saat kaki kanan melangkah ke samping kanan, kedua lengan diayun ke atas atau dibuka ke samping"
+        ]
+      ]
+    },
+    {
+      "tipe": "kotakFakta",
+      "judul": "Tahap Latihan Aman",
+      "isi": "Selalu pakai baju olahraga dan sepatu yang nyaman, awali dengan pemanasan (5 menit), lakukan inti gerak berirama dengan gembira, dan tutup dengan pendinginan."
+    }
+  ],
+  "hafalkan": [
+    "Gerak berirama adalah rangkaian gerakan tubuh yang selaras mengikuti irama, hitungan, tepukan, atau musik.",
+    "Pengiring gerak berirama: hitungan (1–8), tepukan tangan, ketukan tamborin, dan musik/lagu.",
+    "Gerak dasar utama gerak berirama: langkah kaki (depan, belakang, samping) dan ayunan lengan.",
+    "Tiga nilai utama gerak berirama: keluwesan (tidak kaku), keserasian irama, dan kekompakan kelompok.",
+    "Urutan olahraga wajib: pemanasan (mencegah cedera) -> gerakan inti -> pendinginan (menenangkan tubuh)."
+  ],
+  "tahukahKamu": "Menari atau senam berirama selama 15 menit setiap pagi dapat meningkatkan suasana hati gembira dan melancarkan peredaran darah ke otak!",
+  "rangkuman": [
+    "Gerak berirama melatih koordinasi antara langkah kaki, ayunan tangan, dan pendengaran terhadap ketukan.",
+    "Latihan bersama teman menumbuhkan rasa kompak, disiplin, dan kegembiraan.",
+    "Pemanasan sebelum senam dan pendinginan sesudah senam melindungi otot dari cedera."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pjok_irama_air_1796984352611.jpg",
+      "caption": "Siswa kelas 2 melakukan gerak berirama dengan ceria serta latihan pengenalan air aman di kolam dangkal.",
+      "alt": "Ilustrasi anak SD Indonesia senam irama dan pengenalan air di kolam dangkal",
+      "prompt": "Clean flat vector educational illustration on pure white background showing Indonesian grade 2 children in sportswear doing rhythmic arm exercises near a shallow pool",
+      "model": "gemini-2.5-flash-image (Gemini Nano Banana)",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "pilgan": [
+    {
+      "id": "pjok-5-1-pg-1",
+      "indikator": "Menyebutkan pengertian gerak berirama",
+      "soal": "Aktivitas gerak langkah kaki dan ayunan lengan yang dilakukan serasi mengikuti irama atau ketukan disebut ....",
+      "pilihan": {
+        "A": "gerak berirama",
+        "B": "lempar lembing",
+        "C": "renang gaya dada",
+        "D": "balap karung"
+      },
+      "kunci": "A",
+      "pembahasan": "Gerak berirama adalah gerakan tubuh yang mengikuti ketukan, hitungan, atau musik.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-2",
+      "indikator": "Menyebutkan alat/cara pengiring gerak berirama",
+      "soal": "Jika di lapangan sekolah tidak ada pengeras suara musik, guru dapat mengiringi gerak berirama siswa dengan ....",
+      "pilihan": {
+        "A": "diam membisu tanpa suara",
+        "B": "hitungan suara 1 sampai 8 atau tepukan tangan teratur",
+        "C": "melempar batu ke atap",
+        "D": "membunyikan klakson truk"
+      },
+      "kunci": "B",
+      "pembahasan": "Hitungan 1–8 dan tepukan tangan adalah pengiring irama yang sederhana dan jelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-3",
+      "indikator": "Menentukan manfaat pemanasan sebelum senam",
+      "soal": "Sebelum melakukan gerakan inti senam berirama, siswa wajib melakukan pemanasan untuk ....",
+      "pilihan": {
+        "A": "membuat tubuh langsung kelelahan",
+        "B": "membuat teman lain tertawa",
+        "C": "menyiapkan otot dan persendian agar tidak mengalami cedera",
+        "D": "menghabiskan waktu pelajaran"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemanasan menaikkan suhu otot perlahan untuk mencegah kram atau cedera sendi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-4",
+      "indikator": "Menentukan posisi sikap awal senam",
+      "soal": "Sikap badan yang benar pada posisi awal sebelum mulai melangkah senam irama adalah ....",
+      "pilihan": {
+        "A": "duduk bersila di rumput",
+        "B": "membungkuk memandang sepatu",
+        "C": "berjongkok menundukkan kepala",
+        "D": "berdiri tegak, pandangan lurus ke depan, kedua kaki rapat atau sejajar"
+      },
+      "kunci": "D",
+      "pembahasan": "Sikap awal selalu berdiri tegak rapi dengan pandangan ke depan agar siap menerima aba-aba.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-5",
+      "indikator": "Menentukan dua gerak dasar gerak berirama",
+      "soal": "Dua gerakan dasar utama yang sering dipadukan dalam aktivitas gerak berirama adalah ....",
+      "pilihan": {
+        "A": "langkah kaki dan ayunan lengan",
+        "B": "menyelam dan menahan napas",
+        "C": "tidur miring dan berguling",
+        "D": "melempar batu dan memanjat pagar"
+      },
+      "kunci": "A",
+      "pembahasan": "Langkah kaki dan ayunan lengan adalah dua gerak dasar utama senam berirama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-6",
+      "indikator": "Menyebutkan gerakan akhir sesudah senam",
+      "soal": "Kegiatan gerakan pelan sambil mengatur napas setelah selesai melakukan senam disebut ....",
+      "pilihan": {
+        "A": "pemanasan",
+        "B": "pendinginan (cooling down)",
+        "C": "lari cepat",
+        "D": "peregangan awal"
+      },
+      "kunci": "B",
+      "pembahasan": "Pendinginan mengembalikan kondisi denyut jantung dan napas menjadi tenang kembali.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-7",
+      "indikator": "Mengenal arti keluwesan gerak",
+      "soal": "Dalam gerak berirama, gerakan tangan dan tubuh sebaiknya tidak kaku melainkan ....",
+      "pilihan": {
+        "A": "cepat sekali tanpa aturan",
+        "B": "diam mematung",
+        "C": "luwes, lentur, dan rileks sesuai ketukan",
+        "D": "kasar mendorong teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Gerak berirama menekankan keluwesan, kelenturan, dan kesesuaian irama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-8",
+      "indikator": "Memilih pakaian aman saat senam",
+      "soal": "Saat pelajaran praktik senam gerak berirama di halaman sekolah, alas kaki yang tepat dipakai siswa adalah ....",
+      "pilihan": {
+        "A": "sandal jepit tipis",
+        "B": "tanpa alas kaki di atas aspal panas",
+        "C": "sepatu hak tinggi",
+        "D": "sepatu olahraga yang pas dan bertali rapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Sepatu olahraga melindungi telapak dan pergelangan kaki dari terpeleset atau benturan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-5-1-pg-9",
+      "indikator": "Menjelaskan gerakan langkah samping",
+      "soal": "Pada hitungan 1 kaki kanan melangkah ke kanan, hitungan 2 kaki kiri merapat ke kaki kanan. Gerakan ini disebut langkah ....",
+      "pilihan": {
+        "A": "langkah ke samping",
+        "B": "langkah mundur ke belakang",
+        "C": "lompat tali ganda",
+        "D": "berjalan di tempat"
+      },
+      "kunci": "A",
+      "pembahasan": "Bergerak bergeser ke kanan atau kiri lalu merapat disebut langkah samping.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-10",
+      "indikator": "Menentukan gerak nonlokomotor dalam senam irama",
+      "soal": "Contoh gerakan di tempat (nonlokomotor) yang dapat dilakukan saat gerak berirama adalah ....",
+      "pilihan": {
+        "A": "berlari mengelilingi lapangan",
+        "B": "mengayunkan kedua lengan ke depan dan belakang sambil berdiri di tempat",
+        "C": "melompat maju sejauh dua meter",
+        "D": "berjalan zig-zag antar tiang"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengayun lengan tanpa berpindah tempat termasuk gerak nonlokomotor.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-11",
+      "indikator": "Menentukan gerak lokomotor dalam senam irama",
+      "soal": "Contoh gerak berpindah tempat (lokomotor) dalam aktivitas berirama adalah ....",
+      "pilihan": {
+        "A": "memutar pergelangan tangan",
+        "B": "menekuk lutut di tempat",
+        "C": "melangkah maju empat hitungan lalu melangkah mundur empat hitungan",
+        "D": "menggelengkan kepala pelan"
+      },
+      "kunci": "C",
+      "pembahasan": "Melangkah maju dan mundur membuat posisi tubuh berpindah tempat (lokomotor).",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-12",
+      "indikator": "Memilih musik pengiring sesuai suasana anak",
+      "soal": "Musik yang paling cocok dipilih untuk mengiringi senam berirama anak kelas 2 adalah musik yang ....",
+      "pilihan": {
+        "A": "terlalu lambat dan sangat menyedihkan",
+        "B": "terlalu bising hingga membuat telinga sakit",
+        "C": "tanpa ketukan sama sekali",
+        "D": "berirama ceria dengan ketukan teratur yang mudah diikuti"
+      },
+      "kunci": "D",
+      "pembahasan": "Lagu berirama riang dan ketukan jelas membantu anak bergerak semangat dan serempak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-13",
+      "indikator": "Menjaga jarak aman saat senam bersama",
+      "soal": "Sebelum mulai mengayunkan kedua lengan ke samping bersama banyak teman, hal yang perlu dilakukan siswa adalah ....",
+      "pilihan": {
+        "A": "merentangkan tangan secukupnya untuk mengatur jarak agar tidak bersenggolan",
+        "B": "berdiri berdempetan sangat rapat",
+        "C": "memejamkan mata selama senam",
+        "D": "menghadap ke belakang pemimpin senam"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengatur jarak rentang tangan mencegah tangan bertabrakan dengan teman di kanan dan kiri.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-14",
+      "indikator": "Mengidentifikasi sikap kekompakan kelompok",
+      "soal": "Salah satu penilaian penting saat tampil senam berirama berkelompok adalah kekompakan, artinya ....",
+      "pilihan": {
+        "A": "setiap siswa membuat gerakan sendiri-sendiri",
+        "B": "seluruh anggota kelompok bergerak serempak dan selaras sesuai irama",
+        "C": "yang paling cepat selesai langsung keluar barisan",
+        "D": "hanya ketua kelompok yang bergerak"
+      },
+      "kunci": "B",
+      "pembahasan": "Kekompakan terlihat dari keseragaman waktu dan arah gerak seluruh anggota kelompok.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-15",
+      "indikator": "Menyebutkan kombinasi langkah dan ayunan",
+      "soal": "Saat kaki melangkah ke depan, kedua lengan diayunkan ke depan setinggi bahu; saat kaki merapat, lengan diturunkan ke samping badan. Ini melatih ....",
+      "pilihan": {
+        "A": "kekuatan gigi",
+        "B": "kecepatan tidur",
+        "C": "koordinasi antara gerakan kaki dan lengan serta irama",
+        "D": "daya tahan tidak makan seharian"
+      },
+      "kunci": "C",
+      "pembahasan": "Menggerakkan kaki dan tangan bersamaan sesuai ketukan melatih koordinasi gerak tubuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-16",
+      "indikator": "Menjelaskan bahaya tidak pendinginan setelah senam",
+      "soal": "Apabila setelah senam berkeringat siswa langsung duduk diam membungkuk dan minum es sangat dingin sekaligus, tubuh bisa ....",
+      "pilihan": {
+        "A": "menjadi kebal dari semua penyakit",
+        "B": "langsung bertambah tinggi 10 cm",
+        "C": "otot menjadi paling kuat",
+        "D": "mudah pusing atau otot terasa kaku karena tidak pendinginan terlebih dahulu"
+      },
+      "kunci": "D",
+      "pembahasan": "Pendinginan menurunkan denyut jantung bertahap dan mencegah otot tegang/kaku.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-5-1-pg-17",
+      "indikator": "Memperbaiki teman yang gerakannya tertinggal ketukan",
+      "soal": "Ketika berlatih senam kelompok, gerakan Budi selalu lebih cepat mendahului musik dan teman-temannya. Saran tepat untuk Budi adalah ....",
+      "pilihan": {
+        "A": "mendengarkan ketukan musik atau hitungan 1–8 dengan saksama dan memperhatikan aba-aba guru",
+        "B": "mematikan musik agar semua ikut gerakan Budi yang cepat",
+        "C": "keluar dari kelompok saat latihan berlangsung",
+        "D": "mengayunkan tangan lebih cepat lagi tanpa menghitung"
+      },
+      "kunci": "A",
+      "pembahasan": "Kunci ketepatan tempo adalah menyimak irama/hitungan dengan tenang dan menjaga kekompakan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-5-1-pg-18",
+      "indikator": "Merancang rangkaian gerak sederhana 8 hitungan",
+      "soal": "Urutan latihan gerak berirama satu sesi pelajaran PJOK yang lengkap dan benar urutannya adalah ....",
+      "pilihan": {
+        "A": "Gerakan inti -> pendinginan -> pemanasan",
+        "B": "Berdoa -> pemanasan -> gerakan inti kombinasi langkah & lengan -> pendinginan -> berdoa",
+        "C": "Pendinginan -> langsung lomba -> pemanasan",
+        "D": "Langsung senam cepat tanpa pemanasan dan tanpa doa"
+      },
+      "kunci": "B",
+      "pembahasan": "Standar aman PJOK: doa pembuka, pemanasan, latihan inti berirama, pendinginan, dan doa penutup.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-5-1-pg-19",
+      "indikator": "Menentukan arah gerak pada cermin barisan",
+      "soal": "Jika pemimpin senam menghadap ke siswa sambil mengangkat tangan kanan sebagai contoh cermin (mirroring), agar barisan siswa tampak serasi menghadap ke depan ke arah yang sama di sisi tersebut, siswa memperhatikan ....",
+      "pilihan": {
+        "A": "sepatu pemimpin senam saja",
+        "B": "awan di langit",
+        "C": "aba-aba ucapan arah (\"Ke kanan!\" / \"Ke kiri!\") dan ketukan hitungan yang jelas",
+        "D": "gerakan teman di barisan paling belakang"
+      },
+      "kunci": "C",
+      "pembahasan": "Mendengarkan aba-aba arah dari pemimpin senam mencegah kesalahan arah kiri dan kanan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-5-1-pg-20",
+      "indikator": "Menganalisis manfaat gerak berirama bagi kebugaran",
+      "soal": "Mengapa gerak berirama secara rutin 2–3 kali seminggu sangat baik untuk pertumbuhan anak kelas 2 SD?",
+      "pilihan": {
+        "A": "Membuat anak malas makan sayur",
+        "B": "Membuat tubuh menjadi kaku",
+        "C": "Hanya bermanfaat untuk siswa yang jadi penyanyi",
+        "D": "Melatih kelenturan sendi, keseimbangan tubuh, kesehatan jantung, dan membuat hati gembira"
+      },
+      "kunci": "D",
+      "pembahasan": "Gerak berirama menyehatkan jantung-paru, melenturkan otot, serta meningkatkan koordinasi dan suasana hati.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-5-1-ur-1",
+      "indikator": "Menulis kembali pengertian gerak berirama",
+      "soal": "Tuliskan kembali apa yang dimaksud dengan aktivitas gerak berirama!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Aktivitas gerak berirama adalah rangkaian gerakan tubuh (langkah kaki dan ayunan lengan) yang dilakukan selaras mengikuti irama, hitungan, atau musik.",
+      "pedoman": "Memuat langkah kaki/ayunan lengan + mengikuti irama = skor 10."
+    },
+    {
+      "id": "pjok-5-1-ur-2",
+      "indikator": "Menyebutkan 4 jenis pengiring gerak berirama",
+      "soal": "Tuliskan kembali empat contoh bunyi atau alat yang dapat mengiringi gerak berirama!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Musik/lagu anak ceria, 2) Hitungan suara (1 sampai 8), 3) Tepukan tangan berirama, 4) Alat musik ketukan seperti tamborin atau peluit.",
+      "pedoman": "Empat pengiring tepat = skor 10."
+    },
+    {
+      "id": "pjok-5-1-ur-3",
+      "indikator": "Menuliskan dua gerakan dasar gerak berirama",
+      "soal": "Tuliskan dua gerak dasar utama dalam gerak berirama beserta masing-masing dua contohnya!",
+      "tulisKembali": true,
+      "jumlahGaris": 4,
+      "skor": 10,
+      "kunci": "1) Gerak langkah kaki (langkah biasa ke depan, langkah samping kiri-kanan). 2) Gerak ayunan lengan (mengayun satu lengan dan mengayun dua lengan ke depan/samping).",
+      "pedoman": "Langkah kaki + contoh (5), Ayunan lengan + contoh (5)."
+    },
+    {
+      "id": "pjok-5-1-ur-4",
+      "indikator": "Menjelaskan urutan tahap aman berolahraga",
+      "soal": "Tuliskan kembali tiga tahap berurutan saat melakukan senam gerak berirama dan fungsi tahap pertama!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Pemanasan, 2) Gerakan inti, 3) Pendinginan. Fungsi pemanasan adalah menyiapkan otot dan sendi agar tidak cedera.",
+      "pedoman": "Urutan benar (5) + fungsi pemanasan (5)."
+    },
+    {
+      "id": "pjok-5-1-ur-5",
+      "indikator": "Menyebutkan tiga manfaat gerak berirama",
+      "soal": "Tuliskan tiga manfaat melakukan gerak berirama secara rutin bersama teman-teman!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "1) Melatih kelenturan dan keseimbangan tubuh, 2) Menyehatkan jantung dan badan bugar, 3) Melatih kekompakan serta membuat hati gembira.",
+      "pedoman": "Tiga manfaat relevan = skor 10."
+    },
+    {
+      "id": "pjok-5-1-ur-6",
+      "indikator": "Menjelaskan cara melakukan langkah ke samping kanan dan kiri",
+      "soal": "Jelaskan langkah kaki ke samping kanan dan kiri secara singkat untuk 4 hitungan!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Hitungan 1: kaki kanan melangkah ke kanan. Hitungan 2: kaki kiri merapat ke kanan. Hitungan 3: kaki kiri melangkah ke kiri. Hitungan 4: kaki kanan merapat ke kiri.",
+      "pedoman": "Urutan 4 hitungan logis = skor 10."
+    },
+    {
+      "id": "pjok-5-1-ur-7",
+      "indikator": "Membedakan gerak lokomotor dan nonlokomotor saat senam",
+      "soal": "Berikan masing-masing satu contoh gerak lokomotor dan nonlokomotor dalam aktivitas gerak berirama!",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Lokomotor (berpindah tempat): melangkah maju atau ke samping. Nonlokomotor (di tempat): mengayun lengan atau menekuk lutut di tempat.",
+      "pedoman": "Lokomotor (5) + Nonlokomotor (5)."
+    },
+    {
+      "id": "pjok-5-1-ur-8",
+      "indikator": "Menjelaskan cara mengatur jarak aman di barisan",
+      "soal": "Bagaimana cara mengatur jarak antar teman di lapangan sebelum mulai mengayunkan kedua lengan agar tidak saling bersenggolan?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Melakukan aba-aba rentangkan kedua tangan di barisan sampai ujung jari tidak saling menyentuh teman sebelah.",
+      "pedoman": "Rentangkan tangan mengatur jarak = skor 10."
+    },
+    {
+      "id": "pjok-5-1-ur-9",
+      "indikator": "Menulis kembali arti keluwesan dan kekompakan",
+      "soal": "Tuliskan kembali arti dari \"keluwesan\" dan \"kekompakan\" dalam gerak berirama!",
+      "tulisKembali": true,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Keluwesan berarti gerakan tubuh lentur tidak kaku. Kekompakan berarti seluruh siswa bergerak serempak bersama sesuai irama.",
+      "pedoman": "Keluwesan (5) + kekompakan (5)."
+    },
+    {
+      "id": "pjok-5-1-ur-10",
+      "indikator": "Menentukan perlengkapan aman untuk senam",
+      "soal": "Mengapa saat pelajaran PJOK di lapangan kita wajib memakai seragam olahraga dan sepatu olahraga yang bertali rapi?",
+      "tulisKembali": false,
+      "jumlahGaris": 3,
+      "skor": 10,
+      "kunci": "Agar badan leluasa bergerak, keringat terserap nyaman, serta kaki terlindung dari cedera atau terpeleset.",
+      "pedoman": "Nyaman bergerak + mencegah cedera = skor 10."
+    }
+  ]
+}
